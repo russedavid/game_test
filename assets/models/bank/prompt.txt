@@ -1,0 +1,2 @@
+An empty winter bench. A few wet wooden slats, corroded bolt heads, chipped paint, powder gathering on the back rail.
+Rebuild the existing geometry of the 1984 district as editable Blender meshes. Use painted corner values, cold blue shadows and worn edges. Scale in metres, front toward -Y.

@@ -1,0 +1,273 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Objects and models · The Name on the Bell · Eisenberg</title>
+<style>:root{--paper:#f6f1e5;--ink:#192d31;--muted:#526466;--red:#944323;--link:#236157;--amber:#f7c580;--line:#d3cbb9;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--serif:Georgia,"Iowan Old Style",serif;--rail:clamp(245px,23vw,320px)}
+*{box-sizing:border-box}
+html{scroll-padding-block:26px}
+body{margin:0;font:19px/1.64 var(--serif);background:var(--paper);color:var(--ink)}
+a{color:var(--link);text-decoration-thickness:.055em;text-underline-offset:.17em}
+:focus-visible{outline:3px solid #ca8141;outline-offset:3px}
+a:hover{color:var(--red)}
+b,strong{font-weight:650}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;text-wrap:balance;letter-spacing:-.025em}
+h1{font-size:clamp(42px,5vw,73px);max-width:830px;margin:.21em 0 .42em}
+h2{font-size:clamp(29px,3.2vw,40px);border-top:1px solid var(--line);padding-top:.73em;margin:1.75em 0 .58em}
+h3{font-size:27px;margin:1.5em 0 .65em}
+aside{background:linear-gradient(156deg,#182e34 0%,#132428 85%);position:fixed;inset:0 auto 0 0;width:var(--rail);font:15px/1.47 var(--sans);overflow-y:auto;scrollbar-color:#546f70 transparent;padding:clamp(20px,2.1vw,34px)}
+aside a{text-decoration:none;color:#dde6de;display:block}
+aside a:hover,aside [aria-current]{color:var(--amber)}
+aside .book{text-wrap:balance;font:28px/1.11 var(--serif);padding-bottom:20px;border-bottom:1px solid #496065;color:#fff3da;margin:.46em 0 1.1em}
+.tag,figcaption,footer,.back,.headnav,.count,aside h2{font:650 12px/1.5 var(--sans);letter-spacing:.13em;text-transform:uppercase;color:var(--red)}
+aside .tag,aside h2{color:var(--amber);margin:0 0 10px;padding:0;border:0}
+aside nav a{display:flex;gap:12px;padding:6px 0}
+aside small{font-variant-numeric:tabular-nums;color:#98b0ae;flex:0 0 auto}
+aside hr{border:0;border-top:1px solid #496065;margin:23px 0}
+.parts a{font-size:13px;padding:5px 0;color:#bccdcc}
+.parts a[aria-current]{color:var(--amber)}
+main{margin-left:var(--rail);padding:36px clamp(26px,5vw,84px) 72px}
+article{max-width:1000px;margin:0 auto}
+.headnav{display:flex;gap:12px;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px;margin-bottom:35px}
+.headnav a{text-transform:none;letter-spacing:0;font-size:14px;font-weight:500}
+article>p,article>ol,article>ul,article>pre,article>blockquote{max-width:79ch;margin:0 0 1em}
+article>p:first-of-type{font-size:1.12em;line-height:1.5;max-width:72ch}
+article p{overflow-wrap:anywhere}
+ul,ol{padding-left:1.26em}li{padding-left:.21em;overflow-wrap:anywhere}li+li{margin-top:.62em}
+li::marker{color:var(--red)}
+.scroll{max-width:100%;overflow-x:auto;margin:1.2em 0 1.8em}
+table{font:16px/1.52 var(--sans);width:100%;border-collapse:collapse;background:#f9f5eb}
+td,th{padding:.8em .81em;vertical-align:top;border-bottom:1px solid var(--line);text-align:left}
+td:first-child{min-width:123px;font-weight:550}td:last-child{min-width:184px}
+th{font-size:.89em;color:#f5e9cc;background:#23393d}tr:nth-child(even){background:#eee8d9}
+th a{color:#fff}
+code{font: .89em/1.5 ui-monospace,"SF Mono",Menlo,monospace;background:#e8dfcc;padding:.17em .33em;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;background:#172c31;color:#f9e8c7;padding:1em 1.17em;border-left:3px solid #b98449;margin:1.5em 0}
+pre code{font-size:15px;white-space:pre-wrap;background:none;color:inherit;padding:0}
+figure{margin:1.5em 0 2.2em}
+img{display:block;width:100%;height:auto}
+figcaption{font-size:14px;font-weight:450;letter-spacing:0;color:var(--muted);text-transform:none;margin:.78em 0 0}
+figure button{font:500 14px/1.4 var(--sans);border:0;border-bottom:3px solid transparent;color:#dfe6de;background:none;padding:12px 16px;cursor:pointer}
+.gallery{background:#172b30}
+.gallery .tabs{display:flex;gap:0 4px;flex-wrap:wrap}
+.gallery [aria-pressed=true]{color:var(--amber);border-color:var(--amber)}
+.gallery button:hover{background:#344b4e}
+.gallery figcaption{padding:1em 1.3em;color:#d6e0dd;margin:0}
+.sheet{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0}
+.sheet a{background:#17272e;color:#f4e4c2;font:500 14px/1.4 var(--sans);padding-bottom:12px;text-decoration:none}
+.sheet img{aspect-ratio:10/7;object-fit:cover;margin-bottom:9px}
+.sheet span{margin:0 13px}
+.sheet a:hover span{text-decoration:underline;color:#fff}
+footer{display:flex;gap:1em;align-items:center;justify-content:space-between;border-block:1px solid var(--line);padding:18px 0;margin:50px 0 5px}
+footer a{text-transform:none;letter-spacing:0;font-size:15px;font-weight:500}
+#progress{position:fixed;top:0;left:var(--rail);height:3px;z-index:2;background:#b86938;transform-origin:left;width:calc(100% - var(--rail));transform:scaleX(0)}
+.navtoggle{display:none}
+aside summary{cursor:pointer;color:var(--amber);font-size:13px}
+aside details nav{padding-top:9px}
+@media(max-width:820px){
+:root{--rail:0px}
+body{font-size:17px}
+aside{position:static;width:100%;padding:20px 22px}aside .book{font-size:26px;padding:0;margin:5px 0 0;border:0}
+.navtoggle{display:block;border:1px solid #829997;background:none;color:#faf0d7;border-radius:2px;padding:9px;float:right;font:14px var(--sans)}
+aside .tag{font-size:11px;letter-spacing:.09em}
+main{margin:0;padding:18px 20px 38px}
+.headnav{font-size:10px;margin-bottom:22px;padding-bottom:12px}
+.headnav a{font-size:12px}
+.side{padding-top:24px}.js .side:not(.expanded){display:none}
+td,th{font-size:14px;padding:.65em}
+.sheet{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gallery button{font-size:13px;padding:9px}
+footer{flex-wrap:wrap}
+}
+@media print{aside,#progress,.tabs,.headnav,footer{display:none}main{margin:0;padding:0}body{font-size:11pt;color:#000;background:#fff}table{font-size:9pt}.scroll{overflow:visible}figure,pre,tr{break-inside:avoid}h1,h2,h3{break-after:avoid}a{color:inherit}pre code{color:#000}.gallery figcaption{color:#000}}
+.values label{display:inline-flex;gap:10px;align-items:center;font-size:15px;cursor:pointer}.values input{width:17px;height:17px;accent-color:#385d56}.values:has(input:checked) img{filter:grayscale(1)}.values .gallery{margin-top:10px}
+</style></head>
+<body id="top"><aside>
+<button class="navtoggle" type="button" aria-expanded="false" aria-controls="side">Contents</button>
+<a class="tag" href="../docs/Playing.html">Eisenberg &nbsp; / &nbsp; 1984</a>
+<a class="book" href="../docs/Playing.html">The Name on the Bell</a>
+<div id="side" class="side"><nav aria-label="Casebook"><a href="../docs/Playing.html"><small>01</small>Playing</a><a href="../research/Choice-and-consequence.html"><small>02</small>Choice and consequence</a><a href="../research/Dialogue.html"><small>03</small>Dialogue in context</a><a href="../docs/Continuity.html"><small>04</small>What the town knows</a><a href="../docs/Authoring.html"><small>05</small>Writing and Story Desk</a><a aria-current="page" href="../docs/Objects.html"><small>06</small>Objects and models</a><a href="../docs/Testing.html"><small>07</small>Testing and release</a><a href="../research/Readability-and-dread.html"><small>08</small>Reading the fight</a><a href="../docs/Night.html"><small>09</small>Before six</a></nav><hr>
+<h2>On this page</h2><nav aria-label="On this page" class="parts"><a href="#the-nine-masters">The nine masters</a><a href="#street-continuity">Street continuity</a><a href="#what-a-player-handles">What a player handles</a><a href="#drawing-the-fight">Drawing the fight</a><a href="#faces-and-rights">Faces and rights</a><a href="#working-alongside-an-artist">Working alongside an artist</a></nav>
+<hr><details open><summary>Author tools · spoilers</summary><nav aria-label="Workshop">
+<a href="../docs/Replays.html">Compare cases ↗</a><a href="../docs/Dialogue.html">Read exchanges ↗</a><a href="../docs/Story-atlas.html">Story atlas ↗</a><a href="../docs/Story-atlas.html#time">Street clock ↗</a>
+<a href="../docs/Story-atlas.html#gaps">Inside a blackout ↗</a><a href="../research/index.html#library">Model catalogue ↗</a></nav></details></div></aside>
+<main><div id="progress"></div><article><div class="headnav"><span>Art ledger &nbsp; / &nbsp; 06</span>
+<a href="Objects.md">Markdown source ↗</a></div>
+<h1 id="what-changed-on-the-street">What changed on the street</h1>
+<p><strong>Production notes with spoilers.</strong> This chapter covers the nine earlier investigation models. See <a href="Night.html#editable-models">Before six</a> for the twenty further masters and the <a href="Night.html#paintings-portraits-and-prompts">image ledger</a> for the encounter paintings and new portraits. A snow hare has four slots, each pointing at the same master. Coordinates below are world X and Z in metres, from <a href="../assets/scenes/town.txt">town.txt</a>.</p>
+<figure><a href="../Gallery/Story/Hare.png"><img loading="lazy" src="../Gallery/Story/Hare.png" alt="A snow hare, the spoon tin, the glass and two people by the rail"></a><figcaption>A snow hare, the spoon tin, the glass and two people by the rail</figcaption></figure>
+<h2 id="the-nine-masters">The nine masters</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Object</th>
+<th>Editable file</th>
+<th>Mesh</th>
+<th>Preview</th>
+<th>Direction</th>
+<th>Placement and response</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Man in the blue cap</td>
+<td><a href="../assets/models/hinten/hinten.blend">hinten.blend</a></td>
+<td><a href="../assets/models/hinten/hinten.glb">GLB</a></td>
+<td><a href="../assets/models/hinten/preview.png">Still</a></td>
+<td><a href="../assets/models/hinten/prompt.txt">Brief</a></td>
+<td>Mobile. Starts on the hotel pavement at −9.43, −5.54. It is possible to miss him.</td>
+</tr>
+<tr>
+<td>Woman in grey</td>
+<td><a href="../assets/models/grau/grau.blend">grau.blend</a></td>
+<td><a href="../assets/models/grau/grau.glb">GLB</a></td>
+<td><a href="../assets/models/grau/preview.png">Still</a></td>
+<td><a href="../assets/models/grau/prompt.txt">Brief</a></td>
+<td>At the railing by the telescope, 13.06, −12.86. A small patrol keeps her near the instrument.</td>
+</tr>
+<tr>
+<td>The tenant</td>
+<td><a href="../assets/models/voss/voss.blend">voss.blend</a></td>
+<td><a href="../assets/models/voss/voss.glb">GLB</a></td>
+<td><a href="../assets/models/voss/preview.png">Still</a></td>
+<td><a href="../assets/models/voss/prompt.txt">Brief</a></td>
+<td>Initially indoors and invisible. His first street position is −29.77, −7.30. He has a separate appointment by the post office.</td>
+</tr>
+<tr>
+<td>No. 12</td>
+<td><a href="../assets/models/klingel/klingel.blend">klingel.blend</a></td>
+<td><a href="../assets/models/klingel/klingel.glb">GLB</a></td>
+<td><a href="../assets/models/klingel/preview.png">Still</a></td>
+<td><a href="../assets/models/klingel/prompt.txt">Brief</a></td>
+<td>Private door beside the cinema at −32.18, −9.05. Its bells and label are inspectable.</td>
+</tr>
+<tr>
+<td>Junction box</td>
+<td><a href="../assets/models/abzweig/abzweig.blend">abzweig.blend</a></td>
+<td><a href="../assets/models/abzweig/abzweig.glb">GLB</a></td>
+<td><a href="../assets/models/abzweig/preview.png">Still</a></td>
+<td><a href="../assets/models/abzweig/prompt.txt">Brief</a></td>
+<td>By the post office at −22.14, 7.66. The two red leads follow the physical plug. The lamp follows the circuit.</td>
+</tr>
+<tr>
+<td>Municipal telescope</td>
+<td><a href="../assets/models/fernrohr/fernrohr.blend">fernrohr.blend</a></td>
+<td><a href="../assets/models/fernrohr/fernrohr.glb">GLB</a></td>
+<td><a href="../assets/models/fernrohr/preview.png">Still</a></td>
+<td><a href="../assets/models/fernrohr/prompt.txt">Brief</a> · <a href="../assets/models/fernrohr/revision-02.txt">Ocular</a></td>
+<td>Rathausplatz at 14.36, −12.70. The key lets a player remove and replace the ocular.</td>
+</tr>
+<tr>
+<td>Spoon tin</td>
+<td><a href="../assets/models/loeffel/loeffel.blend">loeffel.blend</a></td>
+<td><a href="../assets/models/loeffel/loeffel.glb">GLB</a></td>
+<td><a href="../assets/models/loeffel/preview.png">Still</a></td>
+<td><a href="../assets/models/loeffel/prompt.txt">Brief</a></td>
+<td>Beside the monument at 16.90, −13.17. Both the plaque and the tin offer the square interaction.</td>
+</tr>
+<tr>
+<td>Snow hare</td>
+<td><a href="../assets/models/wartehase/wartehase.blend">wartehase.blend</a></td>
+<td><a href="../assets/models/wartehase/wartehase.glb">GLB</a></td>
+<td><a href="../assets/models/wartehase/preview.png">Still</a></td>
+<td><a href="../assets/models/wartehase/prompt.txt">Brief</a></td>
+<td>Four conditional placements. Built where the traveller stands. Their individual positions survive saving and loading.</td>
+</tr>
+<tr>
+<td>Clasp knife</td>
+<td><a href="../assets/models/messer/messer.blend">messer.blend</a></td>
+<td><a href="../assets/models/messer/messer.glb">GLB</a></td>
+<td><a href="../assets/models/messer/preview.png">Still</a></td>
+<td><a href="../assets/models/messer/prompt.txt">Brief</a></td>
+<td>The 3D knife appears on the ground at the actual disarm site. The close view draws a matching pixel blade. Vanishes from the ground when collected.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The initial X values of the four snow hares are slot numbers. The knife’s stored origin is a placeholder. Only the run supplies those five positions. In a level editor, keep those rows as stock. The runtime reads the centimetre fields, sets the base height from the surface, and draws only placed objects. Small objects have no collision. The doors, cabinet and glass use normal street collision and proximity.</p>
+<h2 id="street-continuity">Street continuity</h2>
+<p>The <a href="../assets/scenes/town.txt">street layout</a> uses the existing <strong>kino</strong>, <strong>post</strong>, <strong>apotheke</strong>, <strong>foto</strong>, <strong>cafe</strong> and <strong>radio</strong> masters once each as landmarks. Ordinary shopfronts occupy the earlier duplicate positions. All four new counters are exterior interactions using <a href="../assets/models/">the current models</a> and <a href="../assets/story/12_street_windows.story">their own story file</a>. There is no implied interior behind an interaction button.</p>
+<p>The driver uses the pavement between the bus and the hotel. The shelter, its bench and the nearest lamp have moved clear of the sightline to the telephone. A contact uses the existing articulated player, nearby residents and stationary performers. <a href="../src/witnesses.cpp">Witness movement</a> selects the approach, <a href="../src/model.cpp">the rig</a> puts the hand against the ear, and the camera makes room for the person coming to help. The glass retains three fine scores. A warning, if posted, is a separate strip on the same pane. An outlying booth can have different damage.</p>
+<p><a href="../Gallery/Story/Witness.png">At the booth</a> · <a href="../Gallery/Story/Outlying.png">On an outlying street</a> · <a href="../Gallery/Story/MarkedBooth.png">The marked pane</a> · <a href="../Gallery/Story/OpenReceiver.png">A drawer at the exchange</a></p>
+<p>The <a href="../Gallery/Story/AcrossAisle.png">paired checks</a> are drawn by the inspection canvas in <a href="../src/instruments.cpp">instruments.cpp</a>. Their position in the beam, the corner torn away, the punched scrap and the retained check have related effects on the physical room and inventory. <a href="../src/night_stage.cpp">Stage traces</a> include the groove below the footlights, the slips in the aisle, the wire scratches, the six prints and dropped spoons. These details do not require separate Blender files.</p>
+<div class="sheet"><a href="../assets/models/hinten/preview.png"><img src="../assets/models/hinten/preview.png" loading="lazy" alt="Falk"><span>Falk</span></a><a href="../assets/models/grau/preview.png"><img src="../assets/models/grau/preview.png" loading="lazy" alt="Gerda"><span>Gerda</span></a><a href="../assets/models/voss/preview.png"><img src="../assets/models/voss/preview.png" loading="lazy" alt="The tenant"><span>The tenant</span></a><a href="../assets/models/klingel/preview.png"><img src="../assets/models/klingel/preview.png" loading="lazy" alt="Private entrance"><span>Private entrance</span></a><a href="../assets/models/abzweig/preview.png"><img src="../assets/models/abzweig/preview.png" loading="lazy" alt="Junction box"><span>Junction box</span></a><a href="../assets/models/fernrohr/preview.png"><img src="../assets/models/fernrohr/preview.png" loading="lazy" alt="Telescope"><span>Telescope</span></a><a href="../assets/models/loeffel/preview.png"><img src="../assets/models/loeffel/preview.png" loading="lazy" alt="Spoon tin"><span>Spoon tin</span></a><a href="../assets/models/wartehase/preview.png"><img src="../assets/models/wartehase/preview.png" loading="lazy" alt="Snow hare"><span>Snow hare</span></a><a href="../assets/models/messer/preview.png"><img src="../assets/models/messer/preview.png" loading="lazy" alt="Clasp knife"><span>Clasp knife</span></a></div><h2 id="what-a-player-handles">What a player handles</h2>
+<ul>
+<li><strong>Bell panel</strong> · The <a href="../Gallery/Story/Kino.png">door on the pavement</a> gives access to the <a href="../Gallery/Story/Bells.png">brass bells</a>. The panel uses the same floor order as the signal. A correct signal brings the resident downstairs while he is in. There is a separate stair gate on the same facade. It leads to the upstairs flat.</li>
+<li><strong>Switching</strong> · <a href="../Gallery/Story/Switchboard.png">Two leads and four sockets</a> let the player choose where a second circuit goes. The model’s Splice curves show the original connection. The renderer draws the two changed cable routes. The operator can drop the circuit without moving a plug. That difference is visible on the lamp.</li>
+<li><strong>Optics</strong> · The <a href="../assets/illustration/ridge.png">panorama</a> and <a href="../assets/illustration/ridge.txt">image brief</a> supply one continuous illustrated view of the cinema, clock and pass. It is a view made for this instrument. Panning, focus blur, snow, brass, scratches, stars and the moving edge are rendered during play. Compare <a href="../Gallery/Story/Edge.png">the open lens</a>, <a href="../Gallery/Story/Shutter.png">the inside of the shutter</a> and <a href="../Gallery/Story/ShutterLater.png">the same shutter a few seconds later</a>. The player can test both views in either order.</li>
+<li><strong>Eyepiece</strong> · The glass, cup, bearings and mount are separate nodes whose names start with <code>Eyepiece</code>. Their visibility follows <code>ocular</code>. The <a href="../Gallery/Story/Removed.png">empty socket</a> prevents another optical reading. The player can screw the lens back in, keep it or give it away.</li>
+<li><strong>The fight</strong> · <a href="../Gallery/Story/Knife.png">Guard</a>, <a href="../Gallery/Story/Windup.png">windup</a>, <a href="../Gallery/Story/Slip.png">slip</a>, <a href="../Gallery/Story/Counter.png">opening</a> and <a href="../Gallery/Story/Impact.png">counter</a> are actual game frames. An original indexed illustration takes over the full view. The figures have different pixel poses for a <a href="../Gallery/Story/High.png">high counter</a>, <a href="../Gallery/Story/Duck.png">duck</a>, <a href="../Gallery/Story/Guard.png">guard</a> and <a href="../Gallery/Story/Disarmed.png">disarm</a>.</li>
+<li><strong>Paper and metal</strong> · The <a href="../Gallery/Story/Directory.png">directory</a>, front page, map, notebook, rotary dial, switches, bell keys and evidence slips are drawn in game. This keeps the text legible and state-dependent. The loose coin, signal lamp, short lengths of wire, frost and tracks are dynamic geometry or overlays. There is no separate Blender master for an inventory line, unseen room or anecdote.</li>
+</ul>
+<h2 id="drawing-the-fight">Drawing the fight</h2>
+<p>The fight uses a 320 × 180 grid with 56 palette entries, including nine dedicated street tones. The amber and ice rims sit between black keylines. <a href="../research/Readability-and-dread.html">Compare matched poses in colour and greyscale</a>. Its art is drawn from source at play time. Large pixel shapes establish the figures, individual pixels define the eyes, fingers, stitching, three-hole button and reflected light. There is no separate Blender or prompt file for this illustration. The original visitor meshes remain the street figures.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Editable part</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../src/fight_pixels.h">Palette and drawing grid</a></td>
+<td>Indexed colours, pixel, stroke, polygon and lettering primitives</td>
+</tr>
+<tr>
+<td><a href="../src/fight_lane.cpp">Street</a></td>
+<td>Roofs, lamp, wiring, snow, signs, windows, wet road and booth</td>
+</tr>
+<tr>
+<td><a href="../src/fight_figures.cpp">Figures</a></td>
+<td>The back of the traveller's head, Falk's expression, both sets of gloves, clothing, poses, blade, glint and impact</td>
+</tr>
+<tr>
+<td><a href="../src/fight_view.cpp">Presentation</a></td>
+<td>Status, controls, hints, slow timing label and the nearest-neighbour scaling to the window</td>
+</tr>
+<tr>
+<td><a href="../src/fight.cpp">Timing</a></td>
+<td>Windows, tells, counters, guard, stamina and consequences of contact</td>
+</tr>
+</tbody>
+</table></div>
+<p>Check the pose against the light and dark parts of all three backdrops. The knife needs to remain legible without the timing hint. Keep the gap between the near shoulder and the leading wrist. After a change, run <code>make story-stills</code> and inspect the images above. The roles and signature garments should agree in both the street and illustrated versions.</p>
+<h2 id="faces-and-rights">Faces and rights</h2>
+<figure><a href="../assets/illustration/visitors.png"><img loading="lazy" src="../assets/illustration/visitors.png" alt="The three new portrait cells in their runtime order"></a><figcaption>The three new portrait cells in their runtime order</figcaption></figure>
+<p>The three figures are modified versions of Eisenberg’s own resident rigs. The original head and hand base has a documented CC0 source. The <a href="../assets/ART-CREDITS.md">art credits</a> identify it and the other source materials. The dialogue portraits above were rendered from the GLBs. The original six painted portraits are retained. All three new people have a three-hole button in the mesh. It can take a close look to make it out in the snow.</p>
+<h2 id="working-alongside-an-artist">Working alongside an artist</h2>
+<ol>
+<li>Open <a href="../Play%20from%20Project.command">Play from Project.command</a> and <a href="../Watch%20Models.command">Watch Models.command</a>. The installed app has its own resources. Follow the <a href="../assets/README.md">art workshop</a> when changing a master. Keep the existing joints, origin and front direction. Preserve names starting with <code>Splice</code> on the cabinet and <code>Eyepiece</code> on the telescope.</li>
+<li>Change the relevant master. Use the workshop export command or the model watcher to publish the GLB and preview. If the model is temporarily unavailable, finish the export and press <strong>F5</strong>. The model loader shows the failing path. It waits for usable art before resuming the scene. <strong>F8</strong> reloads the writing independently.</li>
+<li>Check scale and moving parts with <strong>F6</strong> and then inspect the same place on foot. A correct isolated preview does not guarantee a working approach. Check the interaction from every intended side and from the neighbouring object.</li>
+<li>After a visitor changes, <code>make portraits</code> rebuilds the three portrait cells using the renderer and <a href="../tools/portraits.cpp">portrait assembly tool</a>. Verify the crop before publishing. Run <code>make test test-play test-visibility</code> on this Mac after placement changes. Use <code>make story-stills desk-stills</code> for the captured examples and <code>make guides</code> to refresh this reading copy.</li>
+</ol>
+<p><a href="../research/index.html#library">Full catalogue</a> · <a href="../assets/story/">Authored story</a> · <a href="Testing.html">Reproduction guide</a></p>
+<footer><a href="#top">↑ &nbsp; Back to top</a><a href="../docs/Testing.html">Testing and release &nbsp; →</a></footer></article></main>
+<script>
+document.documentElement.classList.add('js')
+const toggle=document.querySelector('.navtoggle'),nav=document.querySelector('.side')
+toggle.onclick=()=>{
+ const expanded=nav.classList.toggle('expanded')
+ toggle.setAttribute('aria-expanded',expanded)
+ toggle.textContent=expanded?'Close':'Contents'
+}
+const marks=[...document.querySelectorAll('.parts a')].map(a=>[a,document.getElementById(a.hash.slice(1))])
+const progress=document.getElementById('progress')
+function position(){
+ let current
+ for(const [a,h] of marks)if(h&&h.getBoundingClientRect().top<innerHeight*.3)current=a
+ for(const [a] of marks){if(a===current)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')}
+ const length=Math.max(document.documentElement.scrollHeight-innerHeight,1)
+ progress.style.transform='scaleX('+Math.min(1,Math.max(0,scrollY/length))+')'
+}
+window.addEventListener('scroll',position,{passive:true})
+window.addEventListener('resize',position)
+position()
+document.querySelectorAll('.gallery').forEach(figure=>{
+ const pic=figure.querySelector('img'),link=figure.querySelector('a'),text=figure.querySelector('figcaption')
+ const buttons=figure.querySelectorAll('button')
+ buttons.forEach(btn=>btn.onclick=()=>{
+   buttons.forEach(b=>b.setAttribute('aria-pressed',b===btn))
+   pic.src=link.href=btn.dataset.url
+   text.textContent=pic.alt=btn.dataset.text
+ })
+})
+</script></body></html>

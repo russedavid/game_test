@@ -1,0 +1,7 @@
+Eisenberg, December 1984
+
+A butter-yellow West German public telephone booth sits in the grit beside the market bus stop. Match the snow-laden booth in the lower frame of img3.jpg and the blue-grey dusk of img2.jpg. The room behind its cold glass should feel just large enough for a person in a heavy coat.
+
+Round over the steel corner posts. Chip through the ochre enamel at boot height, leave cold aluminium along the sightlines, and set TELEFON in dark, widely spaced lettering on aged opal signs. Put a black Bakelite handset, armoured lead, coin slots, pushbuttons, a tariff card and a heavy local directory within reach. Layer local rail and film notices off-centre. Let wind carve the snow at the roof edge and leave frost around the perimeter of the panes. Keep the front open and the payphone visible through the side.
+
+Use real-world metres. Place the origin at pavement level, the opening toward Blender -Y and the roof near 2.75 m. Organise the source into editable mechanical assemblies, with packed albedo maps and live bevels. Export an embedded Y-up glTF for the game.

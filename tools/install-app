@@ -1,0 +1,51 @@
+#!/usr/bin/env python3
+"""Install the self-contained Mac build without coupling it to the source tree."""
+import argparse
+from hashlib import sha256
+from pathlib import Path
+import subprocess
+import tempfile
+
+root = Path(__file__).resolve().parents[1]
+package = root / 'Eisenberg.app'
+destination = Path.home() / 'Applications' / package.name
+receipt = root / 'build' / 'installed-app.sha256'
+
+
+def signature(bundle):
+    subprocess.run(['/usr/bin/codesign','--verify','--strict',str(bundle)],check=True)
+    return sha256((bundle / 'Contents/MacOS/Eisenberg').read_bytes()).hexdigest()
+
+
+def install(refresh):
+    # Only refresh an installation made by this checkout. A copy at the
+    # same path may belong to a different project or have been replaced.
+    if refresh and not (receipt.is_file() and destination.exists()):
+        return
+    if destination.is_symlink() or (destination.exists() and
+            (not receipt.is_file() or receipt.read_text().strip() != signature(destination))):
+        raise SystemExit(f'Existing application at {destination} is unmanaged or changed. Left intact.')
+    expected = signature(package)
+    destination.parent.mkdir(parents=True,exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=destination.parent,prefix='.eisenberg-') as tmp:
+        staged = Path(tmp) / package.name
+        subprocess.run(['/usr/bin/ditto',str(package),str(staged)],check=True)
+        if signature(staged) != expected:
+            raise SystemExit('Build changed during installation.')
+        previous = Path(tmp) / 'previous.app'
+        if destination.exists():
+            destination.rename(previous)
+        try:
+            staged.rename(destination)
+        except OSError:
+            if previous.exists():
+                previous.rename(destination)
+            raise
+    receipt.write_text(expected+'\n')
+    print(f'Installed {destination}')
+
+
+if __name__ == '__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--refresh',action='store_true')
+    install(parser.parse_args().refresh)

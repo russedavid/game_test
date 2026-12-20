@@ -1,0 +1,2 @@
+A cold black touring bicycle with steel spokes and leather saddle. Mark the paint with slush and road salt, add burgundy accents and a luggage strap.
+Rebuild the existing geometry of the 1984 district as editable Blender meshes. Use painted corner values, cold blue shadows and worn edges. Scale in metres, front toward -Y.

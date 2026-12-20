@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eisenberg · Story atlas</title>
+<style>
+:root{--ink:#18272b;--muted:#526469;--good:#32685a;--red:#984626;--cream:#f6f0df;--line:#d4cdb9;--amber:#ffc77d;--rail:304px}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{background:var(--cream);color:var(--ink);font:16px/1.52 system-ui,sans-serif;margin:0}
+a{color:var(--good);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:var(--red)}
+nav{position:fixed;inset:0 auto 0 0;width:var(--rail);overflow:auto;background:var(--ink);color:#f6f0df;scrollbar-color:#547278 transparent}
+nav header{position:sticky;top:0;padding:22px 22px 15px;background:var(--ink);border-bottom:1px solid #485556;z-index:2}
+nav header>a{color:var(--amber);text-decoration:none;display:block;font:700 12px/1.4 system-ui,sans-serif;letter-spacing:.16em}
+nav header b{display:block;font:26px/1.5 Georgia,serif;margin:3px 0 9px}
+input{width:100%;color:#fff;background:#0d191c;border:1px solid #4a6062;font:inherit;padding:8px 10px}input::placeholder{color:#acbec0}
+nav details{border-bottom:1px solid #485556}summary{padding:13px 22px;color:var(--amber);cursor:pointer;font-weight:600}
+nav details a{display:block;padding:6px 20px;color:#edefdf;border-left:3px solid transparent;font-size:14px;text-decoration:none}
+nav details a[aria-current],nav details a:hover{background:#334548;color:var(--amber);border-color:var(--amber)}
+nav span{font-size:12px;color:#96b5b2;display:block}nav p{padding:0 22px;font-size:14px}
+main{margin-left:var(--rail);padding:44px clamp(24px,5vw,94px)}
+section{max-width:940px;margin:auto auto 65px;scroll-margin:28px}
+.js section{display:none}.js section.active{display:block}
+h1,h2,h3{line-height:1.16;letter-spacing:-.02em;font-weight:400;font-family:Georgia,serif;text-wrap:balance}
+h1{font-size:clamp(32px,4vw,56px);margin:14px 0 20px}h2{font-size:29px;margin:34px 0 15px}h3{font-size:22px;margin:4px 0 12px}
+.lead,blockquote{font:21px/1.55 Georgia,serif;margin:18px 0 22px}blockquote{border-left:3px solid #b7915d;padding:4px 0 4px 20px}
+.hat,b.tag{font:700 12px/1.5 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.13em;color:var(--red)}b.tag{margin-right:12px}
+p{margin:8px 0 16px}small,.source{font-size:14px;color:var(--muted)}
+.source a{color:inherit}
+article{border-top:1px solid var(--line);padding:16px 0 20px}
+article p{margin:6px 0}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.grid>a{display:flex;flex-direction:column;background:#e9e2cd;padding:15px 17px;justify-content:space-between;gap:9px;text-decoration:none}
+.grid>a:hover{background:#e1d3b3}
+.grid strong{font:21px/1.2 Georgia,serif}code,pre{font:15px/1.55 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+code{background:#eae3ce;padding:2px 4px}pre{background:#1b2b2f;color:#f8eace;padding:18px 20px}
+.row{display:grid;grid-template-columns:122px 1fr;gap:10px;margin:6px 0}
+.row>*{min-width:0;overflow-wrap:anywhere}
+.row b{font-size:14px;color:var(--muted)}.row a{font-family:ui-monospace,monospace}
+.line{padding:7px 0;border-bottom:1px solid var(--line)}
+.line a{margin-right:8px}
+.ribbon{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;border-block:1px solid var(--line);padding:13px 0;color:var(--muted);font-size:14px}
+.lab{background:#ebe4cf;margin:24px 0 30px;padding:clamp(14px,3vw,28px);border-top:3px solid #a26742}
+.lab h2{margin:0 0 14px;font-size:27px}.controls,.marks,.stat{display:flex;justify-content:space-between;align-items:baseline;gap:6px}
+.lab label,.marks,.stat span{font-size:13px;font-weight:600;color:#344a4e}
+.lab input[type=range]{padding:4px 0;accent-color:#9b462a;background:transparent;border:0;cursor:pointer}
+#stamp{font:28px Georgia,serif;color:var(--red);font-variant-numeric:tabular-nums}
+.jump{display:flex;gap:5px;flex-wrap:wrap;margin:14px 0}
+.lab button,.lab select{padding:8px 11px;font:600 13px system-ui;cursor:pointer;background:var(--ink);color:#fff7ed;border:0;border-radius:2px}
+.lab select{margin-left:14px}.lab button:hover,.lab button:focus-visible{background:var(--good)}
+.plays{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,202px),1fr));gap:9px}
+.play{background:#faf6e9;padding:15px}.play h3{color:var(--red);font-size:21px}
+.stat{padding:7px 0;border-top:1px solid var(--line);font-size:14px}.stat b{font-weight:500;text-align:right}
+.lab p:last-child{margin:16px 0 0}.lab details{background:var(--cream);margin-top:16px}.lab details[open]{padding:0 20px 20px}.lab summary{color:var(--red);padding:14px 12px}
+.lab details[open] summary{padding-inline:0}.lab article{margin:20px 0 0;padding-bottom:0}
+@media(max-width:780px){nav{position:static;width:100%;max-height:35vh}nav header{padding:12px 18px}nav header b{font-size:22px}main{margin:0;padding:20px}.row{grid-template-columns:92px 1fr}}
+@media print{nav{display:none}main{margin:0;padding:0}.js section{display:block;break-before:page}article{break-inside:avoid}}
+.plate{display:grid;grid-template-columns:1fr 1fr;gap:1.1em;align-items:center}.plate img{width:100%;height:auto;display:block}
+#deadline-check label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600}
+#deadline-check select{color:var(--ink);border:1px solid #91816c;border-radius:4px;background:#fcf6e7;padding:.48rem;font:inherit}
+#deadline-output article{margin-top:1.2em;padding-top:1.3em}
+@media(max-width:720px){.plate{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav aria-label="Story atlas">
+<header><a href="#start">EISENBERG &nbsp; / &nbsp; STORY ATLAS</a><b>@@TITLE@@</b>
+<input aria-label="Find scenes and fields" type="search" placeholder="Find a name, field or line" id="q"></header>
+<p id="empty" hidden>No matching entries.</p>
+@@INDEX@@
+</nav>
+<main>
+@@PAGES@@
+</main>
+<script>
+const nav=[...document.querySelectorAll('nav details a')], input=document.querySelector('#q');
+const page=a=>document.getElementById(a.hash.slice(1));
+const contents=nav.map(a=>(a.innerText+' '+page(a).innerText+' '+page(a).textContent).toLowerCase());
+function filter(){
+  const term=input.value.toLowerCase().trim();
+  nav.forEach((a,i)=>a.hidden=term.length>0&&!contents[i].includes(term));
+  document.querySelectorAll('nav details').forEach(group=>{
+    group.hidden=![...group.querySelectorAll('a')].some(a=>!a.hidden);
+    group.open=!!term||!!group.querySelector('[aria-current]')||group.dataset.default==='open';
+  });
+  document.querySelector('#empty').hidden=nav.some(a=>!a.hidden);
+}
+function display(){
+  const target=document.getElementById(location.hash.slice(1));
+  const now=target?.tagName==='SECTION'?target:document.getElementById('start');
+  document.querySelectorAll('main section').forEach(s=>s.classList.toggle('active',s===now));
+  nav.forEach(a=>{if(page(a)===now)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  filter();
+  document.title=now.querySelector('h1').textContent+' · Eisenberg';
+  window.scrollTo(0,0);
+}
+document.documentElement.classList.add('js');
+input.addEventListener('input',filter);
+window.addEventListener('hashchange',display);
+display();
+// Values are recorded by the native rules engine during make atlas.
+const minute=document.querySelector('#minute');
+if(minute){
+  const plays=[...document.querySelectorAll('.play')].map(el=>({rows:JSON.parse(el.querySelector('script').textContent),out:el.querySelector('output')}));
+  function showTime(){
+    const m=Number(minute.value);
+    document.querySelector('#stamp').textContent=plays[0].rows[m][0];
+    minute.setAttribute('aria-valuetext',plays[0].rows[m][0]);
+    for(const {rows,out} of plays){
+      const [clock,leg,timer,where,walk,alert,line,sky,copy,fate]=rows[m];
+      const result=[['Falk',leg],['Time on leg',Number(timer)?timer+' min':'–'],['Tenant',where],['To arrival',Number(walk)?walk+' min':'–'],['Attention',alert+' / 5'],['Trunk',line],['Sky',sky],['Spare',copy],['Breach',fate]];
+      out.replaceChildren();
+      for(const [term,value] of result){
+        const row=document.createElement('div'),label=document.createElement('span'),v=document.createElement('b');
+        row.className='stat';label.textContent=term;v.textContent=value;row.append(label,v);out.append(row);
+      }
+    }
+  }
+  minute.oninput=showTime;
+  document.querySelectorAll('[data-skip]').forEach(btn=>btn.onclick=()=>{minute.value=btn.dataset.skip;showTime()});
+  showTime();
+}
+const settings=[...document.querySelectorAll('#deadline-check select')]
+if(settings.length){
+  function outcome(){
+    const key=settings.map(s=>s.selectedIndex).join('')
+    document.querySelectorAll('[data-clock]').forEach(s=>s.hidden=s.dataset.clock!==key)
+  }
+  settings.forEach(s=>s.onchange=outcome)
+  document.querySelectorAll('[data-test]').forEach(b=>b.onclick=()=>{
+    settings.forEach((s,i)=>s.selectedIndex=Number(b.dataset.test[i]))
+    outcome()
+  })
+  outcome()
+}
+const seeds=document.querySelector('#gap-seed');
+if(seeds){
+  const samples=[...document.querySelectorAll('#gap-runs article')];
+  for(const sample of samples)seeds.add(new Option('Seed '+sample.dataset.seed,sample.dataset.seed));
+  seeds.onchange=()=>samples.forEach(sample=>{sample.hidden=sample.dataset.seed!==seeds.value;sample.querySelector('details').open=false});
+  seeds.onchange();
+}
+</script>
+</body>
+</html>

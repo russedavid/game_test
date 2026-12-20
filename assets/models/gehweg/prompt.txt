@@ -1,0 +1,2 @@
+One raised square pavement block of stagged granite flagstones, icy at its edges. Desaturated colours and scuffed surfaces.
+Rebuild the existing geometry of the 1984 district as editable Blender meshes. Use painted corner values, cold blue shadows and worn edges. Scale in metres, front toward -Y.

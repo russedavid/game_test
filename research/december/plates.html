@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>December plates · Eisenberg</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<style>
+:root{color-scheme:dark;--ochre:#dbad77;--rule:#78959d5c;--pale:#efe8d8;--blue:#92a9ae}
+*{box-sizing:border-box}
+body{margin:0;background:#101a1f;color:var(--pale);font:15px -apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+main{max-width:1520px;margin:auto;padding:36px clamp(16px,4vw,65px) 31px}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--ochre);outline-offset:3px}
+header,footer,summary,figcaption,h2{display:flex;align-items:center;justify-content:space-between}
+header{gap:19px;padding-bottom:8px}
+header img{width:48px}
+h1,h2,figure,figcaption,p{margin:0}
+h1{font:small-caps 47px/1 Georgia,serif;letter-spacing:.045em}
+header span,footer,h2,small{font:12px/1.3 'SFMono-Regular',Consolas,monospace;letter-spacing:.16em;text-transform:uppercase}
+header div{flex:1}
+header span{display:block;font-size:11px;color:var(--blue);margin-top:7px}
+header a,footer a{color:var(--ochre);border-bottom:1px solid var(--rule);padding:5px 0}
+header a:hover,footer a:hover{color:var(--pale);border-color:var(--pale)}
+h2{color:var(--ochre);margin:23px 0 12px;letter-spacing:.218em}
+h2:after{content:"";height:1px;background:var(--rule);flex:1;margin-left:15px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.4vw,19px)}
+.grid.people{grid-template-columns:repeat(4,minmax(0,1fr))}
+figure{display:block;width:100%}
+.art{display:flex;aspect-ratio:10/7;background:#1b2830;overflow:hidden;align-items:stretch}
+.art img{display:block;object-fit:cover;min-width:0;width:100%;height:100%}
+.people .art{aspect-ratio:1.59/1}
+.people .art img:first-child{width:62.89%}
+.people .art img+img{width:37.11%;object-position:50% center}
+.people a[data-id=helfer1] img+img{object-position:47% center}
+figcaption{font:21px/1.22 'Iowan Old Style',Georgia,serif;padding:10px 1px 6px;gap:11px;letter-spacing:-.015em}
+small{color:var(--ochre);font-size:11px}
+figcaption span{flex:1}
+figcaption:after{content:'↗';color:var(--blue);font:16px Arial}
+.grid a:hover figcaption,.grid a:hover figcaption:after{color:var(--ochre)}
+.grid a:hover .art{outline:1px solid var(--ochre)}
+.art.alert{padding:24px;line-height:1.6;color:#efb688;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--rule);color:var(--blue);margin-top:21px;padding-top:15px;font-size:11px;letter-spacing:.08em;gap:14px;flex-wrap:wrap}
+@media(max-width:995px){
+ h1{font-size:38px}figcaption{font-size:16px;gap:7px}small{font-size:10px}
+}
+@media(max-width:765px){
+ main{padding-top:20px}header img{width:31px}
+ h1{font-size:31px}header{gap:10px}header a{font-size:12px}header span{font-size:9px}
+ .grid,.grid.people{grid-template-columns:repeat(2,minmax(0,1fr))}
+ h2{font-size:10px}figcaption{font-size:15px;gap:6px}
+}
+@media(max-width:495px){
+ .grid{grid-template-columns:1fr}.grid.people figcaption:after{display:none}.grid.people figcaption{font-size:14px}
+ header a{display:none}
+}
+@media print{@page{size:A3;margin:8mm}body{print-color-adjust:exact;-webkit-print-color-adjust:exact}main{padding:16px}figcaption{font-size:16px}}
+</style>
+<script src="data/index.js"></script>
+</head>
+<body><main>
+<header><img src="mark.svg" alt=""><div><h1>Eisenberg</h1><span>December 1984 &nbsp; / &nbsp; Model studies</span></div><a href="index.html">Open the 3D viewer ↗</a></header>
+<section><h2>Interiors</h2><div class="grid" id="rooms"></div></section>
+<section><h2>People</h2><div class="grid people" id="people"></div></section>
+<section><h2>Creatures</h2><div class="grid" id="animals"></div></section>
+<section><h2>Equipment</h2><div class="grid" id="equipment"></div></section>
+<footer><span>13 models &nbsp; / &nbsp; Raylib studies and painted portraits</span><a href="../../docs/December-assets.html">Model files and credits ↗</a></footer>
+</main>
+<script>
+const index=window.eisenbergIndex;
+const items=[
+  ['rooms','vermittlung','Telephone exchange'],
+  ['rooms','wohnung12','No. 12, above the cinema'],
+  ['rooms','sortierraum','Sorting room'],
+  ['people','franz','Franz','december/franz'],
+  ['people','telefonistin','The operator','december/telefonistin'],
+  ['people','helfer1','District courier','people/carrier'],
+  ['people','helfer2','The older woman','people/hostess'],
+  ['animals','aderbaum','The switchboard animal'],
+  ['animals','untermieter','The tenant below'],
+  ['animals','schneemaul','Hollow snowdrift'],
+  ['equipment','postwagen','District mail van'],
+  ['equipment','relais','Relay station'],
+  ['equipment','stimmen','Forty voice cylinders']
+];
+const proofs={schneemaul:['2432cf502509657bdde06aed0037ca519390c62848ba35bb9e7bdde265aef21a','Open'],postwagen:['d7efb74f8b59d4c6b4ceaf0c40671af7409c916120d70395a21fb90e68d41f6e','Cargo']};
+items.forEach(([group,id,title,portrait],i)=>{
+ const a=document.createElement('a');
+ a.dataset.id=id;a.href='index.html#'+id;a.setAttribute('aria-label','Inspect '+title);
+ a.innerHTML='<figure><div class="art"></div><figcaption><small></small><span></span></figcaption></figure>';
+ a.querySelector('small').textContent=String(i+1).padStart(2,'0');
+ a.querySelector('figcaption span').textContent=title;
+ const box=a.querySelector('.art'), model=index?.models?.[id];
+ const error=text=>{box.className='art alert';box.textContent=text;};
+ function image(path,alt){
+    const im=new Image();
+    im.alt=alt;im.onerror=()=>error('Preview unavailable for '+id+'.');im.src=path;box.append(im);
+ }
+ if(!model || model.error)error(model?.error||index?.error||'No index for '+id);
+ else {
+   if(portrait)image('../../assets/illustration/'+portrait+'.png',title+', portrait');
+   const proof=proofs[id];
+   image(proof?.[0]===model.sha?'../../Gallery/December/'+proof[1]+'.png':'../../assets/models/'+id+'/preview.png',title+', rendered model');
+ }
+ document.getElementById(group).append(a);
+});
+</script></body>
+</html>

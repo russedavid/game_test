@@ -1,0 +1,11 @@
+#!/bin/sh
+# Rebuild the browser code only. npm packages stay in the disposable build tree.
+set -eu
+cd "$(dirname "$0")/../.."
+work=build/december/website
+if ! test -x "$work/node_modules/.bin/esbuild" || ! test -d "$work/node_modules/three"; then
+    npm install --prefix "$work" --no-fund --no-audit --save-exact esbuild@0.25.11 three@0.180.0
+fi
+export NODE_PATH="$PWD/$work/node_modules"
+"$work/node_modules/.bin/esbuild" tools/december/studio.js --bundle --minify --charset=utf8 --target=es2021 --legal-comments=eof --outfile=research/december/studio.bundle.js
+cp "$work/node_modules/three/LICENSE" research/december/THREE-LICENSE.txt

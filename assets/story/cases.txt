@@ -1,0 +1,272 @@
+# name seed moves => final_page [expected facts]
+# @ is a physical visit in the author's model. +N advances the street clock.
+# The player must walk. Timed contests name the outcome for this rules replay.
+Gap 18 @phone ring wait => phone episodes=1 target=flat stain=copper minute=7 heard_secret=no gap_source=listener ear=bound
+Cold_line 14 @cabinet probe => cabinet episodes=1 target=door heard_secret=no
+Ridge 7 @scope coin ridge @scope line => scope episodes=1
+First_bus 1 leave => departure match=no
+Room_six 12 @bell pay @book sleep => night bed=paid coins=1
+Cupboard 24 @bell tea @marta warm @bell pay @book company => company_end tea=shared
+Operator 7 @phone trunk number_request directory_help polite @phone first => report operator=trust
+Telephone 24 @hall write @phone ring alias door => downstairs target=door
+Test_sheet 3 @cabinet copy_log @hall write @notes pair @phone ring alias door @tenant junction check settle say @bus public_depart => square_end match=proved
+Private_column 21 @cabinet copy_log @liese tell sign @letters send_note @phone district => column note=posted
+Price 17 @marta answer practice faith hearing ask_lodger publish @cabinet copy_log @letters send_log @phone indiscreet => leak_end promise=broken
+Understood 55 @cabinet copy_log @hall write @notes pair @phone ring alias door @tenant junction check settle trade @bus companion => agreement_end
+Back_away 3 @driver newface search name outsider met @porter passenger name press push withdraw => away fight=fled
+Survive 19 @driver newface search name outsider met @porter passenger name press push stand disarm mercy tell => true_name fight=won match=proved
+Wound 12 @driver newface search name outsider met @porter passenger name press push stand injury @bell wound => bandage wound=dressed
+Run 5 @driver newface search name outsider met @porter passenger name press push stand retreat => away fight=fled
+Shout 6 @bell tea @marta warm @driver newface search name outsider met @marta concerned @porter:marta passenger name press push stand call => intervened fight=stopped
+Snow 2 @memorial spoons @street hare @emil prize => winner farce=yes hares=1
+Watch 5 @driver newface search name outsider met @porter passenger name @porter shadow +7 @porter delivery @notes door => thread_door followed=yes
+Two_pins 1 @watcher study @porter look @marta answer practice faith hearing ask_lodger @notes people => thread_pin link_pin=yes
+Quiet 6 @marta answer practice faith stay => beside refuge=yes
+Ally 3 @marta answer practice faith stay @driver newface search name outsider met @marta concerned @porter:marta passenger name press push shout => intervened defence=yes
+On_schedule 7 +72 @tenant lapel => coat target=post
+On_foot 42 @street coin @driver change @news buy @hall write @phone ring alias door @tenant intro => courtesy town=1
+Privacy 73 @cabinet disconnect @phone time => clock_voice wire=private
+Newspaper 42 @news buy @liese news write => number number=yes
+Missed 17 +100 @phone empty => nobody target=gone
+Outside 3 @cabinet disconnect @kino try_key @lamps dim @screen focus @screen draw @usher touch @usher steal @cans read @cans soak @motor release @motor first_seam next_seam final_seam +108 @phone restored => outward line=live
+Follow_and_confront 9 @driver newface search name outsider met @porter passenger name @porter shadow +7 @porter delivery @notes door @landing knock @tenant evidence test => doorman match=proved
+Knife_evidence 25 @driver newface search name outsider met @porter passenger name press push stand disarm @street wrap @liese steel @landing knock @tenant knife names => which_name blade=editor match=proved
+Public_record 28 @driver newface search name outsider met @porter passenger name press push stand disarm @street wrap @liese steel @phone first => report blade=editor
+Brass 7 @scope coin cap @scope ridge @scope line @notes glass @emil lid measure_stars her_star @emil borrow @scope remove @scope attach @scope remove @emil return_lens => wrapping ocular=returned glassmark=matched
+Rail 7 @scope coin ridge @scope line @scope cap @notes glass @watcher ask_stars left => release viewing=refused
+Watching 7 @scope coin ridge @scope line @scope cap @notes glass @watcher ask_stars recruit => enlist viewing=reserved
+Eyepiece 7 @scope coin ridge @scope line @scope cap @notes glass @emil lid @emil borrow @scope remove @watcher offer @bus leave => departure ocular=given
+Second_opinion 7 @scope coin ridge @scope line @scope cap @notes glass @emil demonstrate => witness_mark viewing=open
+At_the_rail 7 @scope coin cap @scope ridge @scope line @notes glass @cabinet copy_log @liese tell sign @hall write @notes pair @landing knock @tenant junction check why brass cost_hand settle bring => official encounter=exposed
+Hospital 7 @scope coin cap @scope ridge @scope line @notes glass @cabinet copy_log @hall write @notes pair @landing knock @tenant junction check @tenant brass end_glass say => public
+Phone_private 55 @cabinet disconnect @phone ring wait_clear invite => downstairs wire=private
+Late_interest 2 @cabinet disconnect @kino try_key @lamps dim @screen focus @screen draw @usher touch @usher steal @cans read @cans seize @motor release @motor first_seam next_seam final_seam +108 @marta now practice faith hearing2 => answer2
+All_three 12 @driver newface search name @bell message_desk question @liese street personal name no => discretion_press asked_driver=yes asked_desk=yes asked_paper=yes
+Window_gap 1962222640 @driver newface search name outsider @hall write @landing knock @tenant voss why confess quiet_us => tenant episodes=1 encounter=exposed backed=scattered answer=retreat
+Test_tone 9 @phone time @cabinet disconnect @phone time => clock_voice line_test=yes wire=private socket=private
+Remote_cut 288299755 @cabinet probe line_b signal anonymous => no_name wire=private socket=bridged
+Failed_clear 1236828064 @cabinet probe line_b signal => challenge operator=doubt
+Early_walk 1 @driver newface search name outsider met @porter passenger name press +39 => porter target=crossing crossing=9
+Private_wait 1 +40 @phone ring wrong address door => downstairs target=door
+On_his_terms 1501510618 @driver newface search name outsider @hall write @landing knock @tenant voss why confess quiet_us terms deal => agreement encounter=deal pledge=bargain
+No_names 1501510618 @driver newface search name outsider @hall write @landing knock @tenant voss why confess quiet_us terms refuse_bargain pass dropped take => visitor renounced=thread
+Wrong_number 117 @hall vogel @phone vogel message => child alias=no match=no entry=203
+Neighbours 1828517727 @hall brand @phone brand rooms ask @phone brand up @landing knock => invitation_door code_source=neighbour target=door match=no
+Firm_no 3639970502 @phone brand rooms @phone brand up => privacy_first brand=angry
+Tuner 8 @watcher study @porter look @watcher pair @hall keys @phone keys ivory => keymaker keyboard=yes piano=yes
+Optician 8 @scope coin ridge @hall optician @phone optician glass @scope cap => brass_view glassmark=marked optics=yes
+Numbers 3 @hall volkmann @phone volkmann @hall wagner @phone wagner @hall chemist @phone chemist => pharmacy entry=438 match=no
+Apology 17 @landing fail_bell @hall brand @phone brand sleep => apology town=1 courtesy=yes
+Missed_by_minutes 1976215181 +61 @cabinet probe test_man keep withhold relay_message decline => trace meeting=none target=crossing
+Leave_word 1976215181 +61 @cabinet probe test_man keep query relay_message verify => trace chart=yes meeting=none target=crossing
+A_room 5 @porter mild rate week => week alert=0 flinch=no match=no
+A_seat 5 @porter mild wait tea_price => tea_price alert=0 flinch=no
+The_knot 5 @porter look @porter button holes => holes alert=0 flinch=no
+Courtesy 17 @watcher time good_day @watcher watch_left company meaning pain => obliged meeting_talk=yes
+Driver_trust 7 @street coin @driver change run search quiet met @porter passenger where => room_hint pickup=yes flinch=no alert=0
+Falk_declines 9 @driver newface search name outsider met @porter passenger mistaken => leave_pickup flinch=no alert=0
+Blue_bell 1 @street coin @driver change run search quiet met @porter shadow +7 @porter delivery @porter bell test => reflex flinch=yes door_talk=yes
+Falk_returns 1 @driver newface search name outsider met @porter passenger name press push stand disarm @porter disarmed mercy tell @landing knock @tenant proof why ask_price tell_him death withheld settle => settle hospital=yes
+Marta_knows 11 @marta answer practice faith stay @driver newface search name outsider met @porter passenger name @marta witness => help witness=offered
+For_a_cut 7 @driver newface search name outsider met @porter passenger name press push stand injury @phone chemist bandages => bandages wound=cut
+Windows_closed 1 @cabinet copy_log @hall write @notes pair @landing knock @tenant junction check settle say ask_window => window_closes backed=scattered
+Witness_tape 1 @cabinet probe @cabinet copy_log @hall write @notes pair @landing knock @tenant junction check settle say testify => neighbours window_reason=tape heard_secret=yes
+Misstep 1 @driver newface search name outsider @hall write @phone ring name => evasion booth=yes match=likely
+Give_away 2 @driver newface search name outsider @hall write @phone ring name => admit match=proved
+Two_friends 1 @driver newface search name outsider met @porter passenger name @porter shadow @watcher study @watcher pair @watcher voss => warned watch=warned
+Reset_topic 5 @porter mild rate week @porter warm @porter courtesy_stop => courtesy_stop flinch=no alert=0
+Unremarkable 11 @locals ask_home @driver last_run @watcher time good_day @liese street records @bell tea @marta warm => share alert=0 match=no
+Street_wait 4 +72 @tenant collection => collection match=no alias=no placed=no
+Hand_over 6 @porter shadow @porter spotted cool => leave_him fight=none
+Keep_distance 6 @porter shadow @porter spotted push withdraw => away fight=fled
+Ordinary_news 13 @news buy @liese news => reading number=no alert=0
+No_shortcut 1 @phone ring wrong address => address match=no alert=0
+Births_and_deaths 12 @bell lodging tenant where death_notices => death_notices spoke_lodger=yes
+Door_step 1 @landing fail_bell upstairs => upstairs
+Whose_number 8 @phone trunk number_request lost_name => lost_name alias=no
+Receipts 3 @phone hotel lobby_call @phone paper local_page @phone vogel wrong_phone => wrong_phone match=no
+After_a_pause 11 @marta answer practice faith stay @driver newface search name outsider met @porter passenger name @marta witness @porter:marta again push shout => intervened fight=stopped
+Hidden_in_plain_sight 7 +72 @tenant collection @tenant pardon => pardon placed=no match=no alias=no
+Desk_and_address 24 @hall write +72 @tenant locate check_name tenant => tenant placed=yes match=no
+Saturday_alone 10 @driver newface search name outsider +72 @tenant walk_up identify tenant => tenant placed=yes match=likely
+Post_scene 8 +90 @tenant collected => collected match=no alias=no
+A_warm_wait 15 @marta answer pass @bus leave => departure kin=no
+A_call_first 15 @bell tea @marta warm call practice faith hearing2 => answer2 kin=yes
+Talk_after_failure 17 @driver newface search name outsider met @porter passenger name @porter again cool => leave_him alert=2
+# Other side of the screen. All paths cross the auditorium physically in the UI.
+Abandon 4 leave => departure fate=lost
+Only_words 3 @cabinet copy_log @hall write @notes pair @phone ring alias door @tenant junction check settle say @bus public_depart => square_end encounter=exposed fate=lost
+No_second 9 @cabinet disconnect @kino try_key @lamps dim @screen focus @screen draw @usher touch @usher steal @motor release @motor first_seam next_seam final_seam @motor view => sky_opens fate=lost spool=severed
+Tin 7 +12 @fire listen_glass @fire rescue @cabinet disconnect @lamps red @screen focus @screen draw @usher touch @usher steal @breaker read_order @cans read @cans tin @motor release @motor first_seam next_seam final_seam @motor lights_up => matinee fate=saved copy=held
+Voices 18 @kino try_key @lamps dim @screen focus @screen draw @usher touch @usher steal @breaker read_order @breaker pull @cans read @cans soak @motor release @motor first_seam next_seam final_seam @motor survivors => quiet_houses fate=cost copy=drowned
+Mail_recall 3 @cabinet disconnect @kino try_key @lamps dim @screen focus @screen draw @usher touch @usher steal @breaker read_order +68 @letters bag seal_piece @docket manifest @docket withhold @motor release @motor first_seam next_seam final_seam @bus leave => departure fate=saved copy=seized
+Stag_in_road 19 +40 @street run_down => hoof herd=struck
+Slip_through 1 @kino try_key @lamps dim @screen focus @screen draw @usher touch @usher steal @cans read @cans seize => blister copy=drowned
+Wrapped 2 @kino try_key @lamps dim @screen focus @screen draw @usher touch @usher steal @cans read @cans seize => cold_metal copy=held
+Call_the_van 1 @phone trunk number_request directory_help polite @cabinet disconnect @kino try_key @lamps dim @screen focus @screen draw @usher touch @usher steal @cans read +76 @cans stop_van => stopped_van copy=seized
+Given_a_name 1 @driver newface search name outsider @hall write +72 @tenant walk_up introduced => courtesy match=likely
+# Ordinary rolls. Authors can change the preceding visits at the desk.
+On_the_record 116429714 @watcher study @landing knock @porter look @marta answer practice faith hearing ask_lodger @notes people @tenant private subject why => why
+Proof_and_terms 116429714 @watcher study @landing knock @porter look @marta answer practice faith hearing ask_lodger @notes people @tenant private subject settle => settle
+Open_window 116429714 @watcher study @landing knock @porter look @marta answer practice faith hearing ask_lodger @notes people @tenant private protest tenant => tenant
+No_spare_change 2961576434 @emil spoons @news buy @emil philosophy small2 @bell pay @emil key @scope credit => scope
+Counterfoil 1810593578 @porter shadow @watcher study @bench breathe @emil view observer why_trust @landing knock @fire warm @lamps dim @screen focus @tenant lapel @tenant voss @tenant reel settle => settle
+Darkroom 2 +63 @flatdoor rap usher_answer @carpet lift @carpet first_print @carpet next_print @carpet final_print @latch turn_key @washroom develop @liese photographs custody => custody_receipt last_stand=yes retained=yes
+Private_prints 2 +63 @flatdoor rap usher_answer @carpet lift @carpet stomp => stumble_step
+Trade_voices 3 @docket manifest @courier ticket +68 @flatdoor rap usher_answer @cylinders inventory @cylinders donate @courier offer_case sell_them => courier_case originals=given
+Protect_first 1 @landing knock @kino try_key @lamps dim @screen focus @flatdoor rap truth @cylinders inventory @cylinders in_phase @usher touch @usher steal @cans read @cans protected => washed originals=home
+Damage 1 @kino try_key @lamps dim @screen focus @screen draw @usher touch @usher steal @breaker read_order @breaker pull @cans read @cans soak @switchwoman damage_wire => restore_voice
+Last_resort 1 @kino try_key @lamps dim @screen focus @screen draw @usher touch @usher steal @cans read @aerial bypass +80 @aerial returnbag => amber_hold copy=seized
+Trace_wires 1 @patch tap @patch one_less two_less third_less => ordinary_calls pairs=3 braid=quiet
+Open_clock 1 @driver newface search name outsider met @porter passenger name press push stand disarm @street wrap +12 @fire listen_glass @fire rescue @franz knife_key => clock_key
+Jam_van 1 @driver newface search name outsider met @porter passenger name press push stand disarm @street wrap +88 @van force_van => forced_van
+Call_later 1 @kino try_key @lamps dim @screen focus @screen draw @usher touch @usher steal @breaker read_order @breaker pull @cans read @cans soak @motor release @motor first_seam next_seam final_seam +108 @phone hush_line @phone local_only => dead_trunk
+Weather_report 19 +12 @driftbank edge => live_snow
+Frayed 1 +12 @lamps dim @aisle brush keep_moth @screen focus @usher touch @usher feed => first_row
+At_the_stroke 32 +108 @street here => last_hour fate=lost
+Missed_warning 18 @kino try_key @lamps dim @screen focus => screen warned=no episodes=1
+Back_to_listen 18 @kino try_key @lamps dim @screen focus replay => over_again warned=yes
+Too_confident 3 @landing knock @kino try_key @lamps dim @screen focus @emil observer why_trust @tenant lapel @tenant voss @tenant reel settle => settle retained=no
+From_the_drawer 1 @handbook record_hut @patch tap @patch one_less two_less third_less @cards read_cards @cards service_key => drawer_key warrant=ledger
+First_caller 1 +12 @fire listen_glass @fire rescue @franz coin_key +51 @flatdoor unlock @carpet lift @carpet stomp @latch push_in @washroom develop @tenant passport living say_yes first_line woman_speak clear_truth hold_fast say_no name_on_file find_operator @switchwoman first_call => call_ahead protected=yes
+Show_him 2 +12 @fire listen_glass @fire rescue @landing knock @lamps dim @screen focus @tenant recognise invited_picture show_projection => another_caller mercy=yes
+Proof_in_hand 2 +63 @flatdoor rap usher_answer @carpet lift @carpet first_print @carpet next_print @carpet final_print @latch turn_key @washroom develop @tenant passport print_one settle => settle match=proved
+No_address 1 +12 @fire listen_glass @fire rescue @franz coin_key +51 @flatdoor unlock @carpet lift @carpet stomp @latch push_in @washroom develop @tenant passport living say_nothing settle => settle mercy=yes
+No_more 1 +12 @fire listen_glass @fire rescue @franz coin_key +51 @flatdoor unlock @carpet lift @carpet stomp @latch push_in @washroom develop @tenant passport living say_yes settle => settle match=proved
+Ask_about_Franz 1 +12 @fire listen_glass @fire rescue @franz coin_key +51 @flatdoor unlock @housekeeper stop_woman => tell_hostess hostess=turned
+She_refuses 2 +12 @fire listen_glass @fire rescue @franz coin_key +51 @flatdoor unlock @housekeeper stop_woman => please_leave hostess=warned
+
+# A colon lists possible witnesses for this particular visit. A tilde
+# means sound only. The actual town computes its own list from positions.
+Busy_pavement 1 @phone.2:driver,porter ring wait clear_booth ask_cloth explain mark take_evidence @driver account trust keep_it +2 @bell give_details askfranz => where_franz ear=bound testimony=driver carried_word=desk voice_notice=yes splinter=kept
+Cloth_and_test 1 @phone:driver ring wait @driver accept seen_marks trust fetch +2 @switchwoman show_wire test_show test_more => below_patch alias=heard knows_door=yes pending_driver=no
+At_the_bus 1 @phone:driver,porter ring wait @driver accept ask_reception +2 @bell give_details saylittle => refuse_desk carried_word=desk
+By_himself 1 @phone.1 ring wait clear_booth own_cloth quiet_mark warn take_evidence @phone.0 => phone first_hand=none phone_warning=posted
+Return_to_glass 1 @phone.1 ring wait @phone.1 check_glass piece @switchwoman bleed test_show try_now => instructions_wire splinter=exchange mark_seen=yes
+Gap_no_account 18 @phone.3:driver,porter ring wait @driver time return_marks warn +2 @bell ignore_help => refuse_desk held_film=no knows_gap=yes heard_secret=no
+Tell_the_time 18 @phone:driver ring wait @driver distance @driver missed_clock call_hotel => driver_warn time_asked=yes
+Across_street 1 @phone.3:driver,~porter,2 ring wait @porter yes_noise @locals.2 help_local @locals.3 => locals saw_porter=noise local_2=none
+Heard_only 1 @phone:~driver ring wait @driver help_noise => wait_noise saw_driver=noise first_hand=none
+Falk_slips 1 @phone:porter ring wait @porter caution who => knew_him alias=heard knows_door=yes
+Name_the_line 1 @phone:porter ring wait @porter number deny_number => who_number falk_told=yes
+Marta_help 1 @phone:marta ring wait @marta tell askvoice => men_listen ear=bound
+Get_operator 1 @phone:liese ring wait @liese fetch @switchwoman what_test test_more => below_patch
+Emergency 1 @phone:driver ring wait clear_booth ask_cloth explain report verify @switchwoman what_test try_now => instructions_wire wire=private
+Call_from_ground 1 @phone:2 ring wait clear_booth own_cloth show_mark report rest => trace first_hand=locals
+No_claim 1 @phone ring wait @phone hold_away trunk service_ear => service_warning told_board=yes wire=private
+Clock_alarm 1 +12 @phone:driver time cut_before @switchwoman what_test test_more => below_patch speaks_clock=now wire=private
+Clock_again 1 +12 @phone time @phone hold_away time => clock_voice speaks_clock=later
+Her_version 1 @phone ring wait clear_booth own_cloth quiet_mark retreat @marta answer practice recognised explain_tape offer_trace agree_trace @switchwoman permission => promise_received voice_source=yes
+Her_silence 1 @phone ring wait @marta answer practice recognised explain_tape save_voice sit_tape => held_tape promise=private refuge=yes
+Read_clock 1 @phone ring wait @bell ear say_phone other askfranz => where_franz test_time=yes
+Filing_a_report 1 @phone:driver ring wait @driver account hide @liese street @liese ear_tip who_franz => off_record told_liese=yes
+Another_wire 1 @phone ring wait @bell wire ask_tweezers where_franz => where_franz splinter=shown
+The_book 33 @phone ring wait @switchwoman cannot_recall other_plug try_now => instructions_wire time_asked=yes heard_secret=no
+The_second_man 1 @phone ring wait line_a keep query allow record @tenant => appointment_ear tap_known=yes target=door
+Hands_off 1 @phone ring wait line_a end line_b ask cut forbid erase => trace wire=private
+No_Police 1 @cabinet:liese probe @liese trace_liese => contact_liese testimony=liese
+Blank_at_cabinet 14 @cabinet:liese probe @liese gap_liese => contact_liese gap_source=cabinet
+Lost_balance 1 @scope coin ridge @scope:emil,watcher line @emil lose worry @watcher earlier_lens updoor => keeper_info
+By_the_brass 2 @scope:emil,watcher coin cap @emil recount her measure_stars her_star @watcher refuse_lens => keep_distance testimony=emil
+Glass_and_clock 7 +12 @fire:bell listen_glass @bell get_help @fire:bell rescue @bell worry_franz => safe_franz mercy=yes
+A_towel 7 +12 @fire:bell listen_glass @bell doubt => fear_desk visitor=waiting
+The_operator 1 @patch:switchwoman tap @switchwoman injuries => her_hand
+The_house 2 +63 @flatdoor rap usher_answer @carpet:housekeeper lift @housekeeper whose => witnesses_flat
+A_broken_lock 2 +63 @flatdoor rap usher_answer @carpet lift @carpet stomp @latch:~housekeeper push_in @housekeeper confessnoise => answer_noise
+Six_hooves 19 +40 @street:driver,marta run_down @driver count @marta breathe_here => wait_noise saw_marta=stag
+Falk_seen 19 @driver newface search name outsider met @porter:driver,liese passenger name press push stand disarm @driver identify_knife @liese agree => sworn_liese driver_signed=yes
+
+# Shared witness reactions are still local to their own physical actor.
+Wrong_angle 1 @phone:driver,~3 ring wait @locals.3 yes_noise => support_noise local_3=none
+Rail_partner 1 @scope coin ridge @scope:watcher line witness_lens request name introductions @watcher => watcher pending_watcher=no
+Rail_form 1 @scope coin ridge @scope:watcher line count_lens invite tell agree => close_lens witnessed=yes
+Rail_note 1 @scope coin ridge @scope:watcher line witness_lens explain blame thanks => close_lens
+Rail_worry 1 @scope coin ridge @scope:watcher line count_lens yield report deny => close_lens
+By_the_lens 1 @scope:3 coin cap @locals.3 shut_eye => support_noise
+At_the_wheel 1 @cabinet:3 probe @locals.3 shut_cabinet => support_noise
+Outside_the_van 1 @driver newface search name outsider met @porter passenger name press push stand disarm @street wrap +88 @van:4 force_van @locals.4 own_damage => call_post
+Gave_his_name 3 @driver newface search name outsider met @porter:3 passenger name press push stand retreat @locals.3 fell all_of_it => all_record
+Hurt 3 @driver newface search name outsider met @porter:3 passenger name press push stand injury @locals.3 torn_sleeve => spare_cloth
+Torn_wood 2 +63 @flatdoor rap usher_answer @carpet lift @carpet stomp @latch:housekeeper push_in @housekeeper wood => answer_here
+Post_slot 3 +12 @letters:3 slot @locals.3 feathers => trace_paper
+
+# The extra stage input is optional. A player can inspect either ticket,
+# prove the connection in light, or simply leave the things alone.
+Two_checks 1 @kino try_key @lamps dim @screen focus shelter_span reach_span ledge moved_both moved_one wait_here save_stub @usher touch @usher hand_check => first_row method=stub seal_known=yes counterstub=given
+In_the_dark 1 @kino try_key @lamps red @screen focus @screen compare_checks moved_one go_ahead => step_lights twin_dark=yes twin_test=no
+No_test 1 @kino try_key @lamps red @screen focus closer_span tell_span stay_shut keep_change => step_lights counterstub=held
+
+# The driver handles the moving van. Seals are luggage, signatures are
+# evidence. A conversation alone never gets a tin from A to B.
+Counter_signature 17 @landing knock @kino try_key @lamps dim @screen focus @emil observer why_trust @tenant lapel @tenant voss @tenant reel => seize_order withdrawal=signed copy=bench
+Order_delivered 17 @landing knock @kino try_key @lamps dim @screen focus @emil observer why_trust @tenant lapel @tenant voss @tenant reel @docket cancel_bill +68 => docket signed_stop=yes copy=seized post_inspection=yes
+Compare_seals 1 +12 @letters slot seal_piece @courier torn_paper freight who_signed @docket manifest @docket file_form +68 => docket copy=seized signed_stop=yes
+Before_collection 1 @docket manifest +67 @docket weigh @docket withhold => held_parcel copy=seized two_weights=yes
+Van_by_label 1 +12 @letters slot seal_piece +88 @van sealed_van => stopped_seal seized_by=driver copy=seized
+Too_late_to_weigh 1 @docket manifest +86 @docket weigh => wrong_weight copy=van minute=88
+Lock_broken 1 @driver newface search name outsider met @porter passenger name press push stand disarm @street wrap +88 @van force_van sign_van => receipt_van blade=pocket damage_paid=yes
+Three_sightlines 2 @landing knock @kino try_key @lamps dim @screen focus @usher touch @usher steal @channel playhead hear_cafe @marta answer practice recognised the_cafe offer_trace agree_trace => private_report voice_consent=yes
+A_clean_towel 1 @phone:driver ring wait @driver account warn +2 @bell yes_ear thanks => refuse_desk ear=bound covered_by=clerk
+He_held_you 1501510618 @driver newface search name outsider @hall write @landing knock @tenant:3 voss why confess quiet_us @locals.3 together => no_contact frightened=yes
+A_later_call 1 @phone ring wait @cabinet disconnect @kino try_key @lamps dim @screen focus @screen draw @usher touch @usher steal @cans read @cans soak @motor release @motor first_seam next_seam final_seam +108 @phone after_six restored => outward ear=sore
+Keep_it_safe 2 +63 @flatdoor rap usher_answer @cylinders inventory @cylinders donate @courier offer_case keep_them @cylinders replace_case @cylinders in_phase => voices_restored originals=home
+Trade_at_van 2 +63 @flatdoor rap usher_answer @cylinders inventory @cylinders donate +25 @van offer_load sign_load => van_deal copy=seized originals=given seized_by=player
+Answered_earlier 1 @phone:driver ring wait @driver accept @driver cloth_return => clean_hanky
+A_real_line 1 @patch:switchwoman tap @patch one_less two_less third_less @switchwoman feed_wire @switchwoman acknowledge_board no_more => protect_desk operator_safe=yes
+Left_the_board 1 @patch tap @phone board_down => no_exchange braid=live
+Counting 3 +63 @flatdoor rap usher_answer @carpet:housekeeper lift call_foot trust_it => prints_now
+
+# The appointment, direct injury, deliberate lie, and a physical drawing.
+A_scratch 3 @phone ring wait line_a keep query allow record @tenant repeat_question lie_four take_to_paper @liese street @liese ear_tip call_advice @liese brass_tip consent_gauge => keep_gauge gauge_note=yes record=private match=no
+A_false_count 1 @phone ring wait line_a keep query allow record @tenant repeat_question lie_four refuse_count => refuse_count ruler=no
+Expected_outside 33 @phone ring wait @tenant uncertain glass_count silence_count => refuse_count memory_note=yes alias=heard heard_release=no
+The_test_line 1 @cabinet probe test_man keep withhold allow account @tenant keep_carbon tenant => tenant alias=heard
+From_the_receiver 1 @phone ring wait line_a keep query allow record @tenant knew_hurt ruler_man tell_three refuse_count => refuse_count marks_given=truth
+Missing_hand 1962222640 @driver newface search name outsider @hall write @landing knock @tenant voss why confess quiet_us @tenant shake_him leave => leave alone_gap=yes
+From_the_mirror 1 @phone ring wait +12 @fire listen_glass @fire rescue @franz ear_franz same_print => same_print mercy=yes
+Crossing_the_wires 1 @phone ring wait +12 @fire listen_glass @fire rescue @franz ear_franz clock_motor => clock_motor knows_cut=yes
+His_wife 1 +12 @fire listen_glass @fire rescue @franz coin_key +51 @flatdoor unlock @carpet lift @carpet stomp @latch push_in @washroom develop @tenant passport living say_yes first_line woman_speak clear_truth hold_fast leave_lie purpose person_voss back_off => back_off reason_seen=yes
+Held_on 171 @driver newface search name outsider @hall write @landing knock @tenant voss why confess quiet_us @tenant shake_him settle => settle alone_gap=yes
+Let_go 171 @driver newface search name outsider @hall write @landing knock @tenant voss why confess quiet_us @tenant retreat_hand => refusal alone_gap=yes
+The_ones_on_the_film 15 @cabinet disconnect @kino try_key @lamps dim @screen focus @screen draw @usher touch @usher steal @cans read @cans soak @motor release @motor first_seam next_seam final_seam +108 @marta tell_her delivery @marta => waiting_marta said_goodbye=yes
+
+Stay_together 2 +80 @marta company_now stand_still @emil sit_rail @bell shelter => hall_lamp sheltered=hotel sky_button=yes
+Put_it_on_record 2 +40 @liese check_snow sign_fall @driver shelter => steps_open sheltered=bus doors=on
+On_the_clock 1 @phone ring wait @switchwoman warn_callers tell_truth @phone hold_away bulletin => warning_playback public_report=marks town_notice=yes
+Closed_door 1 @phone ring wait @switchwoman warn_callers only_fault @phone hold_away bulletin => warning_playback
+Standing_room 1 +40 @street:driver,marta statue @driver pass_herd @marta ask_others => mark_road herd=gone street_warning=yes
+Spooned 2 @memorial spoons +40 @street:driver,3 lure @driver count @locals.3 leave_tracks => leave_road herd=lured
+Brought_something 1 @kino try_key @lamps red @screen focus @screen draw @usher touch @usher steal @breaker read_order @breaker pull @cans read @cans soak @motor release @motor first_seam next_seam final_seam +108 @marta a_seat => sit_beside
+No_line 1 +12 @fire listen_glass @fire rescue @lamps red @screen focus @screen draw @usher touch @usher steal @breaker read_order @breaker pull @cans read @cans tin @motor release @motor first_seam next_seam final_seam +108 @marta by_letter => marta_call copy=held fate=cost
+Held_before_six 3 @docket manifest @courier ticket @docket file_form @kino try_key @lamps dim @screen focus @screen draw @usher touch @usher steal @cabinet disconnect @motor release @motor first_seam next_seam final_seam @motor view => sky_opens copy=seized fate=saved
+Lift_the_sheet 1 +12 @fire:bell listen_glass @fire cover_mirror @bell uncover_him @fire call_back @fire:bell rescue @bell nurse => safe_sit mercy=yes
+
+# Each of these is a separate, signed shopfront in the district.
+Hatch 1 @phone ring wait @phone hold_away chemist ear_doctor @dispensary bandage_ear @dispensary test_hook => under_glass covered_by=own tested_wire=yes
+A_dressing 1 @driver newface search name outsider met @porter passenger name press push stand injury @dispensary bandage_arm => gauze wound=dressed
+Second_set 2 +63 @flatdoor rap usher_answer @carpet lift @carpet first_print @carpet next_print @carpet final_print @latch turn_key @washroom develop @photographer make_copy name_franz @liese photographs custody +4 @photographer collect_photo @tenant passport => both_names custody=police last_stand=yes plates=printed
+Take_two_sets 2 +63 @flatdoor rap usher_answer @carpet lift @carpet first_print @carpet next_print @carpet final_print @latch turn_key @washroom develop @photographer make_copy leave_it +6 @photographer collect_photo @liese photographs send_trace => sent_trace plates=printed development=used
+Coffee_bill 1 @coffee buy_coffee @cabinet probe test_man keep @coffee ask_waiter ask_menu @coffee collect_slip => paper_favour alias=heard place_setting=kept
+Leave_the_name_off 1 @marta answer practice faith hearing ask_lodger @coffee ask_waiter no_menu => no_slip alias=no
+Street_speaker 1 @shop_radio select_test find_number @phone ring wait @switchwoman warn_callers only_fault @shop_radio select_clock turn_up => open_speaker radio_warning=yes
+Turn_it_back 1 @shop_radio select_test select_clock select_local => shop_radio radio_band=street
+Pencil_marks 1 @phone ring wait @phone check_glass trace_pane measure @liese street @liese ear_tip lay_ticket new_scar two_signatures => dated_scar rubbing=compared second_accident=yes
+Second_visit 1 @phone ring wait @liese street @liese ear_tip call_advice @phone check_glass @phone trace_pane measure @liese paper_edge twoonly => private_scar
+Other_direction 1 @shop_radio clock_back test_back local_back => shop_radio radio_band=street
+After_the_picture 7 +12 @fire listen_glass @fire rescue @franz coin_key @cabinet disconnect @lamps red @screen focus @screen draw @usher touch @usher steal @breaker read_order @cans read @cans tin @motor release @motor first_seam next_seam final_seam @lamps restore_house @scope coin steady_brass @scope steady_ridge @landing knock @flatdoor unlock @carpet dry_key @latch turn_key @washroom develop => negatives fate=saved match=proved limb=sleeping
+
+# The wire, the public carbon and the recording are separate liabilities.
+Take_responsibility 3 @marta answer practice faith hearing ask_lodger publish @cabinet copy_log @letters send_log @marta my_fault try_help @liese street @liese withhold_names accountable => line_drawn press_hold=agreed promise=broken record=named
+Too_little 1 @marta answer practice faith hearing ask_lodger publish @cabinet copy_log @letters send_log @marta my_fault try_help @liese street @liese withhold_names accountable => no_pull press_hold=refused promise=broken
+Name_yourself 2 @marta answer practice @cabinet copy_log @letters send_log @marta my_fault face_it @liese street @liese withhold_names no_account => no_pull record=named
+No_late_promise 1 @phone ring wait @cabinet copy_log @letters send_log @marta answer practice recognised explain_tape her_names try_help => repair_word owned_list=yes promise=none
+Leave_the_line 1 @phone ring wait @cabinet relay @marta answer practice recognised explain_tape tell_circuit => tell_the_truth marta=closed
+Wrong_words 29 @phone ring wait @switchwoman what_test test_more @switchwoman what_i_said => callers_book owned_call=no disclosure_known=yes heard_secret=no
+Fresh_concern 29 @phone ring wait @cabinet disconnect restore probe @marta answer practice recognised explain_tape lost_words => call_unknown voice_source=yes owned_call=no
+Find_the_entry 29 @phone ring wait @switchwoman what_test test_more @switchwoman what_i_said @cabinet disconnect restore probe @marta answer practice recognised explain_tape admit_leak => consequence_tape disclosure_known=yes marta=closed
+After_the_trade 3 @phone ring wait +67 @flatdoor rap usher_answer @cylinders inventory @cylinders donate @courier offer_case sell_them @marta company_now her_call practice recognised explain_tape sent_records => consequence_tape originals=given voice_source=yes
+# Extended walk. +N represents the time between several neighbouring
+# stops. The physical traversal and apparatus inputs are in full_evening.h.
+One_evening 1 @phone.1:driver,porter ring wait line_a keep query allow record @phone.1 check_glass trace_pane measure @driver accept seen_marks trust fetch +3 @tenant repeat_question tell_three refuse_count +3 @cabinet copy_log @cabinet disconnect +4 @hall write @notes pair +12 @bell give_details askfranz +2 @fire:bell listen_glass @bell get_help @fire:bell rescue @franz coin_key clock_motor same_print +3 @tenant junction check +1 @kino @lamps red +2 @screen focus @screen compare_checks moved_both moved_one wait_here save_stub @screen draw @usher touch @usher hand_check +2 @stairs @breaker read_order @cans read @cans tin @motor release @motor first_seam next_seam final_seam +2 @lamps restore_house @tenant first_line woman_speak clear_truth hold_fast leave_lie purpose person_voss back_off +2 @flatdoor unlock @carpet dry_key @latch turn_key @washroom develop +6 @switchwoman show_wire test_show test_more @switchwoman first_call +1 @liese street @liese ear_tip lay_ticket new_scar two_signatures @liese photographs custody +3 @bus leave => departure fate=saved match=proved protected=yes retained=yes second_accident=yes custody=police copy=held episodes=2
+Unseen_measurement 343 @phone ring wait @tenant uncertain glass_count => ruler_man mark_seen=no scratched=no memory_note=yes
+Lost_introduction 71 +12 @fire listen_glass @fire rescue => fire mercy=yes held_film=yes alias=no copy_hint=no

@@ -1,0 +1,423 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testing and release · The Name on the Bell · Eisenberg</title>
+<style>:root{--paper:#f6f1e5;--ink:#192d31;--muted:#526466;--red:#944323;--link:#236157;--amber:#f7c580;--line:#d3cbb9;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--serif:Georgia,"Iowan Old Style",serif;--rail:clamp(245px,23vw,320px)}
+*{box-sizing:border-box}
+html{scroll-padding-block:26px}
+body{margin:0;font:19px/1.64 var(--serif);background:var(--paper);color:var(--ink)}
+a{color:var(--link);text-decoration-thickness:.055em;text-underline-offset:.17em}
+:focus-visible{outline:3px solid #ca8141;outline-offset:3px}
+a:hover{color:var(--red)}
+b,strong{font-weight:650}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;text-wrap:balance;letter-spacing:-.025em}
+h1{font-size:clamp(42px,5vw,73px);max-width:830px;margin:.21em 0 .42em}
+h2{font-size:clamp(29px,3.2vw,40px);border-top:1px solid var(--line);padding-top:.73em;margin:1.75em 0 .58em}
+h3{font-size:27px;margin:1.5em 0 .65em}
+aside{background:linear-gradient(156deg,#182e34 0%,#132428 85%);position:fixed;inset:0 auto 0 0;width:var(--rail);font:15px/1.47 var(--sans);overflow-y:auto;scrollbar-color:#546f70 transparent;padding:clamp(20px,2.1vw,34px)}
+aside a{text-decoration:none;color:#dde6de;display:block}
+aside a:hover,aside [aria-current]{color:var(--amber)}
+aside .book{text-wrap:balance;font:28px/1.11 var(--serif);padding-bottom:20px;border-bottom:1px solid #496065;color:#fff3da;margin:.46em 0 1.1em}
+.tag,figcaption,footer,.back,.headnav,.count,aside h2{font:650 12px/1.5 var(--sans);letter-spacing:.13em;text-transform:uppercase;color:var(--red)}
+aside .tag,aside h2{color:var(--amber);margin:0 0 10px;padding:0;border:0}
+aside nav a{display:flex;gap:12px;padding:6px 0}
+aside small{font-variant-numeric:tabular-nums;color:#98b0ae;flex:0 0 auto}
+aside hr{border:0;border-top:1px solid #496065;margin:23px 0}
+.parts a{font-size:13px;padding:5px 0;color:#bccdcc}
+.parts a[aria-current]{color:var(--amber)}
+main{margin-left:var(--rail);padding:36px clamp(26px,5vw,84px) 72px}
+article{max-width:1000px;margin:0 auto}
+.headnav{display:flex;gap:12px;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px;margin-bottom:35px}
+.headnav a{text-transform:none;letter-spacing:0;font-size:14px;font-weight:500}
+article>p,article>ol,article>ul,article>pre,article>blockquote{max-width:79ch;margin:0 0 1em}
+article>p:first-of-type{font-size:1.12em;line-height:1.5;max-width:72ch}
+article p{overflow-wrap:anywhere}
+ul,ol{padding-left:1.26em}li{padding-left:.21em;overflow-wrap:anywhere}li+li{margin-top:.62em}
+li::marker{color:var(--red)}
+.scroll{max-width:100%;overflow-x:auto;margin:1.2em 0 1.8em}
+table{font:16px/1.52 var(--sans);width:100%;border-collapse:collapse;background:#f9f5eb}
+td,th{padding:.8em .81em;vertical-align:top;border-bottom:1px solid var(--line);text-align:left}
+td:first-child{min-width:123px;font-weight:550}td:last-child{min-width:184px}
+th{font-size:.89em;color:#f5e9cc;background:#23393d}tr:nth-child(even){background:#eee8d9}
+th a{color:#fff}
+code{font: .89em/1.5 ui-monospace,"SF Mono",Menlo,monospace;background:#e8dfcc;padding:.17em .33em;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;background:#172c31;color:#f9e8c7;padding:1em 1.17em;border-left:3px solid #b98449;margin:1.5em 0}
+pre code{font-size:15px;white-space:pre-wrap;background:none;color:inherit;padding:0}
+figure{margin:1.5em 0 2.2em}
+img{display:block;width:100%;height:auto}
+figcaption{font-size:14px;font-weight:450;letter-spacing:0;color:var(--muted);text-transform:none;margin:.78em 0 0}
+figure button{font:500 14px/1.4 var(--sans);border:0;border-bottom:3px solid transparent;color:#dfe6de;background:none;padding:12px 16px;cursor:pointer}
+.gallery{background:#172b30}
+.gallery .tabs{display:flex;gap:0 4px;flex-wrap:wrap}
+.gallery [aria-pressed=true]{color:var(--amber);border-color:var(--amber)}
+.gallery button:hover{background:#344b4e}
+.gallery figcaption{padding:1em 1.3em;color:#d6e0dd;margin:0}
+.sheet{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0}
+.sheet a{background:#17272e;color:#f4e4c2;font:500 14px/1.4 var(--sans);padding-bottom:12px;text-decoration:none}
+.sheet img{aspect-ratio:10/7;object-fit:cover;margin-bottom:9px}
+.sheet span{margin:0 13px}
+.sheet a:hover span{text-decoration:underline;color:#fff}
+footer{display:flex;gap:1em;align-items:center;justify-content:space-between;border-block:1px solid var(--line);padding:18px 0;margin:50px 0 5px}
+footer a{text-transform:none;letter-spacing:0;font-size:15px;font-weight:500}
+#progress{position:fixed;top:0;left:var(--rail);height:3px;z-index:2;background:#b86938;transform-origin:left;width:calc(100% - var(--rail));transform:scaleX(0)}
+.navtoggle{display:none}
+aside summary{cursor:pointer;color:var(--amber);font-size:13px}
+aside details nav{padding-top:9px}
+@media(max-width:820px){
+:root{--rail:0px}
+body{font-size:17px}
+aside{position:static;width:100%;padding:20px 22px}aside .book{font-size:26px;padding:0;margin:5px 0 0;border:0}
+.navtoggle{display:block;border:1px solid #829997;background:none;color:#faf0d7;border-radius:2px;padding:9px;float:right;font:14px var(--sans)}
+aside .tag{font-size:11px;letter-spacing:.09em}
+main{margin:0;padding:18px 20px 38px}
+.headnav{font-size:10px;margin-bottom:22px;padding-bottom:12px}
+.headnav a{font-size:12px}
+.side{padding-top:24px}.js .side:not(.expanded){display:none}
+td,th{font-size:14px;padding:.65em}
+.sheet{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gallery button{font-size:13px;padding:9px}
+footer{flex-wrap:wrap}
+}
+@media print{aside,#progress,.tabs,.headnav,footer{display:none}main{margin:0;padding:0}body{font-size:11pt;color:#000;background:#fff}table{font-size:9pt}.scroll{overflow:visible}figure,pre,tr{break-inside:avoid}h1,h2,h3{break-after:avoid}a{color:inherit}pre code{color:#000}.gallery figcaption{color:#000}}
+.values label{display:inline-flex;gap:10px;align-items:center;font-size:15px;cursor:pointer}.values input{width:17px;height:17px;accent-color:#385d56}.values:has(input:checked) img{filter:grayscale(1)}.values .gallery{margin-top:10px}
+</style></head>
+<body id="top"><aside>
+<button class="navtoggle" type="button" aria-expanded="false" aria-controls="side">Contents</button>
+<a class="tag" href="../docs/Playing.html">Eisenberg &nbsp; / &nbsp; 1984</a>
+<a class="book" href="../docs/Playing.html">The Name on the Bell</a>
+<div id="side" class="side"><nav aria-label="Casebook"><a href="../docs/Playing.html"><small>01</small>Playing</a><a href="../research/Choice-and-consequence.html"><small>02</small>Choice and consequence</a><a href="../research/Dialogue.html"><small>03</small>Dialogue in context</a><a href="../docs/Continuity.html"><small>04</small>What the town knows</a><a href="../docs/Authoring.html"><small>05</small>Writing and Story Desk</a><a href="../docs/Objects.html"><small>06</small>Objects and models</a><a aria-current="page" href="../docs/Testing.html"><small>07</small>Testing and release</a><a href="../research/Readability-and-dread.html"><small>08</small>Reading the fight</a><a href="../docs/Night.html"><small>09</small>Before six</a></nav><hr>
+<h2>On this page</h2><nav aria-label="On this page" class="parts"><a href="#what-was-exercised">What was exercised</a><a href="#a-complete-playable-evening">A complete playable evening</a><a href="#repeat-the-checks">Repeat the checks</a><a href="#reproduce-a-particular-outcome">Reproduce a particular outcome</a><a href="#writing-an-example">Writing an example</a><a href="#walkthroughs-for-test-sessions">Walkthroughs for test sessions</a><a href="#fight-practice-and-regression-checks">Fight practice and regression checks</a><a href="#rehearsing-the-supernatural-encounters">Rehearsing the supernatural encounters</a><a href="#save-and-reload">Save and reload</a><a href="#graphics-changes-and-publishing">Graphics changes and publishing</a><a href="#a-blind-playtest">A blind playtest</a></nav>
+<hr><details open><summary>Author tools · spoilers</summary><nav aria-label="Workshop">
+<a href="../docs/Replays.html">Compare cases ↗</a><a href="../docs/Dialogue.html">Read exchanges ↗</a><a href="../docs/Story-atlas.html">Story atlas ↗</a><a href="../docs/Story-atlas.html#time">Street clock ↗</a>
+<a href="../docs/Story-atlas.html#gaps">Inside a blackout ↗</a><a href="../research/index.html#library">Model catalogue ↗</a></nav></details></div></aside>
+<main><div id="progress"></div><article><div class="headnav"><span>Reproduction &nbsp; / &nbsp; 07</span>
+<a href="Testing.md">Markdown source ↗</a></div>
+<h1 id="testing-a-living-street">Testing a living street</h1>
+<p><strong>Spoilers.</strong> This is the reproduction guide for The Name on the Bell. It covers changes to writing, rules, UI, models and schedules. For an ordinary game start with <a href="Playing.html">Playing</a>. For editing start with <a href="Authoring.html">Authoring</a>.</p>
+<h2 id="what-was-exercised">What was exercised</h2>
+<p>This edition has 61 interaction contexts, 719 pages, 554 choices, 221 topic links, 197 entries for physical controls, 20 skill checks and 13 ending pages. Counts describe authored material. Several entries can be alternative results of one control. One ending page can have many different lines.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Coverage and limitation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../assets/story/cases.txt">Written examples</a></td>
+<td>247 seeded plays with expected results. Includes all thirteen endings, gaps at different locations and competing outcomes of the same investigation.</td>
+</tr>
+<tr>
+<td><a href="Routes.txt">Generated examples</a></td>
+<td>992 verified outcomes. One for each option or topic, plus a miss for every skill check. Each has a seed and can be reached through Story Desk. These are rules-level walks.</td>
+</tr>
+<tr>
+<td><a href="Dialogue.html">Dialogue review</a></td>
+<td>1,209 distinct exchanges found across the recorded approaches, including differences in previous text, immediate response, setting or blackout status. Open a shared answer and read all the ways in.</td>
+</tr>
+<tr>
+<td><a href="Replays.html">Compare two cases</a></td>
+<td>3,186 turns. Public text and field notes are visible before the optional author audit. The state comparison recalculates when either turn changes.</td>
+</tr>
+<tr>
+<td><a href="../tests/continuity.h">Counterfactual tests</a></td>
+<td>Matched seeds, bystanders with and without sight, delayed reports, consent, named and anonymous witnesses, pickups, final-minute inspection and Bell-3 import.</td>
+</tr>
+<tr>
+<td><a href="../tests/story_tests.cpp">Rules tests</a></td>
+<td>Initial knowledge, availability, condition boundaries, hidden choices, nonlocal link rejection, seeds, desk state and contest timing.</td>
+</tr>
+<tr>
+<td><a href="../tests/play.cpp">Input and walking tests</a></td>
+<td><a href="../tests/night_walk.h">The night walk</a> and the original investigation cover all thirteen endings, 343 walks and 48,606 collision-checked steps in this layout. Actual interaction keys, pointer hitboxes and timers. Footstep counts can change when the town changes.</td>
+</tr>
+<tr>
+<td><a href="../src/check.cpp">Rendering</a></td>
+<td>142 original buildings, five new room plans, the lobby, 25 scheduled town figures and four additional people indoors. Asset tests cover 79 models, 13 portraits and 13 encounter paintings.</td>
+</tr>
+<tr>
+<td><a href="../tests/visibility.cpp">Visibility</a></td>
+<td>33,903 sampled walkable positions, 16,934 with a building transition and 4,243 with overlapping buildings on this layout. <a href="../tests/roofs.py">Roof tests</a> inspect 18 roof meshes over 142 placements.</td>
+</tr>
+<tr>
+<td><a href="../tools/story_desk.cpp">Story Desk</a></td>
+<td>Search, jump, examples, field editing, independent scrolling, hidden branch restoration, replay and undo.</td>
+</tr>
+<tr>
+<td><a href="../src/sound.cpp">Sound</a></td>
+<td>Generate the short cues without a device, check finite sample levels and distinct signals between clock tones. This does not assess the mix on a listener's speakers.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The scripted checks do not establish whether a first-time player understands the signals or enjoys the mystery. A human playtest should be conducted without the guide open. A huge number of combinations of location, prior actions, skills and clock time remain possible. The route count is option coverage, not an exhaustive enumeration of all world states.</p>
+<h2 id="a-complete-playable-evening">A complete playable evening</h2>
+<p>The <a href="../tests/full_evening.h">continuous walk</a> starts at the bus with seed <strong>1</strong>. It uses the physical approaches, character responses, dial, ticket, directory, service panel, handwheel, brake, enlarger and ending controls. It does not grant items, override a roll or jump to a scripted page. The navigation helper supplies direction and speed to the movement resolver. A human can take a different amount of time or encounter different people on the way. See <a href="Story-atlas.html#case-One_evening">One evening</a> or <a href="Replays.html#One_evening/1/No_second/1">compare with the missed spare</a> to inspect the corresponding decisions in a browser. The browser replay groups walking time into explicit delays.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Time on the native walk</th>
+<th>Physical check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>16:13</td>
+<td>The receiver has struck the glass. The driver can offer help. The subscriber has given no name.</td>
+</tr>
+<tr>
+<td>16:19</td>
+<td>The man from number twelve has a brass gauge. The three marks are a reason to investigate him. They do not prove his name.</td>
+</tr>
+<tr>
+<td>16:53</td>
+<td>The rescued projectionist can describe his attempt to stop the film. The emergency stair key and protective tin serve different purposes.</td>
+</tr>
+<tr>
+<td>16:55</td>
+<td>Confronting the tenant with a connection order and the matching subscriber identifies Voss.</td>
+</tr>
+<tr>
+<td>17:17</td>
+<td>The dispatch slip is legible just before the 17:20 pickup. One blackout has occurred. Seal the can.</td>
+</tr>
+<tr>
+<td>17:29</td>
+<td>The third join is cut after a second blackout. The town is safe. The investigation remains open.</td>
+</tr>
+<tr>
+<td>17:42</td>
+<td>On a separate visit, the telephone operator can be asked to protect the first caller.</td>
+</tr>
+<tr>
+<td>17:46</td>
+<td>The reporter has compared the glass measurements and takes custody of the prints.</td>
+</tr>
+<tr>
+<td>18:00</td>
+<td>Both the child and the surviving physical evidence affect the closing pages. The book records 34 Sanity out of a current limit of 50.</td>
+</tr>
+</tbody>
+</table></div>
+<p>To run only this physical case in the Mac test build, use <code>EISENBERG_CHECK_CASE=1 ./build/test-play</code>. The same flag with <code>./build/story-stills</code> records native frames. The full test also runs this sequence. <a href="../tests/incident_walk.h">The two booths and subsequent appointments</a> can be repeated with <code>EISENBERG_CHECK_INCIDENTS=1</code>.</p>
+<figure class="gallery"><div class="tabs"><button type="button" aria-pressed="true" data-url="../Gallery/Story/EveningBooth.png" data-text="He has been hurt in view of the driver. The man on the line has not identified himself.">Booth</button><button type="button" aria-pressed="false" data-url="../Gallery/Story/EveningThree.png" data-text="He can ask the man from number twelve about the marks.">Gauge</button><button type="button" aria-pressed="false" data-url="../Gallery/Story/EveningWitness.png" data-text="The man who ran both reels can give an account of what he tried.">Witness</button><button type="button" aria-pressed="false" data-url="../Gallery/Story/EveningAdmission.png" data-text="The directory and service sheet support a direct challenge.">Name</button><button type="button" aria-pressed="false" data-url="../Gallery/Story/EveningDispatch.png" data-text="The spare is still on the editing bench. Three minutes until collection.">Pickup</button><button type="button" aria-pressed="false" data-url="../Gallery/Story/EveningStill.png" data-text="At 17.29 the machine stops. The rest of the investigation is still open.">Third cut</button><button type="button" aria-pressed="false" data-url="../Gallery/Story/EveningBoy.png" data-text="The operator can keep the boy on the line.">Warning</button><button type="button" aria-pressed="false" data-url="../Gallery/Story/EveningCustody.png" data-text="Liese agrees to hold the prints.">Evidence</button><button type="button" aria-pressed="false" data-url="../Gallery/Story/EveningEnd.png" data-text="The operator and the reporter both affect the outcome.">Six</button><button type="button" aria-pressed="false" data-url="../Gallery/Story/EveningEnd2.png" data-text="The man who lost time can tell somebody he was frightened.">Last lines</button></div><a href="../Gallery/Story/EveningBooth.png"><img loading="lazy" src="../Gallery/Story/EveningBooth.png" alt="He has been hurt in view of the driver. The man on the line has not identified himself."></a><figcaption aria-live="polite">He has been hurt in view of the driver. The man on the line has not identified himself.</figcaption></figure><h2 id="repeat-the-checks">Repeat the checks</h2>
+<p>Run from the project folder. The game and desk use C++17 and the bundled Raylib source. The offscreen UI and foreground checks below use the macOS test backend.</p>
+<pre><code class="language-sh">make -j6 validate-story
+make -j6 atlas
+make -j6 test-story test-play test-desk
+make -j6 test
+make -j6 test-visibility
+make -j6 test-sanitized test-practice
+</code></pre>
+<ul>
+<li><strong>validate-story</strong> reads the files and checks their structure, domains, input bindings and local transitions. It is the quickest check for a broken edit.</li>
+<li><strong>atlas</strong> replays authored cases, searches for further approaches, checks alternative actions from reached states and removes redundant steps. Each deletion has to preserve the selected option, its pass or miss and destination with the same seed. The tool keeps the preceding route file if it cannot cover an outcome. Check the reported ID and add a targeted example. A difficult search does not prove an option is impossible.</li>
+<li><strong>test-story</strong> verifies the authored cases and every recorded approach. The headless suite includes purposefully invalid temporary script copies. Invalid controls, contradictory conditions, duplicate simultaneous actions and transitions through a shared page to another place must be rejected.</li>
+<li><strong>test-play</strong> starts at Markt and finds walks in the current collision map. A disposable copy probes available paths. The test feeds direction and speed into the movement resolver, accounts for time, replans around people, and drives actual inputs at the destination. It checks positions before and after interaction, including a blackout. Normal transfers use the physical doors of the six interiors. Loading and restarting restore a position explicitly. The <a href="../tests/incident_walk.h">incident walks</a> travel to another booth, check a delayed report, confront the subscriber and test a pair of cloakroom tickets.</li>
+<li><strong>test-desk</strong> exercises the native tools. <strong>desk-stills</strong> exports reference images as well.</li>
+<li><strong>test</strong> also uses the normal graphics context in a hidden window. <strong>test-offscreen</strong> is the Mac alternative without a desktop session. <strong>test-visibility</strong> includes the separate roof topology check. <strong>test-sanitized</strong> builds separate instrumented C++ objects for AddressSanitizer and UndefinedBehaviorSanitizer and exercises rules and walking tests. They stay out of the app.</li>
+</ul>
+<p>A test that deliberately corrupts a temporary file should print a load failure followed by confirmation of recovery. For graphics the known probes are a nonexistent scene name, a truncated <code>temporary.glb</code> and a synthetic failed-export marker. For story reload the test temporarily appends an invalid scene header. Inspect the final status. A real failing export, error in the working assets or failed test exit needs investigation.</p>
+<h2 id="reproduce-a-particular-outcome">Reproduce a particular outcome</h2>
+<pre><code class="language-sh">./build/test-story --trace Gap
+./build/test-story --trace Cold_line
+./build/test-story --trace Ridge
+./build/test-story --trace Window_gap
+./build/test-story --trace cabinet.copy_log.miss
+</code></pre>
+<p>The CLI traces only when asked. It displays rolls, the before and after value of each changed field, clock reactions and the otherwise invisible steps. Story Desk's <strong>Phone gap</strong> opens the same case. Use <strong>Examples</strong> for the rest.</p>
+<figure><a href="../Gallery/Story/Audit.png"><img loading="lazy" src="../Gallery/Story/Audit.png" alt="What the desk records about the encounter. The player does not get this log"></a><figcaption>What the desk records about the encounter. The player does not get this log</figcaption></figure>
+<h3 id="a-phone-gap-on-the-actual-street">A phone gap on the actual street</h3>
+<pre><code class="language-sh">EISENBERG_STORY_SEED=18 ./Play\ from\ Project.command
+</code></pre>
+<p>Go straight to the yellow telephone. Press <strong>E</strong>. Dial <strong>314</strong>. Choose <strong>Say nothing. Listen to the woman.</strong> before making any checks elsewhere. The first incident remains visible until acknowledged. The setting fixes the story's source of randomness. It does not stop people walking or undo time already spent.</p>
+<p>The abstract replay starts at 16:12. For seed 18 the first roll is 75 against 58. Sanity falls by 9 and the understanding roll is 56 against 65. The traveller comes to seven minutes later with 49 of a possible 54. In the empty-street example he has dressed his ear, kept the filament and put the receiver back. At Markt, with the driver in sight, look instead for a handkerchief embroidered with a blue D. A person who arrived earlier or lingered can be in a different position.</p>
+<p>Use seed <strong>1</strong> with the same inputs to inspect a conscious outcome. The loss is 4, the limit stays at 58 and the traveller can quote the recording. Use seed <strong>33</strong> to find an address on the ticket after the interruption. Walk to the side door. The tenant expects someone. His answer changes if you admit you don't remember the appointment. The photograph, a confession or another independent identification still has to prove the name. <a href="Replays.html#The_second_man/9/Expected_outside/4">Compare the meetings</a>.</p>
+<figure><a href="../Gallery/Story/Waking.png"><img loading="lazy" src="../Gallery/Story/Waking.png" alt="The public version of a missing interval"></a><figcaption>The public version of a missing interval</figcaption></figure>
+<p>The probability test starts from the same fresh state with each of 4,096 seeds. It observed 957 spontaneous gaps, all three initial reactions, requested depths of 2, 3 and 4, and 14 combinations of stain, effective circuit and meeting. It checks the random state with and without an author audit, availability at every step, hidden passes and failures, and that no result or ending escapes into play. This is a sample of this particular call. It is not a universal chance for every shock.</p>
+<p>Two regression cases specifically check memories acquired at the wrong time. <a href="Story-atlas.html#case-Unseen_measurement">Unseen measurement</a> reaches the gauge without a conscious count. Neither the exact count nor the calculated lie is available. <a href="Story-atlas.html#case-Lost_introduction">Lost introduction</a> recovers a physical tin and a living man. His unheard answer cannot grant an alias. The rules test repeats the rescue under a forced blackout across 112 seeds and checks that at least one private branch actually asked for the name.</p>
+<p>Try <a href="Story-atlas.html#gaps">the seed comparison</a> for a quick counterexample. <a href="Story-atlas.html#case-Remote_cut">Remote_cut</a> is useful for a more physical distinction. The red plug is still at 314 while the exchange has cut the feed. <a href="Story-atlas.html#case-Test_tone">Test_tone</a> instead moves the jumper to PARK. Calling 119 is a way of testing the result.</p>
+<h2 id="writing-an-example">Writing an example</h2>
+<p>Each non-comment line of <a href="../assets/story/cases.txt">cases.txt</a> is one replay.</p>
+<pre><code class="language-text">Telephone 24 @hall write @phone ring alias door =&gt; downstairs target=door
+Watch 5 @driver newface search name outsider met @porter passenger name @porter shadow +7 @porter delivery @notes door =&gt; thread_door followed=yes
+Private_column 21 @cabinet copy_log @liese tell sign @letters send_note @phone district =&gt; column note=posted
+</code></pre>
+<ul>
+<li>Begin with a unique name and a nonzero unsigned 32-bit seed. Use underscores in the name. The run starts at <code>bus</code>.</li>
+<li><strong>@place</strong> stands for a physical visit. It checks access and enters the local scene. It does not simulate walking time or position. <strong>@bus!</strong> and <strong>@radio!</strong> additionally operate those switches. A player needs to do each approach in town.</li>
+<li><strong>@phone.2:driver,~porter,3</strong> enters booth 2 with Dieter able to see, Falk able to hear only, and anonymous walker 3 in sight. Use <strong>@phone.2</strong> again to inspect the same object. Use <strong>@locals.3</strong> for the same passerby. A plain visit starts without simulated witnesses. The game and walking tests derive their own lists and distances.</li>
+<li><strong>+7</strong> advances seven outdoor minutes and returns to the current entry. A duration can be any whole number of minutes from 1 to 108. Include the delay if the opportunity depends on a schedule.</li>
+<li>Bare tokens are <strong>option IDs</strong>. For <code>use dial314 ring voice</code> the replay token is <code>ring</code>. Use the destination ID for a plain <code>go</code>. The desk supplies named contest results as if they came from play. Only the integration test performs the timed defence.</li>
+<li><strong>=&gt;</strong> precedes the final scene ID and any number of expected field assignments. Include an assertion for the important cost or consequence, as two branches can share a page.</li>
+<li>After adding an example run <code>make atlas</code>, then <code>make test-story</code>. The generated route ID is <code>scene.option</code> for a success or ordinary choice, and <code>scene.option.miss</code> for a miss. Use that ID with <code>--trace</code>. If the route is out of date, Story Desk refuses to install its partial result.</li>
+</ul>
+<h2 id="walkthroughs-for-test-sessions">Walkthroughs for test sessions</h2>
+<p>These are reproducible probes of particular consequences. The <a href="Story-atlas.html#time">clock comparison</a> shows why the same walk can differ between sessions. Try <a href="Story-atlas.html#case-Missed_by_minutes">Missed by minutes</a> and <a href="Story-atlas.html#case-Leave_word">Leave word</a> to see what happens when the tenant leaves during a call. The exchange can take a message, and no meeting is created.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Intention</th>
+<th>Actions</th>
+<th>Inspect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trace the marks</td>
+<td>Revisit the injured caller's booth. Check the glass and choose the ticket. Move the pencil with A and D. Mark a pit twice and deliberately miss once.</td>
+<td>Only distinct pits count. The measurement takes one minute on completion. Compare the two earlier marks in Liese's notebook.</td>
+</tr>
+<tr>
+<td>Test a disclosure</td>
+<td>Give Marta your word, send the unredacted list and admit it to her. Ask Liese to use your name instead. Then give her a photograph.</td>
+<td>The post still carries the list. The decision to print the names can change. The broken promise remains broken.</td>
+</tr>
+<tr>
+<td>Compare two booths</td>
+<td>Use the outlying booth first. Leave a sign. Go back to the bus stop.</td>
+<td>The sign and scratches belong to the first booth. The circuit is shared. Dieter cannot tell you what happened at the remote booth.</td>
+</tr>
+<tr>
+<td>Follow word to the hotel</td>
+<td>Let the driver help, warn him about the earpiece, put up a notice, then watch where he goes.</td>
+<td>The message takes two case minutes. Helga and the operator know about a cut. They have no transcript.</td>
+</tr>
+<tr>
+<td>Test a duplicate</td>
+<td>Slide ticket 084, shade its partner, slide again and tear a corner in the light. Take the check to the front row.</td>
+<td>The two tickets move together only in the light. The usher accepts the check. The key opens the booth.</td>
+</tr>
+<tr>
+<td>Test a stranger's opening</td>
+<td>Start fresh and visit the paper first. Repeat at the desk, stop, booth and register.</td>
+<td>No invented family, personal history or automatic journey. The newspaper has a price. The hotel has a private register. The alias has no special marking.</td>
+</tr>
+<tr>
+<td>Check a lead without a name</td>
+<td>Inspect the town hall list. Try F before selecting anything. Click a recent subscriber or use the three digits from the service order. Copy a number. At the booth try the optician, the downstairs neighbour and a wrong number.</td>
+<td>No automatic selection. The 12 entries have 12 working numbers. Only copying the upper-flat listing gives the register evidence. Knowing the public name still requires separate proof that it is Voss.</td>
+</tr>
+<tr>
+<td>Ask for a room</td>
+<td>Start at the man in the blue cap. Ask the price, ask about a cheaper room and then ask where to enquire about a weekly rate.</td>
+<td>Five marks, breakfast extra. No personal name, warning, threat or alarm. See <a href="Story-atlas.html#case-A_room">A room</a>.</td>
+</tr>
+<tr>
+<td>Locate the passenger</td>
+<td>Ask the driver about his regular route. Explain that someone may have travelled with him. When he asks for a name, ask about Voss. Then ask about new arrivals and who came to meet the man who walked.</td>
+<td>The driver describes Saturday's passenger, then identifies Falk. The next time you approach Falk there is a question about that passenger. This is the setup for the next row.</td>
+</tr>
+<tr>
+<td>Tail someone</td>
+<td>Ask Falk about Saturday. Try the name when he asks whether you know the passenger. Leave the conversation. Step back and face him. Hold Q. Follow on the open side of the parked estate car. Watch again from a few metres away as he stops.</td>
+<td>A three-bell signal, matching notebook evidence and a lead that can be used at the door. Repeat much closer to test discovery.</td>
+</tr>
+<tr>
+<td>Protect a caller</td>
+<td>Get the test carbon, ask Liese to sign only the wiring account and post her letter before 17:40. Use N at a phone.</td>
+<td>An envelope and receipt, the editor expecting it, absence of named victims. Compare <a href="Story-atlas.html#case-Private_column">Private column</a> with <a href="Story-atlas.html#case-Price">Price</a>.</td>
+</tr>
+<tr>
+<td>Test physical privacy</td>
+<td>Hear 119. Inspect the box. Select PARK with D and wait before pressing Enter. Call 119 again. Try sending the extra pair to 427.</td>
+<td>Selecting a socket leaves the old circuit active. Connecting changes both the lamp and the second sound. The operator can cut a feed independently.</td>
+</tr>
+<tr>
+<td>Check the glass</td>
+<td>Pay for the glass. Try the pass twice. Close the shutter with Space and wind focus down to the first mark. Hold it steady. Compare 5 and 7. Ask Emil, borrow the key and press R at the scope.</td>
+<td>The scope loses a piece of the mesh. With the socket empty it cannot take readings. R restores the part. Try handing it to different people instead.</td>
+</tr>
+<tr>
+<td>Make a friend</td>
+<td>Get the lead from the driver. Take tea from the hotel, share it with Marta, then ask her to keep an eye out when you talk to the man in blue.</td>
+<td>The drink is gone. C can call for help during the encounter. Compare with using T for yourself.</td>
+</tr>
+<tr>
+<td>Read the knife</td>
+<td>Get the Saturday lead. Ask Falk about the passenger, try the name, press the subject and block his path. Stand your ground. Press Space. Move on the late gold cue and counter after he misses.</td>
+<td>First slip left, then right, then double-tap Down to duck. Hold Down for the fourth attack. The fifth includes a feint. Esc, a witness, an injury and a disarm have separate consequences.</td>
+</tr>
+<tr>
+<td>Follow the knife</td>
+<td>After a disarm leave the weapon there. Walk away, come back and press C nearby. Talk to Liese.</td>
+<td>The item stays in the snow until collected. It can then pass into her custody and change the story at the door or at the district desk.</td>
+</tr>
+<tr>
+<td>Do something unrelated to Voss</td>
+<td>Take the spoons from the square. On open ground hold B, then release. Save, move, load and return to the site.</td>
+<td>The hare stays at the position chosen. Ask Emil for a verdict. A second attempt cannot collect the same prize.</td>
+</tr>
+<tr>
+<td>Miss the appointment</td>
+<td>On an unalerted day wait until 17:52. Try the private number, call 0 and check again at six.</td>
+<td>The tenant has gone, local calls still work and the outside trunk returns at 18:00. A conclusion remains available.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="fight-practice-and-regression-checks">Fight practice and regression checks</h2>
+<p><a href="../Fight%20Practice.command">Practice</a> uses the game's input mapping, simulation, cues and renderer. It links no story or save functions. Use Enter to start or repeat, H to pause, Tab to hide the labels and T on the ready screen for slow timing. Switch the background with 1, 2 or 3 before starting. The test target previews a loss and a rematch in a hidden native window.</p>
+<ul>
+<li>For the opening pattern, slip left and answer with Z. Slip right and answer with Up + X. Double-tap Down under the sweep and use Up + Z. Guard the shove with held Down and counter with X. Read the last movement of the feint and spend a power diamond on Enter during the opening.</li>
+<li>The story fight tests six rapid side changes and repeated taps during the first windup. The rule tests check both hands, target height, damage at contact, holding versus tapping, energy bounds and the four outcomes at 30, 60 and 120 Hz on both timings. The full playing test walks the character through the encounter on the keyboard and repeats the win with simulated gamepad buttons and stick axes. No physical-controller test is claimed.</li>
+<li><a href="Playing.html#if-a-knife-comes-out">The new control reference</a> and <a href="Objects.html#drawing-the-fight">source ledger</a> cover the input layout and the pixel artwork.</li>
+</ul>
+<h2 id="rehearsing-the-supernatural-encounters">Rehearsing the supernatural encounters</h2>
+<p>Double-click <a href="../Night%20Rehearsal.command">Night Rehearsal.command</a> to open the <a href="../Gallery/Story/Rehearsal.png">nineteen starting points</a>. The tool uses the normal collision, UI and story resolver after placing the traveller for inspection. It blocks reading and writing the campaign bookmark. F9 repeats, F10 returns to the list. The setups are <a href="../assets/story/rehearsals.txt">editable plain text</a>. Keep the replay syntax, end with a local visit and put the menu name and instructions after the hash. The first part of each identifier selects the preview plate.</p>
+<ul>
+<li><code>make test-rehearsal</code> verifies the lead-ins and their coordinates and renders each one. It also performs the first 314 decision on the three telephone starts, checks who is there and checks which outcomes produce a gap, a handkerchief or a written appointment. <code>make rehearsal-still</code> refreshes the menu image.</li>
+<li><code>make test-palette</code> measures the actual street ramp and both fighter rims over 192 combinations. The <a href="../research/Readability-and-dread.html">readability study</a> shows matched images.</li>
+<li><a href="../tests/night_rules.h">Night rules</a> tests the schedule, both sides of the deadline, the 384 <a href="Story-atlas.html#deadline">ending combinations</a>, different hidden actions at the screen and earlier bookmarks.</li>
+<li>The walking test covers the film strip and brake, the wet floor with paired movement keys, the pressure marks, each van wheel’s path, the actors at the service door, a second working way out of the exchange, developing prints by hand and timer, opening the wax case and a complete route to the relay after stopping the projector. It also reaches the ruined town on foot and checks the view on the screen. The inspection tool cannot substitute for these walks.</li>
+</ul>
+<p>For a focused acceptance pass use <a href="Night.html#three-walks-to-try">the route guide</a>. Test with F3 at both settings. A quieter cut must leave the same clock, injuries, conclusions, conversation choices and random state. Do not confuse the timed surprise with the separate risk of losing minutes.</p>
+<h2 id="save-and-reload">Save and reload</h2>
+<p>The macOS slot is <code>~/Library/Application Support/Eisenberg/name-on-the-bell.txt</code>. The alternate home-relative slot is <code>~/.local/share/eisenberg/name-on-the-bell.txt</code>. These are separate from the previous case. The game does not write a save on launch. Save in <strong>J</strong> with <strong>S</strong> and confirm, load with <strong>L</strong>, or select save and quit on the street.</p>
+<p>Version 0.16.0 writes <strong>Bell-4</strong>. It imports complete Bell-3 records from 0.15.0. The 222 earlier fields are still part of the current schema. New witness and observation fields start conservatively. A rewritten partial conversation reopens at the physical anchor with the dialogue closed. A current save restores the actual page and the object or passerby it addresses. Loading older data never invents a witness or reruns a scare. Complete Bell-2 saves from 0.14.0 retain their location, clock, dice and evidence. The new fields initialise and catch up to that clock. An already concluded case is marked as archived and keeps its original outcome. A complete 0.13.0 Bell-1 save loads with the old position, time, random state, inventory and facts. The new conversation fields start conservatively. A mid-dialogue old save resumes at the location with the previous exchange closed, so its rewritten middle cannot assume a line was spoken. Older wake and end pages remain intact. Loading never rewrites the file. Truncated modern saves are rejected.</p>
+<p>A bookmark contains a version, random state, page and interaction, fractional street time, physical zone, coordinates, facing, reading or wake mode, current actor and fixture indices, and one current value per field. Temporary inputs such as partly dialled numbers, camera zoom, animation phases, UI selection, loose tracks and individual decorative pedestrians' steps are transient. A seated save restores the standing approach. The chapter does not allow bookmarks in the timed fight.</p>
+<p>Save writes a new file before replacing the previous one. A failed read must keep the current case. Test a copy in a temporary location, never the player's file. The walking tests check matching rolls after reload, the wake description, input masking and rejection of a malformed save. <strong>Import bookmark</strong> in the desk takes a copy. Story schema changes can invalidate an older slot. Preserve the file before experimenting with incompatible fields.</p>
+<h2 id="graphics-changes-and-publishing">Graphics changes and publishing</h2>
+<p>Run <code>make test-visibility</code> after placement work. A failed asset reload deliberately stops the old picture being presented as fresh. Check the exact file in the error, wait for a successful GLB export and use <strong>F5</strong> in the game. If a wall has moved over the player, correct the placement. For broken writing fix the indicated text and use <strong>F8</strong>. Reloading the other subsystem is unnecessary.</p>
+<pre><code class="language-sh">make -j6 story-stills desk-stills
+make guides
+make -j6 app
+codesign --verify --strict Eisenberg.app
+</code></pre>
+<p>The reading guides require Python with the Markdown package. The project uses the existing atelier Python when available. For another Python pass <code>GUIDE_PYTHON=/path/to/python</code>. The normal app build validates the story, checks the current GLBs, bundles only runtime resources, and signs locally. It also refreshes the managed installation under <code>~/Applications</code> if the existing receipt and signature still match this checkout. An unmanaged installation is left alone.</p>
+<p>After rebuilding, run <code>make test-app</code> to validate the project copy and <code>make test-installed</code> to validate the managed copy. The <a href="../tests/package.py">package check</a> tests the signature before and after running the native tests from an empty directory. It verifies that the runtime assets match the source and detects unexpected leftover files. The installed build should work without the project directory as its working directory. Check both signatures and compare the executable, every story file, runtime images and GLBs to the source. To smoke-test the installed binary from outside the project use the following.</p>
+<pre><code class="language-sh">(cd / &amp;&amp; env -u EISENBERG_ASSETS &quot;$HOME/Applications/Eisenberg.app/Contents/MacOS/Eisenberg&quot; --test)
+EISENBERG_ASSETS=&quot;$HOME/Applications/Eisenberg.app/Contents/Resources/assets&quot; ./build/test-play
+</code></pre>
+<h2 id="a-blind-playtest">A blind playtest</h2>
+<p>Observe the first action without explaining how to investigate. Ask the player what they expect before handing over an object or speaking a name. Record whether they connect a change of behaviour with an earlier act, whether location and timing are comprehensible, and how they decide between waiting and pushing. After a gap, ask what they think happened and what they would inspect next. Show the private trace only after the session. Report unprompted understanding separately from anything the tester explained.</p>
+<p><a href="Authoring.html">Desk and source guide</a> · <a href="Story-atlas.html">Full story atlas</a> · <a href="../research/Choice-and-consequence.html">Design study</a></p>
+<footer><a href="#top">↑ &nbsp; Back to top</a><a href="../research/Readability-and-dread.html">Reading the fight &nbsp; →</a></footer></article></main>
+<script>
+document.documentElement.classList.add('js')
+const toggle=document.querySelector('.navtoggle'),nav=document.querySelector('.side')
+toggle.onclick=()=>{
+ const expanded=nav.classList.toggle('expanded')
+ toggle.setAttribute('aria-expanded',expanded)
+ toggle.textContent=expanded?'Close':'Contents'
+}
+const marks=[...document.querySelectorAll('.parts a')].map(a=>[a,document.getElementById(a.hash.slice(1))])
+const progress=document.getElementById('progress')
+function position(){
+ let current
+ for(const [a,h] of marks)if(h&&h.getBoundingClientRect().top<innerHeight*.3)current=a
+ for(const [a] of marks){if(a===current)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')}
+ const length=Math.max(document.documentElement.scrollHeight-innerHeight,1)
+ progress.style.transform='scaleX('+Math.min(1,Math.max(0,scrollY/length))+')'
+}
+window.addEventListener('scroll',position,{passive:true})
+window.addEventListener('resize',position)
+position()
+document.querySelectorAll('.gallery').forEach(figure=>{
+ const pic=figure.querySelector('img'),link=figure.querySelector('a'),text=figure.querySelector('figcaption')
+ const buttons=figure.querySelectorAll('button')
+ buttons.forEach(btn=>btn.onclick=()=>{
+   buttons.forEach(b=>b.setAttribute('aria-pressed',b===btn))
+   pic.src=link.href=btn.dataset.url
+   text.textContent=pic.alt=btn.dataset.text
+ })
+})
+</script></body></html>

@@ -1,0 +1,39 @@
+#!/usr/bin/env python3
+"""Fit and render a development copy of the traveller. Never publish to the game."""
+import argparse
+from pathlib import Path
+import shutil
+import subprocess
+import tempfile
+
+root = Path(__file__).resolve().parents[1]
+default = root / "assets/models/traveller/traveller.blend"
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("recipe", type=Path, help="Flat garment measurements, e.g. assets/models/traveller/fit-12-2.json")
+parser.add_argument("output", type=Path, help="New directory for the staged Blender master, GLB and 40 views")
+parser.add_argument("--source", type=Path, default=default)
+args = parser.parse_args()
+out = args.output.resolve()
+if out.exists() or root / "assets" in out.parents:
+    parser.error("Use a new folder outside the live assets directory")
+out.parent.mkdir(parents=True, exist_ok=True)
+subprocess.run(["make", "build/silhouettes"], cwd=root, check=True)
+with tempfile.TemporaryDirectory(dir=out.parent) as temp:
+    stage = Path(temp) / "fitting"
+    pictures = stage / "views"
+    pictures.mkdir(parents=True)
+    recipe, master, mesh = [stage / name for name in ("fit.json", "traveller.blend", "traveller.glb")]
+    shutil.copyfile(args.recipe, recipe)
+    try:
+        subprocess.run([root / "tools/blend", root / "tools/fit_silhouette.py",
+                        args.source.resolve(), recipe, master], cwd=root, check=True)
+        subprocess.run([root / "tools/blend", root / "tools/export_blend.py", master, mesh],
+                       cwd=root, check=True)
+        subprocess.run([root / "build/silhouettes", mesh, pictures],
+                       cwd=root, check=True)
+        if len(list(pictures.glob("*.png"))) != 40:
+            raise ValueError("Incomplete pose set")
+        stage.rename(out)
+    except (OSError, ValueError, subprocess.CalledProcessError) as exc:
+        raise SystemExit(f"Staging failed for {args.source} with {args.recipe}: {exc}") from exc
+print(f"Staged {out}")

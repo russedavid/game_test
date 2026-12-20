@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare two cases · Eisenberg</title>
+<style>
+:root{--ink:#192d31;--deep:#152629;--muted:#566862;--rust:#933f25;--gold:#efbf78;--cream:#f5efde;--rule:#c8c3ae;--teal:#1a625c;--serif:Georgia,"Times New Roman",serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:#e5e1d4;color:var(--ink);font:16px/1.55 var(--sans);font-variant-numeric:tabular-nums}
+main,.limit,footer{margin:auto;width:min(1240px,92%)}a{color:var(--teal);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
+header{background:var(--deep);color:var(--cream);padding:23px 0 29px;border-bottom:4px solid var(--gold)}nav,.row{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+nav{gap:24px;font-size:14px}nav b{color:var(--gold);margin-right:auto;text-transform:uppercase;font-size:12px;letter-spacing:.14em}nav a{color:#e5e1d4}
+h1,h2,h3{font:normal 42px/1.16 var(--serif);margin:18px 0 6px;letter-spacing:-.025em}header p{margin:8px 0 0;color:#c4d1cc;max-width:79ch}
+h2{font-size:30px}h3{font-size:23px}
+label,button,select,input,summary{font-family:var(--sans);font-size:15px}
+input[type=checkbox]{accent-color:var(--teal);width:17px;height:17px;margin:0 6px 0 0;vertical-align:-3px}
+select,button,input[type=search]{min-height:39px;color:var(--ink);background:#fbf6ea;border:1px solid #a29f8b;padding:5px 12px;border-radius:3px;min-width:0;max-width:100%}
+button,summary,select{cursor:pointer}button:hover{background:var(--ink);color:#fff}button:disabled{opacity:.52;cursor:default}
+*:focus-visible{outline:3px solid #be7324;outline-offset:3px}
+fieldset{padding:0;margin:0;border:none;min-width:0}.strip{padding:20px 0;justify-content:space-between;gap:10px}.strip .row{gap:8px}.strip select{font-weight:600}
+#examples{max-width:100%}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:21px}.path{background:#fbf7ea;border-top:4px solid var(--teal);box-shadow:0 2px 8px #26332c0a;--mark:var(--teal)}.path:last-child{--mark:var(--rust);border-top-color:var(--mark)}
+.move{background:#f4eedf;padding:18px 23px 12px;border-bottom:1px solid var(--rule)}
+.case{font:normal 23px var(--serif);flex:1;padding:3px 0;background:transparent;border:0;border-bottom:1px solid var(--rule);border-radius:0}
+.tag,.step,.small{font:bold 12px/1.4 var(--sans);text-transform:uppercase;letter-spacing:.11em;color:var(--mark,var(--muted))}
+.tag{display:inline-grid;place-items:center;color:white;background:var(--mark);min-width:27px;height:27px;border-radius:50%;padding-left:1px}
+.move a{font-size:13px;color:var(--muted)}.navgo{margin-top:15px;gap:10px;flex-wrap:nowrap}.navgo button{height:32px;min-height:auto;background:transparent;border-color:#b9b29d;font-size:17px;line-height:1}.navgo button:hover{background:var(--ink)}output{font-weight:600;font-size:13px;white-space:nowrap}
+input[type=range]{flex:1;width:5em;min-width:3em;accent-color:var(--mark)}
+.paper{padding:22px 26px}.facts{display:flex;gap:13px;justify-content:space-between;align-items:center;border-bottom:1px solid var(--rule);padding-bottom:12px;flex-wrap:wrap}.facts span{color:var(--muted);font-size:14px}.facts strong{color:var(--mark);font-size:15px}
+.moveWord{font:italic 18px/1.49 var(--serif);color:var(--mark);margin:16px 0}
+article p{font:19px/1.52 var(--serif);margin:10px 0;white-space:pre-line}
+.contact{background:#1b3033;color:#fcf1d9;display:flex;align-items:center;gap:15px;margin:16px -26px;padding:16px 26px}
+.contact img{width:136px;height:122px;object-fit:cover;border:1px solid #74837b}
+.contact p{font:17px/1.45 var(--serif);margin:0}
+small,.quiet{color:var(--muted);font-size:14px}.ref{margin:16px 0 23px;display:block;font-size:13px;overflow-wrap:anywhere}
+details{border-top:1px solid var(--rule);padding:12px 0}summary{font-weight:600;color:var(--ink)}
+details ul{padding-left:23px;margin:10px 0}details li{margin:6px 0;font-size:15px}details p{font-size:16px}
+.actual{margin:18px 0 5px;border-left:3px solid var(--mark);padding-left:14px}.actual p{font:16px/1.5 var(--sans)}
+pre,code{font:13px/1.56 ui-monospace,Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+pre{max-width:100%;background:#16292c;color:#e5e9dc;padding:15px;max-height:320px;overflow:auto}
+#diff{background:#f5efde;margin:20px 0 22px;padding:12px 26px 25px;border-top:3px solid var(--ink)}#diff .row{justify-content:space-between}#diff .row>div{flex:1}
+#diff h2{margin-top:8px}table{width:100%;table-layout:fixed;margin-top:20px;border-collapse:collapse}td,th{padding:9px 7px 9px 0;border-top:1px solid var(--rule);text-align:left;vertical-align:top;overflow-wrap:anywhere;font-size:15px}td small{display:block;font-size:12px}th:first-child{width:48%}td:nth-child(2),th:nth-child(2){color:var(--teal)}td:last-child,th:last-child{color:var(--rust)}td:nth-child(2),td:last-child{font-weight:600}
+footer{padding:0 0 36px;color:var(--muted);font-size:14px}footer p{max-width:90ch}
+[hidden]{display:none!important}
+@media(max-width:880px){.pair{gap:12px}.paper{padding:16px}.move{padding:13px 15px}.contact{display:block;margin:14px -16px;padding:16px}.contact img{width:100%;height:auto}.case{font-size:19px}.move .row:not(.navgo){gap:7px}.navgo button{padding:4px 7px}.facts{gap:7px}.facts span{font-size:13px}}
+@media(max-width:690px){.pair{grid-template-columns:minmax(0,1fr);gap:19px}h1{font-size:33px}nav{gap:10px}nav b{width:100%}.strip{padding:13px 0}.strip .row{gap:8px 13px}.strip select{width:100%}header p{font-size:15px}#diff{padding:14px}.paper p{font-size:17px}td,th{font-size:13px}#filter{width:100%}.ref{font-size:12px}}
+</style>
+</head>
+<body>
+<header><div class="limit">
+<nav><b>Eisenberg &nbsp; / &nbsp; Writer's copy</b><a href="Story-atlas.html">Story atlas</a><a href="Dialogue.html">Dialogue</a><a href="Authoring.html">Authoring</a></nav>
+<h1>Compare two cases</h1>
+<p>Follow the traveller through two versions of the same event. Read what he knows first. Reveal the audit to inspect witnesses, state changes and decisions made while he was out.</p>
+</div></header>
+<main>
+<div class="row strip">
+<div class="row"><label for="examples">Compare</label><select id="examples"></select></div>
+<div class="row"><label><input type="checkbox" id="sync" checked>Step together</label><label><input type="checkbox" id="audit">Reveal audit</label>
+<button id="finish">Last turns</button></div>
+</div>
+<div class="pair" id="compare"></div>
+<section id="diff" hidden>
+<div class="row"><div><h2>Different facts</h2><div class="quiet" id="delta" aria-live="polite"></div></div>
+<input type="search" id="filter" placeholder="Find a field or value" aria-label="Search different facts"></div>
+<table><thead><tr><th>Field</th><th>Case A</th><th>Case B</th></tr></thead><tbody id="facts"></tbody></table>
+</section>
+</main>
+<footer><p id="howmany"></p><p>The game calculates sightlines and distance on the street. Here each visit uses the witnesses supplied by the writer. A short call on the street is a possible line, subject to camera position and timing. Only the author tools keep a transcript of missing time.</p>
+<p>Try a new branch in <b>Story Desk.command</b>. Enter the same seed, use <b>Visit</b> to approach a place and press <b>W</b> to set witnesses. <a href="Story-atlas.html#witnesses">Inspect the conditions</a>.</p></footer>
+<script type="application/json" id="data">
+@@REPLAYS@@
+</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),data=JSON.parse($("data").textContent)
+const options=data.cases.map(([name,seed,line,turns])=>({name,seed,line,turns})),byName=new Map(options.map(p=>[p.name,p]))
+const init=new Map(data.fields.map(([id,,value])=>[id,value]))
+const examples=[
+ ["The call · awake or missing time","Busy_pavement",3,"Gap_no_account",3],
+ ["The same noise · two vantage points","Busy_pavement",3,"Heard_only",3],
+ ["The booth · alone or with help","Busy_pavement",4,"By_himself",4],
+ ["The driver · two accounts","Busy_pavement",10,"Gap_no_account",5],
+ ["The appointment · who remembers?","The_second_man",99,"Expected_outside",4],
+ ["Marta · consent and confidence","Her_version",99,"Her_silence",99],
+ ["The clock · with a warning","Clock_alarm",3,"On_the_clock",99],
+ ["The spare · race to the counter","Before_collection",99,"Too_late_to_weigh",99],
+ ["The wax · keep it or trade it","Keep_it_safe",99,"Trade_at_van",99],
+ ["The voices · lost or still here","The_ones_on_the_film",99,"Late_interest",99],
+ ["The last cut · two costs","Tin",99,"Voices",99],
+ ["The witness · the same measurement","Pencil_marks",99,"Second_visit",99],
+ ["The paper · ask for a correction","Take_responsibility",99,"Too_little",99],
+ ["The fault book · memory or evidence","Fresh_concern",99,"Find_the_entry",99],
+ ["One evening · securing the spare","One_evening",999,"No_second",999]
+]
+const boxes=[]
+function make(parent,tag,str,cls){const el=document.createElement(tag);if(str!==undefined)el.textContent=str;if(cls)el.className=cls;parent.append(el);return el}
+function link(parent,label,url,cls){let a=make(parent,"a",label,cls);a.href=url;return a}
+function optionName(name){return name.replaceAll("_"," ")}
+function info(host,title){let node=make(host,"details");make(node,"summary",title);return node}
+function mark(host,name,cls){return make(host,"div",name,cls||"small")}
+function factsAt(b){
+ let m=new Map(init)
+ for(let i=0;i<=b.pos;i++)for(let [k,,v] of b.p.turns[i][14])m.set(k,v)
+ return m
+}
+function showDiff(){
+ $("diff").hidden=!$("audit").checked
+ if($("diff").hidden)return
+ const [a,b]=boxes.map(factsAt),rows=$("facts"),filter=$("filter").value.trim().toLowerCase()
+ rows.replaceChildren()
+ let total=0,visible=0
+ for(const [key,label] of data.fields){
+  if(a.get(key)===b.get(key))continue
+  total++
+  if(![key,label,a.get(key),b.get(key)].join(" ").toLowerCase().includes(filter))continue
+  let r=make(rows,"tr"),name=make(r,"td");link(name,label,"Story-atlas.html#f-"+key)
+  make(name,"small",key);make(r,"td",a.get(key));make(r,"td",b.get(key));visible++
+ }
+ $("delta").textContent=total?(visible===total?total+" values differ at these turns.":visible+" of "+total+" differences match."):"Both turns have the same state."
+}
+function draw(b){
+ let {p,pos,range,article,head,step,sel}=b
+ let [token,pick,time,place,id,source,title,words,image,contact,gap,tip,pockets,choices,changes,people,trace,inputSource,sanity,limit,town,old]=p.turns[pos]
+ step.textContent=(pos+1)+" / "+p.turns.length
+ sel.value=p.name;range.max=p.turns.length;range.value=pos+1
+ head.href="Story-atlas.html#case-"+p.name;head.textContent="Seed "+p.seed
+ article.replaceChildren()
+ const strip=make(article,"div",undefined,"facts")
+ make(strip,"strong",time+(gap?" · "+gap+" min missing":""))
+ make(strip,"span","Sanity "+(old!==sanity?old+" → ":"")+sanity+" / "+limit)
+ make(strip,"span","Town "+(town>0?"+":"")+town)
+ make(article,"div",pick,"moveWord")
+ if(image){let cut=make(article,"div",undefined,"contact"),a=link(cut,"","../assets/illustration/night/"+image+".png")
+ let img=make(a,"img");img.src=a.href;img.alt="Encounter · "+image;make(cut,"p",contact)}
+ make(article,"h2",title);make(article,"p",words)
+ link(article,gap?"Waking description · "+place:source+" · "+id,"Story-atlas.html#"+(gap?"gaps":"s-"+id),"ref")
+ if($("audit").checked){
+   if(people.length){
+    mark(article,"Witnesses at that moment")
+    for(const [name,sight,move,call,greeting,src] of people){
+     const group=mark(article,"","actual")
+     make(group,"b",name+" · "+sight)
+     make(group,"p",move+" · “"+call+"”")
+     make(group,"small","Next visit · ");link(group,greeting,"Story-atlas.html#s-"+greeting)
+     make(group,"small"," · "+src)
+    }
+   }
+   let panel=info(article,"Action and audit · "+changes.length+" changes")
+   make(panel,"p","From cases.txt, line "+p.line+". "+(inputSource?"Action from "+inputSource+".":""))
+   make(panel,"pre",p.turns.slice(0,pos+1).map(t=>t[0]).join(" "))
+   if(trace.length)make(panel,"pre",trace.join("\n"))
+   else if(changes.length)make(panel,"pre",changes.map(([k,a,z])=>k+"    "+a+" → "+z).join("\n"))
+   if(gap)panel.open=true
+ }
+ if(choices.length){let available=info(article,"Available here · "+choices.length);const ul=make(available,"ul");for(let c of choices)make(ul,"li",c)}
+ if(tip||pockets.length){let inside=info(article,"Pocket book");if(tip)make(inside,"p",tip);let ul=make(inside,"ul");for(let item of pockets)make(ul,"li",item)}
+ let list=info(article,"Go to a turn");let ol=make(list,"ol")
+ p.turns.forEach((t,i)=>{let li=make(ol,"li");let jump=link(li,t[2]+" · "+t[1],"#")
+   jump.onclick=e=>{e.preventDefault();moveBy(b,i-b.pos)}
+ })
+}
+function paint(){
+ boxes.forEach(draw);showDiff()
+ let [a,b]=boxes
+ const example=examples.findIndex(e=>e[1]===a.p.name&&e[3]===b.p.name)
+ $("examples").value=example<0?"other":String(example)
+ const hash=[a.p.name,a.pos+1,b.p.name,b.pos+1].join("/")
+ history.replaceState(null,"","#"+hash)
+}
+function step(b,d){b.pos=Math.max(0,Math.min(b.p.turns.length-1,b.pos+d))}
+function moveBy(b,d){for(let e of boxes)if(e===b||$("sync").checked)step(e,d);paint()}
+function selectPair(a,t,b,u){
+ boxes.forEach((box,i)=>{box.p=byName.get(i?b:a)||options[i];box.pos=0;step(box,(Number(i?u:t)||1)-1)})
+ paint()
+}
+for(let i=0;i<2;i++){
+ let host=make($("compare"),"div",undefined,"path"),panel=mark(host,"","move"),row=mark(panel,"","row")
+ let letter=i?"B":"A"
+ make(row,"span",letter,"tag")
+ let sel=make(row,"select",undefined,"case");sel.setAttribute("aria-label","Case "+letter)
+ for(let p of [...options].sort((a,b)=>a.name.localeCompare(b.name)))sel.add(new Option(optionName(p.name),p.name))
+ let head=link(row,"",""),nav=mark(panel,"","row navgo")
+ const prev=make(nav,"button","←");prev.setAttribute("aria-label","Previous turn "+letter)
+ const range=make(nav,"input");range.type="range";range.min=1;range.setAttribute("aria-label","Turn "+letter)
+ const next=make(nav,"button","→");next.setAttribute("aria-label","Next turn "+letter)
+ const count=make(nav,"output")
+ let article=make(host,"article",undefined,"paper")
+ let box={sel,range,article,head,step:count,p:options[i],pos:0};boxes.push(box)
+ prev.onclick=()=>moveBy(box,-1);next.onclick=()=>moveBy(box,1)
+ range.oninput=()=>moveBy(box,Number(range.value)-box.pos-1)
+ sel.onchange=()=>{box.p=byName.get(sel.value);box.pos=0;paint()}
+}
+for(let i=0;i<examples.length;i++)$("examples").add(new Option(examples[i][0],i))
+let custom=new Option("Custom comparison","other");custom.disabled=true;$("examples").add(custom)
+$("examples").onchange=e=>{if(e.target.value!=="other")selectPair(...examples[e.target.value].slice(1))}
+$("audit").onchange=paint;$("filter").oninput=showDiff
+$("finish").onclick=()=>{for(let b of boxes)b.pos=b.p.turns.length-1;paint()}
+$("howmany").textContent=options.length+" authored routes · "+options.reduce((i,v)=>i+v.turns.length,0)+" turns. These are replays of the game's rules. Physical inputs are supplied by the writer and walking time is omitted except where specified."
+let fragment=location.hash.slice(1).split("/")
+if(fragment.length==4&&byName.has(fragment[0])&&byName.has(fragment[2]))selectPair(...fragment)
+else selectPair(...examples[0].slice(1))
+</script>
+</body></html>

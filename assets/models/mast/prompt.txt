@@ -1,0 +1,2 @@
+A lineman's spliced pole. Porcelain insulators, numbered metal bands and corroded hardware. Dark soaked timber.
+Rebuild the existing geometry of the 1984 district as editable Blender meshes. Use painted corner values, cold blue shadows and worn edges. Scale in metres, front toward -Y.

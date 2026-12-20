@@ -1,0 +1,2 @@
+A bare birch, warm scratches of bark, irregular snow traces and a handful of dead copper leaves.
+Rebuild the existing geometry of the 1984 district as editable Blender meshes. Use painted corner values, cold blue shadows and worn edges. Scale in metres, front toward -Y.

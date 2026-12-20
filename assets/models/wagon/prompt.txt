@@ -1,0 +1,5 @@
+Eisenberg, December 1984
+
+Build a long-roof family estate. Show the roof rack, a pair of wooden alpine skis with rolled tips and metal bindings, a strapped canvas parcel and a snow-rimmed rear wiper. Use a tall tailgate, three panes on each flank and square fluted headlamps. Weather the lower doors with brine and rust.
+
+Match the road traffic in img1.jpg and img2.jpg. Paint in broad cool strokes with warmer chipped edges and small details that reward a close view. Keep a readable silhouette at the game camera. Use metres and face Blender −Y. Pack the illustrated maps and organise components as named, editable objects. Use EIS_Paint on all body-colour panels for the street palette.

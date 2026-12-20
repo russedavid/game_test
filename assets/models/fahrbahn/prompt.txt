@@ -1,0 +1,2 @@
+The Eisenberg road bed. Project large broken strokes of old slush, soluble grit and bare wet tar, reserving warmer lights for the wheels' paths.
+Rebuild the existing geometry of the 1984 district as editable Blender meshes. Use painted corner values, cold blue shadows and worn edges. Scale in metres, front toward -Y.

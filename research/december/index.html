@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Eisenberg · December 1984</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="studio.css">
+<script src="data/index.js" defer></script>
+<script src="studio.bundle.js" defer></script>
+</head>
+<body>
+<aside>
+  <header><img src="mark.svg" width="39" height="45" alt=""><div><h1>Eisenberg</h1><span class="caps">December 1984</span></div></header>
+  <nav id="list" aria-label="Models"></nav>
+  <select id="model" aria-label="Select model"></select>
+  <a id="plates" href="plates.html"><span aria-hidden="true">⊞</span> All models</a>
+  <button id="guide" aria-haspopup="dialog"><span class="info">i</span> Viewer notes</button>
+</aside>
+<main id="stage" aria-label="Interactive model viewer" data-ready="loading">
+  <section class="heading">
+    <div>
+      <div id="key" class="caps"></div>
+      <h2 id="title">Asset study</h2>
+      <p id="caption"></p>
+    </div>
+    <div id="files" aria-label="Source files"></div>
+  </section>
+  <div id="viewport" aria-live="polite">
+    <canvas id="canvas" tabindex="0" aria-label="3D model. Drag to turn, scroll to zoom, right drag to pan. Press zero to reset."></canvas>
+    <div id="progress" role="status"><span></span>Loading the catalogue…</div>
+    <div id="failure" role="alert" hidden><strong>Model unavailable</strong><p id="reason"></p><button id="retry">Retry</button></div>
+    <figure id="portrait" hidden><button aria-label="Close portrait" title="Close portrait">×</button><img alt="Painted portrait"></figure>
+    <div id="camera">
+      <button id="plus" aria-label="Zoom in" title="Zoom in">+</button>
+      <button id="reset" aria-label="Frame model" title="Frame model (0)"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/><circle cx="12" cy="12" r="2.5"/></svg></button>
+      <button id="minus" aria-label="Zoom out" title="Zoom out">−</button>
+    </div>
+  </div>
+  <section class="console" aria-label="Model controls">
+    <div class="row">
+      <div id="angles" role="group" aria-label="Views"></div>
+      <div id="parts" role="group" aria-label="Components"></div>
+    </div>
+    <div id="playback" hidden>
+      <button id="play" aria-label="Play motion" title="Play or pause (space)">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor"><path d="M3 1L15 8L3 15Z"/></svg></button>
+      <span id="take"></span>
+      <input id="time" aria-label="Scrub motion" type="range" min="0" max="10000" step="1" value="0">
+      <output id="elapsed" for="time"></output>
+      <div id="marks" role="group" aria-label="Poses"></div>
+    </div>
+    <footer><span>Drag to orbit &nbsp;·&nbsp; Right-drag to pan &nbsp;·&nbsp; Scroll to zoom</span><span id="stats"></span></footer>
+  </section>
+</main>
+<dialog id="help">
+  <form method="dialog"><button class="exit" aria-label="Close notes">×</button></form>
+  <div class="caps">Eisenberg · December 1984</div><h2>Viewer notes</h2>
+  <p>These are the exported 3D models. Use the named views for close inspection, or drag the scene to turn it. Right-drag to pan, scroll to zoom, and double-click a surface to centre it.</p>
+  <p>Press <kbd>0</kbd> to frame the model, <kbd>Space</kbd> to play or pause a take and <kbd>←</kbd> <kbd>→</kbd> to change models. On touchscreens use one finger to orbit and two to pan or zoom.</p>
+  <p>The room controls add the other models at the game’s mounting points. Use the controls for a single branch, the van’s cargo, individual wax cylinders or the switchboard operator’s seated pose. These changes stay in this view.</p>
+  <p>Studio lighting uses Three.js. <b>Raylib</b> opens the still from the game’s model inspector. <b>Blender</b> and <b>GLB</b> link to the original files. The offline study is a verified snapshot. The project exporter updates each copy as you work. Reload the page after an export. To refresh all files and room placements, run <code>python3 tools/december/pack.py</code> from the project root.</p>
+  <p class="links"><a href="plates.html">All models</a> <a href="../../docs/December-assets.html" target="_blank" rel="noopener">Production notes</a> <a href="THREE-LICENSE.txt" target="_blank" rel="noopener">Three.js licence</a></p>
+</dialog>
+<noscript>Enable JavaScript to inspect the models, or open <a href="../../docs/December-assets.html">the file list</a>.</noscript>
+</body></html>

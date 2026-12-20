@@ -1,0 +1,215 @@
+#!/usr/bin/env python3
+"""Edit one asset at a time. No invocation of Blender.app is needed for export."""
+from pathlib import Path
+import argparse
+import json
+import math
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/'tools'))
+from model_exports import pending, pointer, record
+MODELS=ROOT/'assets/models'
+GAME=ROOT/'build/eisenberg'
+PY=ROOT/'build/atelier/bin/python'
+LOG=ROOT/'build/export-logs'
+
+def configure():
+    if not shutil.which('uv'):
+        raise RuntimeError("Install uv to provision the isolated Blender Python exporter.")
+    if not PY.exists():
+        subprocess.run(['uv','venv','--python','3.11',str(PY.parents[1])],check=True)
+    subprocess.run(['uv','pip','install','--python',str(PY),'bpy==4.5.18','numpy<2','pillow'],check=True)
+
+def viewer():
+    if GAME.is_file():
+        return GAME
+    bundled=ROOT/'Eisenberg.app/Contents/MacOS/Eisenberg'
+    if not bundled.is_file():
+        raise FileNotFoundError('Run make once to build the game and model viewer')
+    return bundled
+
+def files(name):
+    if not name or not re.fullmatch('[A-Za-z0-9_-]{1,63}',name):
+        raise ValueError('Supply a model ID with letters, digits, underscores or hyphens')
+    folder=MODELS/name
+    return folder/(name+'.blend'),folder/(name+'.glb'),folder/'preview.png',folder/(name+'.glb.failed')
+
+def stamp(path):
+    return path.stat().st_mtime_ns if path.exists() else 0
+
+def render(glb,png,offscreen=False):
+    exe=ROOT/"build/eisenberg-offscreen" if offscreen else viewer()
+    # Optional framing for an individual room, display case or articulated
+    # model. Pass the same view to both the export gate and still command.
+    args=[]
+    config=MODELS/glb.stem/'view.json'
+    if config.is_file():
+        view=json.loads(config.read_text())
+        for key,lo,hi in (('yaw',-6.29,6.29),('elevation',-.61,1.49),('zoom',.12,2.2),('vertical',-2,2)):
+            value=float(view[key])
+            if not math.isfinite(value) or not lo<=value<=hi:
+                raise ValueError(f'Invalid {key} in {config}')
+            args.append(str(value))
+    subprocess.run([str(exe),'--preview-file',str(glb),str(png),*args],check=True)
+    if not png.is_file() or png.stat().st_size<100:
+        raise RuntimeError(f"No preview produced for {glb}")
+
+def update_study(name):
+    # The local study is optional. For an existing study, refresh just the
+    # affected file or mark its previous edition as unavailable.
+    packer=ROOT/'tools/december/pack.py'
+    if not (packer.is_file() and (ROOT/'research/december/data'/(name+'.js')).is_file()):
+        return
+    try:
+        result=subprocess.run([sys.executable,str(packer),'--update',name],capture_output=True,text=True)
+    except OSError as exc:
+        print(f'Offline study could not refresh {name}. {exc}',file=sys.stderr,flush=True)
+        return
+    if result.returncode:
+        lines=result.stderr.strip().splitlines()
+        reason=lines[-1] if lines else f'Packer returned {result.returncode}.'
+        print(f'Offline study could not refresh {name}. {reason}',file=sys.stderr,flush=True)
+
+def publish(name,offscreen=False):
+    source,out,preview,flag=files(name)
+    log=LOG/(name+'.log')
+    if not source.parent.is_dir():
+        raise FileNotFoundError(str(source))
+    LOG.mkdir(parents=True,exist_ok=True)
+    try:
+        if not source.is_file():
+            raise FileNotFoundError(str(source))
+        if pointer(source):
+            raise RuntimeError(f"{source.name} is a Git LFS pointer. Run git lfs pull.")
+        if not PY.is_file():
+            raise RuntimeError("Run tools/asset setup before exporting")
+        before=stamp(source)
+        # Output is staged beside the destination so os.replace is atomic.
+        with tempfile.TemporaryDirectory(prefix='.export-',dir=source.parent) as scratch:
+            model=Path(scratch)/out.name
+            png=Path(scratch)/preview.name
+            with log.open('w') as fp:
+                result=subprocess.run([str(ROOT/'tools/blend'),str(ROOT/'tools/export_blend.py'),str(source),str(model)],
+                                      stdout=fp,stderr=subprocess.STDOUT,cwd=ROOT)
+            if result.returncode:
+                lines=log.read_text(errors='replace').strip().splitlines()
+                print('\n'.join(lines[-20:]),file=sys.stderr)
+                raise RuntimeError(f"Exporter returned {result.returncode}. "+(lines[-1] if lines else 'No diagnostic output.'))
+            render(model,png,offscreen)
+            receipt=model.with_suffix('.sha256')
+            record(source,model,receipt)
+            if before!=stamp(source):
+                raise RuntimeError("Source changed during export. Run export again.")
+            os.replace(receipt,out.with_suffix('.sha256'))
+            os.replace(png,preview)
+            os.replace(model,out)
+            if flag.exists():
+                flag.unlink()
+        print(f'Published {out.relative_to(ROOT)} and preview.png',flush=True)
+    except BaseException as err:
+        reason=str(err).splitlines() or [type(err).__name__]
+        # Do not leave yesterday's render labeled as a successful current build.
+        flag.write_text(reason[0]+'\nSee '+str(log)+'\n')
+        if preview.is_file():
+            os.replace(preview,LOG/(name+'-previous.png'))
+        print(f"FAILED {source}\n{err}\nFull log: {log}",file=sys.stderr,flush=True)
+        raise
+    finally:
+        update_study(name)
+
+def watch(only):
+    seen={}
+    if only and not files(only)[0].is_file():
+        raise FileNotFoundError(str(files(only)[0]))
+    print("Watching .blend saves. Stop with Ctrl+C.",flush=True)
+    while True:
+        ids=[only] if only else sorted({p.parent.name for p in MODELS.glob('*/*.blend')}|set(seen))
+        for name in ids:
+            src,glb,_,flag=files(name)
+            now=stamp(src)
+            if name not in seen and ((now and pointer(src)) or (glb.is_file() and pointer(glb))):
+                raise RuntimeError(f"Git LFS content missing for {name}. Run git lfs pull.")
+            if name not in seen and now and not flag.exists() and not pending(src,glb):
+                seen[name]=now
+            if seen.get(name)==now:
+                continue
+            time.sleep(.33)
+            if now!=stamp(src):
+                continue
+            seen[name]=now
+            try:
+                publish(name)
+            except Exception as exc:
+                print(f"Watching for a corrected save of {name}. {exc}",file=sys.stderr,flush=True)
+        time.sleep(.55)
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("action",choices=["list","check","setup","export","watch","preview","inspect","brief"])
+    parser.add_argument("name",nargs="?")
+    parser.add_argument("prompt",nargs="?")
+    parser.add_argument("--offscreen",action="store_true",help="Use macOS CGL for hidden validation and still previews")
+    args=parser.parse_args()
+    if args.offscreen and args.action not in ("check","preview","export"):
+        parser.error("--offscreen is available for check, preview and export")
+    if args.action=='setup':
+        return configure()
+    if args.action=='watch':
+        return watch(args.name)
+    if args.action=='check':
+        names={s.split()[0] for line in (ROOT/'assets/scenes/town.txt').read_text().splitlines()
+               if (s:=line.partition('#')[0].strip())}
+        for name in sorted(names):
+            source,glb,_,flag=files(name)
+            if flag.exists() or pending(source,glb):
+                raise RuntimeError(f"Failed, missing or unpublished asset: {name}. Run tools/asset export {name}")
+        checker=ROOT/'build/eisenberg-offscreen' if args.offscreen else viewer()
+        subprocess.run([str(checker),'--check-assets'],check=True,
+                       env={**os.environ, 'EISENBERG_ASSETS':str(ROOT/'assets')})
+        return
+    if args.action=='list':
+        for folder in sorted(MODELS.iterdir()):
+            if not folder.is_dir() or folder.name.startswith('.'):
+                continue
+            source,glb,_,flag=files(folder.name)
+            status='FAILED' if flag.exists() else 'missing' if not glb.is_file() else 'unpublished' if pending(source,glb) else 'ready'
+            print(f'{folder.name:20} {status:15} {folder.relative_to(ROOT)}')
+        return
+    source,glb,png,flag=files(args.name)
+    if args.action=='export':
+        return publish(args.name,args.offscreen)
+    if args.action=='brief':
+        if not args.prompt:
+            parser.error('Supply the art brief as one quoted argument')
+        source.parent.mkdir(parents=True,exist_ok=True)
+        path=source.parent/'prompt.txt'
+        if path.exists():
+            path=source.parent/f'revision-{time.time_ns()}.txt'
+        with path.open('x') as f:
+            f.write(args.prompt.strip()+'\n')
+        print(f"Brief saved. Ask Codex to build only {path.relative_to(ROOT)}. No model has been published.")
+        return
+    if flag.exists():
+        raise RuntimeError(flag.read_text())
+    if pending(source,glb):
+        raise RuntimeError(f"Missing or stale GLB. Run tools/asset export {args.name}")
+    if args.action=='inspect':
+        subprocess.run([str(viewer()),'--inspect-file',str(glb)],check=True)
+    else:
+        render(glb,png,args.offscreen)
+        print(png)
+
+if __name__=='__main__':
+    try:
+        main()
+    except KeyboardInterrupt:
+        sys.exit(130)
+    except Exception as exc:
+        sys.exit(f"Asset command failed: {exc}")

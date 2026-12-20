@@ -1,0 +1,2 @@
+An old swan-neck electric streetlight, enamelled base and a salty tide line. Include a warm opal bulb, inspection hatch and bolts.
+Rebuild the existing geometry of the 1984 district as editable Blender meshes. Use painted corner values, cold blue shadows and worn edges. Scale in metres, front toward -Y.

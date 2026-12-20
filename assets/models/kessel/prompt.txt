@@ -1,0 +1,2 @@
+An alpine amphitheatre. Scored slate strata behind receding rows of dark pines. Cold, windswept and vast.
+Rebuild the existing geometry of the 1984 district as editable Blender meshes. Use painted corner values, cold blue shadows and worn edges. Scale in metres, front toward -Y.

@@ -1,0 +1,7 @@
+Hotel Eisenberg, the reception room in December 1984
+
+Make a fully editable cutaway room. Refer to Painted/art/lobby.png for the mood of faded velvet, worn brass and a cold mountain town beyond the glass. Let the game cast its own moving light over the carved wood and inked surfaces. Use the valley painting, antique rug, timber and wallpaper from assets/illustration/inn.png. Keep the two near walls low so the entrance and guest remain legible.
+
+The room has a long history of ordinary use. Give each key an individual pigeonhole. Let old envelopes accumulate behind the porter. Put the evening paper, an abandoned coffee and an ashtray on a small table. Run a worn woollen runner through the vestibule. Frame the fireplace with a carved surround, a clock and miniature portraits. Give the worn leather seat and throw real volume and folds. Let the mantel and desk lights compete with the blue view of town through the windows.
+
+Use the existing room coordinates. Preserve the exact positions of the service bell, radio, open register, noticeboard, threshold and light fittings. Match the collision footprints of the reception desk, sofa, table, lamp and hearth. Organise the source by named room sections with live curves and bevels, and pack all the illustrations.

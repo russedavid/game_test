@@ -1,0 +1,71 @@
+// Named views use world metres, an orthographic height and a minimum width.
+// Angles are azimuth and elevation in radians. +Z faces the open side.
+const view = (label,yaw,pitch,h,w,x,y,z,phase) =>
+  ({label,yaw,pitch,h,w,at:[x,y,z],phase});
+const walk = {take:"Walk",marks:[["Contact",0],["Passing",5/42],["Stride",.25]]};
+const full = view("Figure",-.41,.131,2.133,1.12,0,.922,0);
+const head = view("Face",-.365,.103,.555,.472,0,1.668,.013);
+const side = view("Profile",1.467,.134,2.135,1.46,0,.92,0);
+const back = view("Back",2.782,.181,2.15,1.31,0,.92,0);
+
+export const catalogue=[
+  {id:'vermittlung',title:'Telephone exchange',group:'Interiors',
+   detail:'Frost on the street windows. Three banks of jacks, a rotary set and the operator’s chair.',
+   views:[view('Room',-.637,.577,8.56,11.04,0,1.26,0),view('Patch panel',-.31,.226,1.38,2.13,-1.099,1.23,-1.828),
+          view('Operator',-.975,.432,2.24,2.89,.145,.935,-1.368),view('Switchboard',-.282,.387,3.1,4.84,.174,1.213,-1.918)],
+   extras:[['telefonistin',78/145],['aderbaum',.384]],still:'SwitchDetail'},
+  {id:'wohnung12',title:'No. 12, above the cinema',short:'Voss’s flat',group:'Interiors',
+   detail:'A narrow landing, borrowed furniture and a bathroom lit by a photographic safelight.',
+   views:[view('Room',-.653,.623,9.61,12.715,0,1.104,0),view('Darkroom',-.356,.816,3.864,4.067,3.116,1.07,-2.122),
+          view('Recorder',-.452,.779,1.766,2.564,-3.278,1.01,.006),view('Landing',-.48,.45,3.89,6.7,-.616,.755,2.287)],
+   extras:[['helfer2',null],['stimmen',0],['untermieter',.35]],still:'Flat'},
+  {id:'sortierraum',title:'Sorting room',group:'Interiors',
+   detail:'District mail for the pass. Numbered pigeonholes, a parcel scale and a hatch to the van.',
+   views:[view('Room',-.616,.587,9.35,12.735,0,1.2,0),view('Parcel scale',-.609,.468,1.68,2.417,1.823,1.196,-1.007),
+          view('Pigeonholes',-1.123,.326,3.02,4.49,3.849,1.437,-1.183),view('Loading hatch',-.32,.324,3.65,4.725,-1.523,1.183,-2.769)],
+   extras:[['helfer1',null]],still:'Sorting'},
+  {id:'franz',title:'Franz',group:'People',portrait:true,
+   detail:'The projectionist in his shirtsleeves, with film burns on his fingers and one slipper.',
+   views:[full,head,view('Hands',-.814,.074,.461,.647,-.184,.941,.073),view('Feet',-.506,.32,.57,.87,0,.191,.026),back],
+   ...walk,still:'Franz'},
+  {id:'telefonistin',title:'Telephone operator',short:'The operator',group:'People',portrait:true,
+   detail:'A bottle-green cardigan, a single earpiece and a pencil tucked behind one ear.',
+   views:[full,head,side,back],take:'Stand and sit',marks:[['Stand',0],['Sit',49/145],['At work',78/145],['Rise',.824]],still:'Operator'},
+  {id:'helfer1',title:'District courier',group:'People',portrait:'people/carrier',
+   detail:'A cut wool coat and a leather dispatch bag. The bone button has three holes.',
+   views:[full,head,view('Button',-.449,.136,.288,.365,-.124,1.439,.136),side,back],
+   ...walk,still:'Courier'},
+  {id:'helfer2',title:'The older follower',short:'The older woman',group:'People',portrait:'people/hostess',
+   detail:'A claret winter coat, a felt hat and the same three-hole bone button as the courier.',
+   views:[full,head,view('Button',-.44,.15,.29,.365,-.125,1.436,.142),side,back],
+   ...walk,still:'Flat'},
+  {id:'aderbaum',title:'The switchboard animal',short:'Switchboard animal',group:'Creatures',
+   detail:'Ivory vertebrae, copper tendons and three independently moving branches at jack 314.',
+   views:[view('Panel',-.421,.345,1.127,1.616,0,.336,.187),view('Plugs',.549,.157,.819,1.27,.091,.356,.473),
+          view('Spine',-.77,.541,.469,.59,-.082,.331,.224)],
+   take:'Branches',marks:[['Rest',0],['Reach',.49]],start:.316,still:'SwitchDetail'},
+  {id:'untermieter',title:'The tenant below',group:'Creatures',
+   detail:'A translucent membrane, 4.48 metres across. Each footfall presses the heel down before the toe.',
+   views:[view('Dorsal',-.31,1.152,3.77,4.927,0,.05,-.088),view('First step',-.259,.695,.604,.796,-1.255,.052,.262,23/192),
+          view('Eyes',-.306,.661,.762,1.071,0,.074,.944),view('Underside',.237,-1.158,3.638,4.984,0,.051,-.102)],
+   take:'Footfalls',marks:[['Heel',17/192],['Toe',22/192],['Second',66/192],['Third',110/192]],start:22/192,still:'FloorDetail'},
+  {id:'schneemaul',title:'Hollow snowdrift',group:'Creatures',
+   detail:'Three wind-packed layers lift one after another. The blue feeding fan unfurls from the lower bank.',
+   views:[view('Bank',-.398,.374,3.188,4.808,0,.941,0),view('Combs',.279,.216,1.914,3.421,0,1.04,.686,.5),
+          view('Side',1.24,.375,3.566,4.455,0,.908,.02)],
+   take:'Unfurl',marks:[['Shut',0],['Lifting',.235],['Open',.5]],start:.5,still:'OpenSnow'},
+  {id:'postwagen',title:'District mail van',short:'Mail van',group:'Equipment',
+   detail:'Battered ochre paint, snow chains, two hinged rear doors and a removable canvas bag.',
+   views:[view('Van',-.852,.359,4.368,5.916,0,1.14,.061),view('Cargo',2.859,.244,3.535,3.871,0,1.42,-1.694,.5),
+          view('Chains',-1.259,.304,1.136,1.428,-.938,.448,-1.455),view('Cab',-.336,.217,2.669,2.746,0,1.229,1.897)],
+   take:'Rear doors',marks:[['Closed',0],['Open',.5]],still:'VanOpen'},
+  {id:'relais',title:'Relay station',group:'Equipment',
+   detail:'At the pass, two iced conductors sag between the mast and a timber pole.',
+   views:[view('Station',-.604,.343,9.58,10.782,-.353,3.203,-1.197),view('Transformer',.72,.31,3.22,2.913,1.56,1.476,1.027),
+          view('Recorder',-.253,.261,1.581,1.796,-1.258,1.53,2.016),view('Aerial',.63,.316,3.22,3.739,1.538,6.049,-.672)],still:'Relay'},
+  {id:'stimmen',title:'Forty voice cylinders',short:'Voice cylinders',group:'Equipment',
+   detail:'Thirty-nine in the tray. No. 14 rests on a felt cradle in front of its empty well.',
+   views:[view('Case',-.371,.709,1.167,1.203,0,.281,-.044),view('Tray',-.06,1.396,.823,.942,0,.146,.026,0),
+          view('No. 14',-.42,.457,.251,.391,.02,.064,.29,0),view('Register',-.103,.437,.429,.586,0,.394,-.28,0)],
+   take:'Lid',marks:[['Open',0],['Shut',.5]],still:'Cylinders'}
+];

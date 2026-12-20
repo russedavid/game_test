@@ -1,0 +1,22 @@
+# Author-only entry points. Each row uses the case replay syntax. After
+# the # put the name for the menu, | and a short instruction. The part
+# before the first underscore names an existing encounter painting.
+listener 1 @phone => phone # 314 / Stay awake | Dial 314, then press 2 to listen. E continues. Ask for help, challenge the caller or ring the exchange.
+listener_gap 18 @phone => phone # 314 / Missing minutes | Dial 314, then 2 and E. Read the watch. Find the driver and ask how long you were there.
+listener_appointment 33 @phone => phone # 314 / The appointment | Dial 314, then 2 and E. Check the writing on the ticket. Walk to the door beside the cinema.
+stag 19 +40 @street => street herd=watching # At the bus | Stand still, or run with Shift + W + D. Watch the animal.
+guest 7 +12 @fire => fire # Hotel mirror | G looks at the glass. Return to the hearth to pull him out or cover it.
+optic 7 @scope coin @scope => scope # The shutter | Press Space, hold S to wind the focus right back, wait three seconds, then E.
+paper 18 +68 @letters => letters copy=bag # District post | Lift the flap with G. Keep the piece of wrapper and find the parcel scales.
+shunt 1 @patch => patch # The exchange | F taps the white plug. Reopen the panel, trace with L and pull with E.
+swarm 2 +12 @lamps => lamps # House lights | F releases the swarm. P draws it away from the beam.
+hands 9 @cabinet disconnect @kino try_key @lamps dim @screen => screen # The picture | F examines the loop. Inspect it a second time to mask the screen.
+hands_checks 1 @kino try_key @lamps red @screen focus @screen => screen film=seen # Cloakroom checks | G examines the tickets. Slide one with A or D, shade the other with Space, then release and use X.
+usher 9 @cabinet disconnect @kino try_key @lamps dim @screen focus @screen draw @usher => usher # Front row | Reach for the key with F. Inspect the seats again to try taking it.
+splice 9 @cabinet disconnect @kino try_key @lamps dim @screen focus @screen draw @usher touch @usher steal @motor => motor # The film gate | Lift with F. Reopen the gate. Turn with A or D, brake with S and cut with X.
+underside 2 +63 @flatdoor rap usher_answer @carpet => carpet # The tenant below | F lifts the rug. Walk into each white ring, then stand still.
+underside_case 3 +68 @flatdoor rap usher_answer @cylinders inventory @cylinders => cylinders # Forty voices | Select a well. E fits the wax. Align the marks with A, D, W and S.
+underside_photo 2 +63 @flatdoor rap usher_answer @carpet lift @carpet first_print @carpet next_print @carpet final_print @latch turn_key @washroom => washroom # Darkroom | Hold F. Release between the brass marks. T enables an automatic timer.
+paper_van 3 @docket manifest @courier ticket +88 @van => van route_card=valid # Catch the van | G releases the bag. Or step away and follow the driver up the pass.
+drift 19 +12 @driftbank => driftbank # The cornice | Step up to the snowdrift with W + A. Look along the edge of the snow.
+world 3 +107 @bus => bus # One minute left | Use N, then Enter. Or step outside and watch the clock strike six.

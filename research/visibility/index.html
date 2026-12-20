@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Behind the hotel · Eisenberg</title>
+<link rel="stylesheet" href="field.css">
+<script src="field.js" defer></script>
+</head>
+<body>
+<header class="wrap top">
+<a href="../index.html" class="brand"><svg viewBox="0 0 54 30" aria-hidden="true"><path d="m1 27 17-20 8 10L38 3l15 24M12 14l6 2 3-5m11 0 6 1 2-6M5 27h43m-34-1 8-9 9 10m-1-9 4-5 10 14"/></svg>Eisenberg</a>
+<nav aria-label="Sections"><a href="#study">Compare</a><a href="#findings">Research</a><a href="#paint">Paint</a><a href="#roofs">Roofs</a><a href="#checks">Tests</a></nav>
+</header>
+<main class="wrap">
+<div class="mast">
+<div><div class="kicker"><i></i> Camera &amp; environment study</div>
+<h1>Behind the hotel</h1></div>
+<p>Where is he standing? Which way can he walk? Where does the building end? A fixed isometric view has to answer all three questions at once.</p>
+</div>
+<section id="study" aria-label="Interactive comparison">
+<div id="locations" class="tabs" role="group" aria-label="Choose a location"></div>
+<div class="table">
+<div>
+<div id="display" class="plate">
+<img id="image" src="plates/hotel-design.jpg" alt="A man in the passage behind the hotel and cinema. The foreground is partly transparent.">
+<img id="other" class="slice" src="plates/hotel-plain.jpg" alt="" hidden>
+<div class="hair" hidden></div>
+<input hidden id="drag" aria-label="Width of the alternative view" type="range" value="36" min="0" max="100">
+<div class="badges" hidden><b id="left">Uniform fade</b><b>In play</b></div>
+</div>
+<div class="under"><span id="caption" aria-live="polite"></span><a id="full" href="plates/hotel-design.jpg" target="_blank" rel="noopener">Open still ↗</a></div>
+</div>
+<div class="choose">
+<div class="label">Foreground treatment</div>
+<div id="methods" role="group" aria-label="Choose a treatment"></div>
+<p id="note" aria-live="polite"></p>
+<button id="versus" class="lined" type="button" aria-pressed="false">Compare with uniform fade</button>
+</div>
+</div>
+<noscript>For the interactive comparison, enable local JavaScript. See the <a href="plates/hotel-plain.jpg">plain fade</a> and <a href="plates/hotel-trace.jpg">traveller silhouette</a> as individual frames.</noscript>
+</section>
+<article>
+<section id="findings">
+<div class="label">01 &nbsp;/&nbsp; The decision</div>
+<h2>Let the street show through.</h2>
+<div class="copy"><p>Behind the hotel, the traveller is a few paces from a corner. An opaque roof with a bright silhouette makes him easy to find. It gives no clue that the wall runs along his right shoulder. Removing the building opens the passage but also makes the cinema’s footprint look walkable.</p>
+<p><strong>Keep a translucent impression of the building and preserve the pavement, the adjacent wall and the shadow at his feet.</strong> The version in play reduces the detail of the foreground architecture near the traveller. The roof and facade regain their color and solidity away from him. The fixed camera never asks the player to turn it to see around a building.</p>
+<p>Only exterior buildings qualify. Cars, the coach, signs, trees, poles, furniture, and other people stay solid. They can still obscure the traveller. A camera trick for every small obstacle would make the world feel unstable. If a route beside the bus proves consistently hard to follow, that specific sightline deserves its own test.</p></div>
+</section>
+<section>
+<div class="label">02 &nbsp;/&nbsp; What the evidence says</div>
+<h2>Finding someone and finding a way through are different tasks.</h2>
+<div class="copy">
+<p>Elmqvist and Tsigas <a href="https://pubmed.ncbi.nlm.nih.gov/18599920/">classified 50 occlusion-management techniques</a> around what an observer needs to discover, access and understand spatially. This distinction makes a practical difference here. An outline can answer “where is he?” while the next step remains unreadable. A cutaway can expose a door while erasing the wall that keeps the traveller from walking straight to it.</p>
+<h3>Two different kinds of silhouette</h3>
+<p>Jikihara, Inoue and Tetsutani compared an outline-like representation of the hidden avatar with making the obstacle translucent in an action game. The <a href="https://search.ieice.org/bin/summary.php?abst=j&amp;category=D&amp;id=j107-d_8_424&amp;lang=E&amp;year=2024">2024 IEICE article’s abstract</a> reports better visibility, control and satisfaction with translucent obstacles, alongside roughly 14% less camera operation. That last measure has little direct application here because our playing angle is fixed. I used the published summary for this comparison.</p>
+<p>The same authors tested a more interesting alternative in a <a href="https://www.jstage.jst.go.jp/article/jjske/advpub/0/advpub_TJSKE-D-23-00064/_pdf/-char/ja">separate paper on visibility</a>. They kept the <em>obstacle’s</em> silhouette and removed its busy edges and textures. Eighteen people watched paired clips with three treatments at two speeds. The simplified obstacle improved perceived visibility, especially at slower speeds, with some loss of intensity. Their transitions took 0.2 seconds. The participants watched footage, so the experiment cannot establish which treatment makes a live alley easiest to navigate.</p>
+<p>For Eisenberg this suggests suppressing the competing detail of the roof over the coat. The experiment’s dark columns were much simpler than a cinema facade. The “Flat veil” study lets you see the cost of suppressing all that detail. In a narrow passage the building can become hard to recognize.</p>
+<h3>Why local transparency helps</h3>
+<p><a href="https://www.cs.au.dk/~elm/pdf/dyntrans.pdf">Elmqvist, Assarsson and Tsigas</a> leave unobstructing regions opaque, keep a nonzero opacity over the target and allow some objects to stay impenetrable. Their offscreen mask grows out from the target. Their user study found gains in finding objects. The difference in the map-placement task was not statistically significant. These were visualization tasks, so I take the masking principle from this work without assuming it proves anything about this game’s playability.</p>
+<p><a href="https://gfx.cs.princeton.edu/pubs/Burns_2008_ACF/adaptive_cutaways.pdf">Adaptive Cutaways for Comprehensible Rendering of Polygonal Scenes</a> treats a cut as a shape determined by the viewpoint and the objects being exposed. An architectural section can preserve spatial evidence when its boundary corresponds to something in the scene. That is why the street-facing transition here follows the footprint and why the lobby has a permanent open face.</p>
+</div>
+</section>
+<section>
+<div class="label">03 &nbsp;/&nbsp; Production accounts</div>
+<h2>What breaks in an actual town?</h2>
+<div class="entries">
+<div><h3>Missing walls</h3><p><a href="https://www.gamedeveloper.com/design/slippery-time-evades-me">Ian Brown’s development diary</a> contrasts wall transparency, hidden-character outlines and designing low foreground walls. A tested screen-centered cutout exposed interior faces and made the physical walls hard to locate. Our first bus experiment produced a related mistake. The traveller seemed to be standing on the roof because the road and his contact shadow were absent.</p></div>
+<div><h3>False triggers</h3><p><a href="https://www.joewintergreen.com/game-dev-post-weird-west-dissolvin-walls/">Joe Wintergreen on <em>Weird West</em></a> describes a cylinder that hid walls off to the side, a tapered alternative, and exceptions for doors and interactables. He also describes misfires around windows. A player-controlled pitch can rescue some awkward views there. Eisenberg needs to work from the single playing angle.</p></div>
+<div><h3>Conflicting boundaries</h3><p><a href="https://justindjohnson.com/softdev/isometric-occlusion/">Justin D. Johnson</a> used separate collision and occlusion polygons in a 2D city prototype. People passing by could be drawn behind a building without triggering a fade. In our 3D version an awning may overhang a walkable footpath. The collision rectangle alone cannot decide whether that awning actually covers the traveller.</p></div>
+<div><h3>Confusing the inside with the outside</h3><p>The <a href="https://projectzomboid.com/blog/news/2018/12/nightzedding/"><em>Project Zomboid</em> team</a> describes keeping a low trace of interior walls and curving the transition to the intact wall. Their <a href="https://projectzomboid.com/blog/news/2019/01/janimuary/">follow-up</a> documents trouble with tall furniture. In Eisenberg, the lobby is its own open room. Bringing that interior convention outside would imply the player can enter every house.</p></div>
+<div><h3>A sliver of railing</h3><p><a href="https://gamemaker.io/en/blog/silhouettes">Julian Adams on <em>Ruin of the Reckless</em></a> needed a pixel-accurate silhouette that respects holes in a gate. That is a good test of the distinction between a correct overlap and a useful response. A wire can cross one sleeve without making the person hard to find. Our building detector ignores wires and tracks a stable body axis.</p></div>
+<div><h3>False outlines</h3><p><a href="https://www.danielbellido.com/post/dynamic-transparency-fixing-false-occlusion-lighting-artifacts-and-outlines">Daniel Bellido Chueco</a> reports false activation from animated extremities and outlines following the edge of a transparency mask. He describes torso samples and preserving uncut geometry data. Our decision also uses a stable volume, while the actual shaded character image controls the small contrast adjustment on his coat.</p></div>
+</div>
+</section>
+<section>
+<div class="label">04 &nbsp;/&nbsp; Books and engineering</div>
+<h2>Keep the camera predictable.</h2>
+<div class="copy">
+<p>In chapter 8 of <a href="https://shop.elsevier.com/books/real-time-cameras/haigh-hutchinson/978-0-12-311634-5"><em>Real Time Cameras</em></a>, Mark Haigh-Hutchinson considers navigation and occlusion together. The <a href="https://www.gamedeveloper.com/design/real-time-cameras---navigation-and-occlusion">published excerpt</a> covers history across updates, casting a volume, and depth-buffer tests. A single sight ray through a window can miss the fact that most of the body is hidden. A full animated silhouette has the opposite problem. Its extremities change every stride. A stable body volume followed by a per-pixel depth test gives us both a steady trigger and a precise image.</p>
+<p>Eric Martel’s <a href="https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter47_Tips_and_Tricks_for_a_Robust_Third-Person_Camera_System.pdf#page=9">chapter 47 in <em>Game AI Pro</em></a>, especially §47.8, distinguishes objects that obstruct a view from objects that physically stop a camera. The lesson also applies to movement. In Eisenberg, the player collides with a bench, the street camera can pass a small post, and neither object is eligible for transparency. Only the outdoor building roles enter the visibility test.</p>
+<p>For the compositing mathematics, the <a href="https://www.realtimerendering.com/Real-Time_Rendering_4th-TOC_Preface_Intro_Bib_Index.pdf#page=8">fourth edition of <em>Real-Time Rendering</em></a> lists §5.5, page 148, on alpha and compositing. The linked material is the published contents and sample. <a href="https://learnopengl.com/Advanced-OpenGL/Blending">Joey de Vries’s illustrated blending chapter</a> walks through fragment rejection and ordering. If you blend three 50%-opaque layers in sequence, only ½ × ½ × ½ = ⅛ of the street remains. A roof made of many separate meshes can become opaque again by accident.</p>
+</div>
+<div class="math">
+<div><strong>12.5%</strong><span>Street remaining through three separate half-opaque layers</span></div>
+<div><strong>50%</strong><span>Street remaining if those same layers resolve to one half-opaque foreground</span></div>
+</div>
+<div class="copy"><p>The percentages above illustrate the arithmetic. In play each intervening building resolves its own nearest surface. The renderer works from front to back and accumulates a single foreground image. A second building contributes only the extra opacity it requires. If the front building transmits 60% of the street and the next one allows 40%, the resulting transmission is 40%. This keeps the street from going dark and lets the second facade appear gradually at corners. The closest part of the building retains at least 34% blend opacity where the effect is strongest. This is an art choice for the dark winter palette. Beyond the passage the building returns to full opacity.</p></div>
+</section>
+<section id="paint">
+<div class="label">05 &nbsp;/&nbsp; The painting</div>
+<h2>What was under the roof?</h2>
+<div class="copy">
+<p>In <a href="https://discoelysium.com/devblog/2016/08/18/tiling-of-the-world">“Tiling of the World”</a>, Jaagup Irve describes the simplified 3D geometry and shader used for occlusion and raycasts during development of <em>Disco Elysium</em>. <a href="https://eternity.obsidian.net/eternity/news/update--79-graphics-and-rendering-">Obsidian’s graphics update for <em>Pillars of Eternity</em></a> describes combining rendered color, depth, normals and albedo to light and occlude 3D objects. Neither account establishes exactly how those games expose a specific hidden character. They explain how to keep depth separate from the image.</p>
+<p>In Eisenberg the road was there. The missing information was the difference between its raw lighting and the painted wash. An object ID mask correctly prevented the paint from a roof landing on the asphalt. It also left the asphalt inside the old roof silhouette without its grade.</p></div>
+<figure>
+<div class="plate dual" data-cut="45">
+<img src="plates/under.jpg" loading="lazy" alt="Continuous warm light across the exposed street at the post office.">
+<img class="slice" src="plates/mask.jpg" loading="lazy" alt="The same street with a sharp silhouette in the painted wash.">
+<div class="hair"></div><input type="range" value="45" aria-label="Width of the earlier paint treatment">
+<div class="badges"><b>Mask alone</b><b>Extended wash</b></div>
+</div>
+<figcaption>Drag across the road just above and to the left of the traveller. For this diagnostic the post office is hidden in both views. The triangular edge disappears when the missing color field is filled.</figcaption>
+</figure>
+<div class="copy">
+<p>The renderer measures the difference between the base image and the wash on known ground pixels, excluding a border around other objects. At progressively coarser scales it averages color and confidence together. It then brings the color back down through the scales, restoring detail only where the picture supports it. The result carries the street’s broad color through the gap. Snow, tyre tracks, the pavement and the traveller’s contact shadow still come from the 3D scene.</p>
+<p>This reconstruction cannot know what an artist would have painted behind a wall. It invents no shop lettering or architectural detail there. The original three washes remain intact, projected from their own illustration cameras. On the roofs a separate mask measures each building’s change in snow color, away from the edges. The median ratio between painted and raw snow rejects the occasional streak of amber from a headlight near the old roofline. The playing camera has a shared 45° ground heading and equal projected lengths for the three isometric axes in town and in the lobby.</p>
+</div>
+</section>
+<section id="roofs">
+<div class="label">06 &nbsp;/&nbsp; The geometry</div>
+<h2>Keep the roofs intact.</h2>
+<div class="copy"><p>An intact building should hold up when there is no reason to fade it. These pairs use the same camera and lighting for both versions of the actual model. The traveller and the foreground effect are off. The snow, flashing and dormer joins are visible at close range.</p></div>
+<div class="tabs" id="roof-tabs" role="group" aria-label="Roof to compare"></div>
+<figure>
+<div id="roof-photo" class="plate dual" data-cut="41">
+<img src="plates/hotel-0-after.jpg" loading="lazy" alt="Repaired hotel roof">
+<img class="slice" src="plates/hotel-0-before.jpg" loading="lazy" alt="Previous hotel roof">
+<div class="hair"></div><input type="range" value="41" aria-label="Width of previous roof">
+<div class="badges"><b>Previous</b><b>Joined roof</b></div>
+</div>
+<figcaption id="roof-note" aria-live="polite"></figcaption>
+</figure>
+<div class="copy">
+<p>For the pitched roofs, the slate faces determine planes. At each point the lowest supporting plane determines the roof height. The existing snow sets the thickness. Each small gable has to meet that surface along both returns and the peak. Shaping the drifts first and joining them last eliminated the tiny folded triangles that appeared when a finished intersection was displaced. On the flat roofs, the deck and measured parapet define one continuous surface.</p>
+<p>The revised caps share vertices at ridges and valleys. Their editable groups live in the <a href="../index.html#library">model catalogue</a>. The height range under each affected chimney collar came from clipping the roof triangles to its footprint. Five caps needed extra clearance. The repair extends their brick shafts. No neighboring building or doorway had to move.</p>
+</div>
+</section>
+<section id="checks">
+<div class="label">07 &nbsp;/&nbsp; Local checks</div>
+<h2>How much of the figure survives?</h2>
+<div class="copy">
+<p>I rendered six views with six treatments, holding the camera, traveller, scene time and weather fixed at each location. The cells below measure the brightness change across the outline of the coat and body. A higher value means a stronger visible edge. This is a narrow image check. It cannot tell whether a player understands the route or likes the style.</p></div>
+<div class="scroll"><table>
+<caption>Median absolute edge difference, on a scale from 0 to 255</caption>
+<thead><tr><th>Location</th><th>Solid</th><th>Silhouette</th><th>Uniform</th><th>Flat veil</th><th>Removed</th><th>In play</th></tr></thead>
+<tbody id="figures"></tbody>
+</table></div>
+<div class="copy"><p>The pale silhouette wins on raw contrast at every location. It also hides every inch of the road underneath the obstruction. The local treatment improves on the uniform fade in all six frames, with the largest gains in the darker alleys. At the post office and clock tower, removal gives stronger contrast still. The cost is losing the physical boundary of the building. An unobstructed control at Markt produced identical frames across all six treatments.</p></div>
+<details><summary>How to read and reproduce the checks</summary>
+<p>The samples come from the 1440 × 810 render target before JPEG conversion. The unobstructed image carries a marker for pixels of the traveller. For each such pixel, the check looks in the four cardinal directions roughly 6.5 projected centimetres away. A pair counts when the second sample falls outside the figure. It records the absolute change in display brightness using 0.244 R + 0.636 G + 0.120 B, then takes the upper middle sample. See the <a href="contrast.csv">raw measurements</a> for step sizes and pair counts. An occluding cable, the edge of a wall and the fixed snowflakes can also contribute contrast.</p>
+<p>The visibility sweep samples 22 lines through the street plan at five-centimetre intervals. It skips blocked positions and resets the comparison at a gap. Of 34,006 walkable samples, 4,008 had multiple buildings participating in the transition. No prop faded. The largest change in a single building’s reveal weight between successive walkable samples was 0.164. Those values measure activation and timing. A separate image test checks the change between successive frames at two corners where a second building joins the foreground.</p>
+<p>Run <code>make study-visibility</code> from the project directory on macOS to regenerate the <a href="../../tools/visibility_study.cpp">six treatments and a control scene</a> in <code>build/visibility-study</code>. The command leaves this page and its plates untouched.</p>
+<p>Run <code>make test-visibility</code> on macOS for the <a href="../../tests/visibility.cpp">movement, paint and occlusion checks</a>. Run <code>make test-roofs</code> for the <a href="../../tests/roofs.py">GLB topology check</a>. It welds positions only when their coordinates match exactly, checks each edge for one reverse partner and checks connectivity and orientation. All 18 exported caps pass. Their ground bounds are separate at all 142 placements. The optional <code>tools/blend tests/roofs.py --intersections</code> check also found no crossings between non-adjacent triangles on those snow surfaces.</p>
+</details>
+<details><summary>How the current renderer decides</summary>
+<p>The <a href="../../src/sight.cpp">visibility test</a> uses a hierarchy of the building’s triangles, shared across its placements. It clips candidate triangles against the traveller’s upright plane and the camera’s near plane. A separating-axis test measures their projected clearance from the body axis. This avoids depending on the phase of the stride or a ray that can slip through a gap. The camera-facing sides of the footprint suppress false triggers from nearby signs and trim.</p>
+<p>The <a href="../../src/assets.cpp">placement code</a> applies one weight to every material of a building. A complete transition can open in the time it takes to jog one body radius, about 0.10 seconds, and close in about 0.20 seconds. The <a href="../../src/render.cpp">renderer</a> uses the same projection for each depth layer. The separating sides of the building footprints determine their order. The <a href="../../src/shaders.h">composite</a> checks which layer is closer, lets the street show through only the intervening building and gently separates the visible coat edge against dark brick. The <a href="../../src/paint.cpp">paint reconstruction</a> runs when the study or its supporting assets change.</p>
+</details>
+</section>
+</article>
+</main>
+<footer class="wrap"><a href="../index.html">← Field guide</a><a href="../../assets/README.md">Art workshop</a><a href="#study">Back to the comparison ↑</a></footer>
+</body></html>

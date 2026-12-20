@@ -1,0 +1,7 @@
+Eisenberg | December 1984 | Hotel exterior • revision 04
+
+The restored arrival hotel. Emphasize the cast shadows of ironwork across the carved bay, ragged patches of discarded broadsides, an old luggage rack, and wind scouring the mansard. Retain the existing enamel nameplate, sheltered copper portico, globe lamps, posters and full silhouette.
+
+A modeling brief for an original 3D exterior. Wind scours the roof and collects on the sheltered ledges. Keep subdued planes of grey, muted iron and oxidized paint around the occasional lamp. The cold afternoon sun barely reaches the gaps between buildings.
+
+The 4-storey masonry envelope is 12 m square. Model in metres with a ground-centred origin and street elevation facing negative Y in Blender. Keep walls, windows and roof groups individually editable.

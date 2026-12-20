@@ -1,0 +1,12 @@
+Eisenberg, winter 1984
+
+An elderly man with a pronounced stoop, silver whiskers, wire spectacles and a knitted red cap. Give him a weathered brown winter coat, worn trousers and a narrow trailing scarf.
+
+Keep realistic proportions, restrained gestures and painterly shadows. Preserve the 13-joint bind pose, metre scale and Blender −Y front. Keep the layers editable.
+
+Anatomy credits
+
+Adapted head and hand geometry from the MakeHuman hm08 base mesh and the caucasian-male-old.target and caucasian-male-young.target morph targets. These bundled assets were released under CC0 1.0 by the MakeHuman team, including Data Collection AB, Joel Palmius and Jonas Hauquier. Original target work by Manuel Bastioni.
+https://github.com/makehumancommunity/makehuman/blob/master/LICENSE.md
+https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/3dobjs/base.obj
+https://github.com/makehumancommunity/makehuman/tree/master/makehuman/data/targets/macrodetails

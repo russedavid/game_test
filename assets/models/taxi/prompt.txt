@@ -1,0 +1,5 @@
+Eisenberg, December 1984
+
+Create a mountain taxi with a raised chrome grille, four round lamps, a black side chequer, twin radio whips and a warm amber roof lamp. Give the windows subtle interior reflections, an inspection permit, a few sweeps of the wipers and heater lines. Leave a crust of snow on the roof and edges of the hood.
+
+Match the road traffic in img1.jpg and img2.jpg. Paint in broad cool strokes with warmer chipped edges and small details that reward a close view. Keep a readable silhouette at the game camera. Use metres and face Blender −Y. Pack the illustrated maps and organise components as named, editable objects. Use EIS_Paint on all body-colour panels for the street palette.

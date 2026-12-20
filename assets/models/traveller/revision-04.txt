@@ -1,0 +1,12 @@
+Eisenberg, winter 1984
+
+Rework the middle-aged traveller with hollow cheeks, greying swept hair and a few days of beard growth. Dress him in a charcoal double-breasted coat with a raised collar, worn lapels and a split hem over flannel trousers and laced brown shoes. His burgundy scarf catches the light. His gloved hands hang empty. No luggage or headwear.
+
+Keep realistic proportions, restrained gestures and painterly shadows. Preserve the 13-joint bind pose, metre scale and Blender −Y front. Keep the layers editable.
+
+Anatomy credits
+
+Adapted head and hand geometry from the MakeHuman hm08 base mesh and the caucasian-male-young.target and caucasian-male-old.target morph targets. These bundled assets were released under CC0 1.0 by the MakeHuman team, including Data Collection AB, Joel Palmius and Jonas Hauquier. Original target work by Manuel Bastioni.
+https://github.com/makehumancommunity/makehuman/blob/master/LICENSE.md
+https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/3dobjs/base.obj
+https://github.com/makehumancommunity/makehuman/tree/master/makehuman/data/targets/macrodetails

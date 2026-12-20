@@ -1,0 +1,5 @@
+Eisenberg, December 1984
+
+Model the EVG line 17 mountain coach at the same scale and position as the earlier game bus. Keep its ivory and teal livery, four inward-folding leaves, twin beams and broad raked windshield. The person looking through the side windows can see the commuters’ seats, parcel racks, sun-faded curtains and the driver's cup. Set EISENBERG in warm letters on the linen destination blind. Paint an original screen-printed railway poster between the wheel arches. Let curb salt, soot, scuffed paint and a wind-loaded roof carry the weather.
+
+Match the road traffic in img1.jpg and img2.jpg. Paint in broad cool strokes with warmer chipped edges and small details that reward a close view. Keep a readable silhouette at the game camera. Use metres and face Blender −Y. Pack the illustrated maps and organise components as named, editable objects. Keep the four door sections separate and number them from rear to front.

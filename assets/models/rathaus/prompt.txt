@@ -1,0 +1,7 @@
+Eisenberg | December 1984 | Rathaus
+
+A severe municipal building of blue-grey local stone. A copper belfry and four luminous clock faces command the square. Leave a procession of tall dark arches, heavy piers and flanking stair turrets in the wings. Concentrate amber light under the civic portico and on the glazed public notices.
+
+A modeling brief for an original 3D exterior. Wind scours the roof and collects on the sheltered ledges. Keep subdued planes of grey, muted iron and oxidized paint around the occasional lamp. The cold afternoon sun barely reaches the gaps between buildings.
+
+The 3-storey masonry envelope is 25 m by 11.7 m. Model in metres with a ground-centred origin and street elevation facing negative Y in Blender. Keep walls, windows and roof groups individually editable.

@@ -1,0 +1,2 @@
+An alpine pass barrier. A red and white painted plank and an old road sign. A broken heap of wind-drifted snow along its feet.
+Rebuild the existing geometry of the 1984 district as editable Blender meshes. Use painted corner values, cold blue shadows and worn edges. Scale in metres, front toward -Y.

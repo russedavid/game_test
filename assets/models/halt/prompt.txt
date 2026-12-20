@@ -1,0 +1,10 @@
+Eisenberg • Markt | Passenger shelter and stop marker
+West Germany, 18 December 1984
+
+A winter waiting room open to the street. Lock the silhouettes of chipped, petrol-green municipal ironwork and a bent corrugated zinc hood under a wind-carved blanket of snow. A strip of old fluorescent light leaks between the louvers. Leave open sightlines through the side panes, with salt crystals, oblique brush marks and the heavy remains of hoarfrost creeping out from the rubber joints.
+
+The hamlet on the railway travel poster enjoys a blue sky. The real pass is in shadow. Layer torn cinema, rail and meeting notices, the transit map, the public clock times, and narrow streaks where paper has peeled. Leave the reading light cold and low.
+
+A separate, double-sided green H on an ochre-yellow enamel disc. Cast iron foot, bolts, a hard black lip of ice, and a cream MARKT tablet below. The scratched, latched display case carries Linie 6 and its four departures. A red pencil crosses out 18.40.
+
+Keep both assemblies independently editable in the same master. Ground-centred shelter facing Blender negative Y. The seat is a separate game object.

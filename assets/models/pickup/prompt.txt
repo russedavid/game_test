@@ -1,0 +1,5 @@
+Eisenberg, December 1984
+
+Model an ageing single-cab works pickup. Equip the front with a tubular guard and a pair of amber fog lamps. Put a wooden crate and a shovel with an orange blade in a ribbed bed already collecting snow. Preserve the open bed and raised wheel tubs. The worn finish and heavy fittings should suggest a long winter of valley maintenance.
+
+Match the road traffic in img1.jpg and img2.jpg. Paint in broad cool strokes with warmer chipped edges and small details that reward a close view. Keep a readable silhouette at the game camera. Use metres and face Blender −Y. Pack the illustrated maps and organise components as named, editable objects. Use EIS_Paint on all body-colour panels for the street palette.

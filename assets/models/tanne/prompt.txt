@@ -1,0 +1,2 @@
+A winter fir. Scattered dark foliage, heavy wet snow and melting split ends at the edges of the boughs.
+Rebuild the existing geometry of the 1984 district as editable Blender meshes. Use painted corner values, cold blue shadows and worn edges. Scale in metres, front toward -Y.

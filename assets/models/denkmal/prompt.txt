@@ -1,0 +1,2 @@
+A tapering memorial obelisk. Golden numerals, a handful of weathered steps and an old copper laurel wreath with a faded ribbon.
+Rebuild the existing geometry of the 1984 district as editable Blender meshes. Use painted corner values, cold blue shadows and worn edges. Scale in metres, front toward -Y.

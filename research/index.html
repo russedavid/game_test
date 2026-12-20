@@ -1,0 +1,522 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Eisenberg | Winter light</title>
+<style>
+*{box-sizing:border-box}html{background:#10151a;color:#e5dfd3;scroll-behavior:smooth}body{margin:0;font:19px/1.64 Georgia,serif}
+header,main,footer{width:min(93vw,1390px);margin:auto}header{padding:3.2em 0 1em}h1,h2,h3{font-weight:normal;line-height:1.15}
+h1{font-size:clamp(53px,8.2vw,115px);letter-spacing:-.06em;margin:.22em 0 .26em}h2{font-size:clamp(31px,4.2vw,52px);margin:1.6em 0 .6em;letter-spacing:-.035em}
+h3{font-size:1.45em;margin:1.7em 0 .6em}a{color:#e2b779;text-decoration:underline;text-decoration-color:#7e6747;text-underline-offset:.21em}
+a:hover,a:focus{color:#ffdc99}header p{font-size:clamp(19px,2vw,27px);line-height:1.45;max-width:880px;margin:0 0 1em;color:#c0c7c8}
+nav,small,figcaption,.eyebrow,footer,input,article p,.chip{font:600 12px/1.5 -apple-system,BlinkMacSystemFont,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#a8bbc0}
+.eyebrow{color:#edb871}.eyebrow:before{content:"";display:inline-block;width:48px;border-top:1px solid currentColor;vertical-align:middle;margin-right:18px}
+nav{display:flex;gap:24px;flex-wrap:wrap;border-top:1px solid #414646;padding:1.1em 0}
+.split{position:relative;isolation:isolate;aspect-ratio:16/9;--cut:40%;overflow:hidden}
+.split img,.split input{position:absolute;inset:0;width:100%;height:100%;margin:0}.split .raw{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+.split input{opacity:0;cursor:ew-resize;z-index:3}.split:focus-within{outline:2px solid #e4b476}
+.split i{position:absolute;border-left:2px solid #dfceaf;height:100%;top:0;left:var(--cut)}
+.split i:after{content:"↔";position:absolute;top:50%;left:0;transform:translate(-50%,-50%);background:#f1d6a8;color:#131b22;padding:4px 10px}
+.chip{position:absolute;top:14px;left:15px;background:#10151ad9;padding:8px 11px;color:#eee9de}
+.chip.end{right:15px;left:auto}
+section{max-width:830px;margin:4em auto}section+section{border-top:1px solid #565956;padding-top:3em}
+figure{margin:2.4em 0 1em}img{display:block;width:100%}figcaption{margin-top:.8em;letter-spacing:.07em;text-transform:none;font-size:14px;font-weight:400}
+table{border-collapse:collapse;font:16px/1.5 -apple-system,Arial,sans-serif}td,th{border-bottom:1px solid #3d4448;vertical-align:top;padding:.9em .7em;text-align:left}
+th{background:#1b242c;color:#d8bb8b}td:first-child{min-width:110px;color:#d8bb8b}strong{color:#ecc68d}
+#library{max-width:none}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(225px,100%),1fr));gap:28px 16px}
+article div{display:flex;align-items:baseline;justify-content:space-between;margin-top:5px}article b{font-weight:400;font-size:22px}article p{margin-top:5px;font-size:11px}footer{padding-bottom:55px}
+@media(max-width:720px){body{font-size:17px}table{display:block;overflow:auto}header{padding-top:2em}.grid{grid-template-columns:1fr 1fr}article p{letter-spacing:0}.chip{font-size:9px}}
+#tailoring{max-width:1290px}#tailoring .split{aspect-ratio:3024/1320}#tailoring p{max-width:800px}#motion,#detail{max-width:1120px}#motion .split{aspect-ratio:1732/1335}#motion p{max-width:770px}#detail p{max-width:770px}
+</style><header><div class="eyebrow">Eisenberg &nbsp; / &nbsp; Art study &nbsp; 12</div>
+<h1>Winter light</h1><p>A study of how Disco Elysium stages people in painted streets, and what happened when we applied those lessons to a snowbound valley in 1984.</p>
+<nav><a href="visibility/index.html">Behind the hotel</a><a href="#tailoring">The traveller</a><a href="#motion">Walk and jog</a><a href="#detail">Before and after</a><a href="#sources">The research</a><a href="#practice">The rebuild</a><a href="#library">79 editable models</a><a href="Choice-and-consequence.html">Choice and consequence</a><a href="Dialogue.html">Dialogue study</a><a href="../docs/Objects.html">Story objects</a><a href="../assets/README.md">Workflow</a></nav></header>
+<main>
+<div class="split"><img src="../Gallery/03-Markt.png" alt="Paint layer on"><img class="raw" src="../Gallery/Raw.png" alt="Original 3D lighting">
+<span class="chip">3D lighting</span><span class="chip end">With paint</span><i></i>
+<input type="range" min="0" max="100" value="40" aria-label="Reveal the underlying 3D lighting" oninput="this.parentElement.style.setProperty('--cut',this.value+'%')"></div>
+<figcaption>Drag across the image or use the arrow keys. Both sides show the same frame of Eisenberg. Press F2 in play to make this comparison while moving.</figcaption>
+<section id="tailoring"><div class="eyebrow">Fitting room &nbsp; / &nbsp; Traveller</div>
+<h2>How the wool hangs</h2>
+<p>At rest, follow the line from the shoulder to the wrist. During the jog, the wool draws tight over the outside of the elbow and folds on the inside. The scarf sits high under the jaw.</p>
+<figure><a href="../Gallery/Detail/Upper-back.png"><img src="../Gallery/Detail/Upper-back.png" alt="The traveller from behind in two versions, standing above and jogging below"></a>
+<figcaption>The right column shows how the wool falls across the shoulder blades, with a soft fold just behind each sleeve. The two rows use matching camera angles and poses in each version.</figcaption></figure>
+<div class="split"><img src="../Gallery/Detail/Traveller.png" alt="Single-breasted coat in four views">
+<img class="raw" src="../Gallery/Detail/Traveller-0.11.png" alt="Previous shoulder and waist in four views"><i></i>
+<input type="range" min="0" max="100" value="40" aria-label="Compare coat silhouettes" oninput="this.parentElement.style.setProperty('--cut',this.value+'%')"></div>
+<figcaption><a href="../Gallery/Detail/Traveller-0.11.png">0.11 · Previous</a> &nbsp; / &nbsp; <a href="../Gallery/Detail/Traveller.png">0.12.2 · Revised</a> &nbsp; Drag the divider to compare matched views.</figcaption>
+<figure><div class="split" style="aspect-ratio:2346/1790"><img loading="lazy" src="../Gallery/Detail/Wool.png" alt="The coat at rest and in a jog">
+<img class="raw" loading="lazy" src="../Gallery/Detail/Wool-0.11.png" alt="Previous sleeves in the same poses"><i></i>
+<input type="range" min="0" max="100" value="40" aria-label="Compare the bend at the elbow" oninput="this.parentElement.style.setProperty('--cut',this.value+'%')"></div>
+<figcaption><a href="../Gallery/Detail/Wool-0.11.png">0.11 · Previous</a> &nbsp; / &nbsp; <a href="../Gallery/Detail/Wool.png">0.12.2 · Revised</a> &nbsp; The <a href="../Gallery/Detail/Running-sleeve.png">upper sleeve in profile</a> keeps its depth through the bend. The cuff draws back about four centimetres.</figcaption></figure>
+<figure><a href="../Gallery/Tailoring.png"><img loading="lazy" src="../Gallery/Tailoring.png" alt="Two fittings with matched stills of the resting figure, jog, collar and face"></a>
+<figcaption>The lower row shows the revised elbow, <a href="../Gallery/Detail/Collar.png">lower collar</a> and <a href="../Gallery/Detail/Portrait.png">head</a>. <a href="../assets/models/traveller/traveller.blend">Blender</a> · <a href="../assets/models/traveller/traveller.glb">GLB</a> · <a href="../assets/models/traveller/revision-14.txt">Brief</a></figcaption></figure>
+<figure><div class="split" style="aspect-ratio:2346/1790"><img loading="lazy" src="../Gallery/Detail/Back.png" alt="Revised coat from behind, including walking and jogging">
+<img class="raw" loading="lazy" src="../Gallery/Detail/Back-0.12.1.png" alt="Previous coat from behind"><i></i>
+<input type="range" min="0" max="100" value="40" aria-label="Compare how the back moves" oninput="this.parentElement.style.setProperty('--cut',this.value+'%')"></div>
+<figcaption><a href="../Gallery/Detail/Back-0.12.1.png">0.12.1 · Previous</a> &nbsp; / &nbsp; <a href="../Gallery/Detail/Back.png">0.12.2 · Revised</a> &nbsp; The back seam holds together over the seat, with a short overlap at the hem.</figcaption></figure></section>
+<section id="motion"><div class="eyebrow">Movement &nbsp; / &nbsp; Side view</div>
+<h2>Where the weight goes</h2>
+<p>Watch the traveller’s shoulders relative to his hips and the position of the trailing heel. Drag across the same points in the stride to compare the two builds.</p>
+<div class="split"><img src="../Gallery/Stride.png" alt="Current walk and jog in profile">
+<img class="raw" src="../Gallery/Detail/Stride-0.6.2.png" alt="Previous walk and jog in profile">
+<i></i><input type="range" min="0" max="100" value="40" aria-label="Compare old and new stride poses" oninput="this.parentElement.style.setProperty('--cut',this.value+'%')"></div>
+<figcaption><a href="../Gallery/Detail/Stride-0.6.2.png">Left · 0.6.2</a> &nbsp; / &nbsp; <a href="../Gallery/Stride.png">Right · 0.12.2</a> &nbsp; The top row shows walking. The bottom row shows jogging.</figcaption>
+<figure><a href="../Gallery/Jog.png"><img src="../Gallery/Jog.png" loading="lazy" alt="One running cycle at five matching phases"></a>
+<figcaption>At 3.05 metres per second, the old pose above and the revised pose below. <a href="#running-data">See the measurements</a>.</figcaption></figure>
+<figure><a href="../Gallery/Run-study.png"><img src="../Gallery/Run-study.png" loading="lazy" alt="Interactive running viewer in Eisenberg"></a>
+<figcaption>F7 opens the running study. Pause, step or drag the timeline. Lean offset and arm swing follow the traveller back into town for the session.</figcaption></figure></section>
+<section id="running-data"><div class="eyebrow">Measured motion &nbsp; / &nbsp; Jog</div><h2>Why the old run looked upright</h2>
+<p>The shoulders were about <strong>29 mm behind the hips</strong> at a steady jog. Tilting the neck or pulling the arms farther back could leave the main silhouette upright. The old animation also moved the pelvis forward at a constant velocity, folded the trailing leg early and put the ankle about 38 cm ahead of the pelvis at its farthest forward reach.</p>
+<p>The new run uses the angle between the hip midpoint and the shoulder midpoint. At the default setting the traveller leans about <strong>10–13° forward</strong> through a full stride. The pelvis slows as the planted leg takes weight, drops and then rises toward flight. The heel reaches its highest point about 60% of the way through the stride, while the opposite leg is supporting the body. The ankle reaches about 23 cm forward at its farthest point. Head motion is damped independently of the chest.</p>
+<p>The <a href="../Gallery/Jog.png">side-by-side stills</a> show the same phases at 3.05 m/s. The <a href="../Gallery/Run-study.png">F7 study</a> shows the measured angle for each pose. The slider adds an offset to the motion. Its zero setting preserves the forward lean.</p>
+<h3>Motion reference</h3>
+<p>The source is Carter, Chen, Cazzola, Trewartha and Preatoni (2024), <a href="https://doi.org/10.15125/BATH-01341">Full Body Kinematics and Ground Reaction Forces of Fifty Heterogeneous Runners Completing Treadmill Running at Various Speeds and Gradients</a>, University of Bath Research Data Archive. The <a href="https://researchdata.bath.ac.uk/1341/">dataset</a> is available under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The curves in Eisenberg are filtered, mirrored, aggregated, resampled and retargeted derivatives. The <a href="https://www.sciencedirect.com/science/article/abs/pii/S0167945715300646">study of spine and pelvis coordination by Preece, Mason and Bramah</a> also informed the choice to time forward flexion, rotation and pelvic tilt separately.</p>
+<p>I selected trials near the in-game pace using the archive’s <a href="https://researchdata.bath.ac.uk/1341/56/FileNaming_Convention.txt">speed definitions</a> and <a href="https://researchdata.bath.ac.uk/1341/65/Participant_Info.csv">participant table</a>. The archive calls these flat runs and uses a 1% incline. The six reference trials were P003 slow, P009 normal, P016 normal, P020 normal, P022 fast and P035 normal. Speeds ranged from 3.03 to 3.10 m/s. P009 lacked the paired shoulder markers and contributed only to measures available for that runner.</p>
+<p>The C3D files contained 250 Hz positions and 1,500 Hz analogue samples. I filtered positions at 12 Hz and vertical force at 40 Hz with forward and reverse fourth-order Butterworth filters. I used a 35 N load threshold, assigned contacts to feet by shoe height, and aligned each stride from one contact to the next contact of that foot. I mirrored sides, removed treadmill drift from pelvis displacement, took the median at each phase within each runner and then across runners, and sampled the resulting curves at 5% intervals.</p>
+<p>The shoulder line uses both acromion markers. The hip centre is approximated 75 mm below the midpoint of the four front and rear pelvic markers. Joint pivots, glove surfaces and shoes on this stylized rig differ from physical markers. The <a href="../src/run_cycle.h">upper-body curves</a> drive the hips, spine and arms. The <a href="../src/gait.h">foot paths</a> use separately fitted timing, keep the supporting shoe planted and preserve the walking cycle. The game shortens the measured arm arcs to keep the gloved hands close to the coat. The tests allow the arms to follow the recorded motion and now check hip-to-shoulder pitch, weight transfer and extension directly.</p>
+<h3>Check against four additional runners</h3>
+<p>I reserved P025 normal, P026 fast, P032 normal and P034 normal for comparison. The table reports root-mean-square differences against their median curves at 100 equal fractions of a stride. Smaller values mean a closer match for that measure. All four contribute to the trunk comparison. Missing or incomplete leg markers excluded P025 from knee comparisons and P032 from ankle and knee comparisons. The <a href="jog-comparison.csv">comparison data</a> include both builds and both reference groups.</p>
+<table>
+<thead>
+<tr>
+<th>Measure</th>
+<th style="text-align: right;">0.6.2</th>
+<th style="text-align: right;">0.7</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hip-to-shoulder pitch</td>
+<td style="text-align: right;">12.74°</td>
+<td style="text-align: right;">2.45°</td>
+</tr>
+<tr>
+<td>Shoulder rotation</td>
+<td style="text-align: right;">5.92°</td>
+<td style="text-align: right;">2.98°</td>
+</tr>
+<tr>
+<td>Pelvis height change</td>
+<td style="text-align: right;">17.2 mm</td>
+<td style="text-align: right;">6.1 mm</td>
+</tr>
+<tr>
+<td>Knee flexion</td>
+<td style="text-align: right;">9.51°</td>
+<td style="text-align: right;">4.74°</td>
+</tr>
+<tr>
+<td>Forward ankle travel relative to pelvis</td>
+<td style="text-align: right;">87.4 mm</td>
+<td style="text-align: right;">43.9 mm</td>
+</tr>
+<tr>
+<td>Ankle lift above stance height</td>
+<td style="text-align: right;">27.5 mm</td>
+<td style="text-align: right;">39.8 mm</td>
+</tr>
+</tbody>
+</table>
+<p>The trailing ankle rises higher than in the comparison group. Its peak lift is 311 mm, near the six-runner reference of 318 mm and above the comparison group’s 233 mm. Heel markers and the bottom edge of the game shoe are especially different landmarks. The comparison covers steady treadmill motion. Turning on a corner, braking and crossing deep snow remain animated approximations.</p></section>
+<section id="detail"><div class="eyebrow">December 1984 &nbsp; / &nbsp; Close views</div>
+<h2>Weight on the pavement</h2>
+<p>The old breathing pose carried the shoes sideways by 10.2 cm. A 12-second check of the revised figure measured no sideways travel. The chest and head can move while the heels and toes stay planted. In motion, the knee bends to meet the ankle. A jog includes a moment with both shoes clear of the road.</p>
+<p>Drag the dividers to compare the same game camera in two builds. Open either still to inspect it at full size.</p><figure><a href="../Gallery/Footwork.png"><img alt="One idle breath, a walking heel strike and a jog in flight. All four stills use the 3D play camera at its closest zoom." loading="lazy" src="../Gallery/Footwork.png"></a><figcaption>One idle breath, a walking heel strike and a jog in flight. All four stills use the 3D play camera at its closest zoom.</figcaption></figure><figure><div class="split">
+    <img src="../Gallery/Detail/Markt.png" alt="At the bus after the changes">
+    <img class="raw" src="../Gallery/Detail/Markt-0.4.png" alt="At the bus before the changes">
+    <span class="chip">0.4 &nbsp; Before</span><span class="chip end">0.12.2 &nbsp; After</span><i></i>
+    <input type="range" min="0" max="100" value="40" aria-label="Compare At the bus" oninput="this.parentElement.style.setProperty('--cut',this.value+'%')"></div>
+    <figcaption><strong>At the bus.</strong> Look for the soles, the coat seams and the prints crossing the headlights. The paint layer contributes broad areas of colour. The road and the vehicle supply the fine detail. &nbsp; <a href="../Gallery/Detail/Markt-0.4.png">Before</a> · <a href="../Gallery/Detail/Markt.png">After</a></figcaption></figure><figure><div class="split">
+    <img src="../Gallery/Detail/Hotel.png" alt="Hotel entrance after the changes">
+    <img class="raw" src="../Gallery/Detail/Hotel-0.4.png" alt="Hotel entrance before the changes">
+    <span class="chip">0.4 &nbsp; Before</span><span class="chip end">0.12.2 &nbsp; After</span><i></i>
+    <input type="range" min="0" max="100" value="40" aria-label="Compare Hotel entrance" oninput="this.parentElement.style.setProperty('--cut',this.value+'%')"></div>
+    <figcaption><strong>Hotel entrance.</strong> Follow the snow along the entrance canopy, the brickwork and the reflections in the parked car. The traveller and resident each have their own resting stance. &nbsp; <a href="../Gallery/Detail/Hotel-0.4.png">Before</a> · <a href="../Gallery/Detail/Hotel.png">After</a></figcaption></figure><figure><div class="split">
+    <img src="../Gallery/Detail/Curb.png" alt="Along the gutter after the changes">
+    <img class="raw" src="../Gallery/Detail/Curb-0.4.png" alt="Along the gutter before the changes">
+    <span class="chip">0.4 &nbsp; Before</span><span class="chip end">0.12.2 &nbsp; After</span><i></i>
+    <input type="range" min="0" max="100" value="40" aria-label="Compare Along the gutter" oninput="this.parentElement.style.setProperty('--cut',this.value+'%')"></div>
+    <figcaption><strong>Along the gutter.</strong> The plough ridges now meet the asphalt. Snow fills the triangular gaps between banks while the drain and the paving joints stay visible. &nbsp; <a href="../Gallery/Detail/Curb-0.4.png">Before</a> · <a href="../Gallery/Detail/Curb.png">After</a></figcaption></figure></section>
+<section id="sources"><div class="eyebrow">01 &nbsp; / &nbsp; Sources and frame studies</div><h2>How Disco Elysium puts moving figures in a painted world</h2>
+<p>A field guide for Eisenberg’s artists and developers</p>
+<p>Open <a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_fbd29930bbad721ce251391d5ec622917b416aed.1920x1080.jpg?t=1780913406">the snowy roundabout</a> and reduce it to 430 pixels across. The two walkers are about thirty pixels tall. You can still tell who leads, which way they’re going and where the light changes. Those are good tests for a winter street.</p>
+<p>I reviewed all 17 images in the official Steam screenshot set. The first section follows the makers’ accounts. The frame notes are visual observations and interpretations. The final checks are recommendations for Eisenberg.</p>
+<h2>What the team documented</h2>
+<h3>Plan a route and a picture together</h3>
+<p>Art director Aleksander Rostov describes working out paths, elevation and story beats with the writers in rough thumbnails. He grouped the fishing village asymmetrically, tested travel distances in a simple 3D version, then ran Photoshop’s Find Edges on a viewport capture to guide the drawing. He tried local colors on separate layers and multiplied shadows from the 3D layout over the illustration. His references included old dachas because the residents’ means mattered more to him than the picturesque conventions of a fishing village. <a href="https://discoelysium.com/devblog/2016/06/29/fishing-village-concept-art">Rostov, <em>Village Concept Art</em></a></p>
+<p>Concept artist Kaspar Tamsalu revised the church in Blender after seeing which details disappeared in projection. He changed the roof angle, reworked the tower and added a side walkway before Rostov painted over the render. <a href="https://discoelysium.com/devblog/2016/06/14/the-perikarnassian-church">Tamsalu, <em>The Perikarnassian church</em></a></p>
+<h3>Give the painting depth, light and movement</h3>
+<p>In a <a href="https://drumiel.wordpress.com/2023/04/04/entrevista-a-aleksander-rostov-disco-elysium/">2023 interview with Drumiel</a>, Rostov traces the background workflow from pen sketches through Photoshop layouts and color studies, modeling chiefly in Blender with some Maya work by Rauno Somelar, then Blender render passes, Photoshop paintovers and final adjustments in Unity. The team kept several kinds of information separate.</p>
+<table>
+<thead>
+<tr>
+<th>Information</th>
+<th>What the artists or engine could do with it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Diffuse color and object IDs</td>
+<td>Paint over a color foundation and select individual objects quickly.</td>
+</tr>
+<tr>
+<td>Height</td>
+<td>Decide which surfaces should hide an actor.</td>
+</tr>
+<tr>
+<td>Surface normals and three directional shadow renders</td>
+<td>Light surfaces dynamically and represent different daylight directions.</td>
+</tr>
+<tr>
+<td>Hand-painted interior light field</td>
+<td>Encode the direction of natural light in a room.</td>
+</tr>
+</tbody>
+</table>
+<p>Rostov <a href="https://drumiel.wordpress.com/2023/04/04/entrevista-a-aleksander-rostov-disco-elysium/">describes a change in how he painted</a>. He moved from managing hundreds of object layers toward broader washes across fewer layers. For <a href="https://discoelysium.com/devblog/2016/03/29/gorgeous-ground">beach paths</a>, he used masks to disturb Blender’s displacement and normal maps where people had walked. For <a href="https://discoelysium.com/devblog/2016/03/16/scanning-piles">snowbanks</a>, the team went outside and scanned local piles with phones.</p>
+<p>In <a href="https://discoelysium.com/devblog/2016/08/18/tiling-of-the-world"><em>Tiling of the World</em></a>, programmer Jaagup Irve describes the 2016 workflow. Simple geometry supported visibility tests and moving lights. Blender Python tools cut the geometry into tiles using the orthographic camera’s volume, projected UV coordinates from that camera and exported one FBX per tile. The fixed viewing direction let the painted tiles line up again in Unity.</p>
+<p>In 2019 Markus Härma described adding people, pickups, vegetation and particles at runtime. A water plane met the painted coast using height data. Local color and flow maps changed the appearance of a creek. Transparent painted plants, distorted at the surface, helped place it in depth. <a href="https://discoelysium.com/devblog/2019/01/23/from-render-to-paintover">Härma, <em>From Render to Paintover</em></a></p>
+<h3>Give a character two kinds of presence</h3>
+<p>The <strong>street models</strong> went through several revisions. The artists tested painting character normals by hand to control where light broke across a body. Iteration between Photoshop and Unity proved expensive. They returned to sculpting high-resolution forms and baking detail onto lighter meshes. Deliberately rough sculpture, informed by Paolo Troubetzkoy, let broad hair and garment folds sit beside smoother skin. The artbook credits Pavlo “Pasha” Guba for the sculpts in figure 45. See the <a href="https://discoelysium.iam8bit.com/en-us">Final Cut artbook</a>, pp. 34–37 and 58–61, <a href="https://mcvuk.com/business-news/we-knew-immediately-that-we-needed-to-make-a-game-with-a-striking-and-unique-look-to-accompany-the-writing-a-look-that-would-balance-the-mundane-with-the-unfamiliar-and-strange-the-art/">Tamsalu’s interview with MCV</a> and <a href="https://doope.jp/2022/08129308.html">Doope’s illustrated account of the experiments</a>.</p>
+<p>Painted <strong>dialogue portraits</strong> gave writers an early face to work from. The painters varied edges, color and marks to express a person’s circumstances. Red recurs behind members of the union. The brushwork in one man’s portrait disintegrates as if the painting shared his misfortunes. <a href="https://discoelysium.iam8bit.com/en-us">Final Cut artbook</a>, pp. 128–131 · <a href="https://www.gamesradar.com/disco-elysium-comes-to-life-once-the-talking-stops-zaum-details-its-approach-to-creating-a-truly-expressive-rpg/">Rostov on expressive portraits and gesture</a></p>
+<p>Technical artist Siim Raidma documented a 2016 experiment with <strong>layered clothing</strong>. Each garment had an extra UV layout mapping it to the same body diagram. Starting with the outermost item, the engine accumulated coverage masks and used an alpha cutoff to hide covered areas of the layers underneath. This addressed clipping while preserving different cuff, trouser and jacket lengths. <a href="https://discoelysium.com/devblog/2016/06/20/new-tech-day-occluding-clothes">Raidma, <em>Occluding Clothes</em></a></p>
+<h3>Animate the weight shift</h3>
+<p><a href="https://erubio1212.wixsite.com/portfolio/disco-elysium">Eduardo Rubio</a> identifies himself as the studio’s sole character animator. The <a href="https://discoelysium.com/devblog/2016/07/25/using-mocap">studio’s 2016 animation note</a> describes studying movement with two Kinect sensors, video and live observation. A custom skeletal rig let the animator choose key poses, edit the curves between them and control the timing of loops. <a href="https://discoelysium.com/devblog/2016/08/02/audio-action">Programmer Markus Rondo</a> described sequencing reusable actions through stage directions in the dialogue system and articy.</p>
+<p><a href="https://www.gamesradar.com/disco-elysium-comes-to-life-once-the-talking-stops-zaum-details-its-approach-to-creating-a-truly-expressive-rpg/">Rostov’s account of the boules scene</a> explains the timing. A large throw gets the player’s attention, and the drop of the shoulders delivers the realization afterward. Once reading resumes, a quieter pose gives the text space.</p>
+<h2>Seven frames to study</h2>
+<p>These links open full-size images from the <a href="https://store.steampowered.com/app/632470/Disco_Elysium__The_Final_Cut/">official Steam gallery</a>. Numbers follow its zero-based screenshot IDs. Compare each 1920 × 1080 frame with a roughly 430-pixel-wide thumbnail. The notes describe what survives that reduction. A still cannot establish which shader, texture or animation technique produced a visible effect.</p>
+<h3><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_fbd29930bbad721ce251391d5ec622917b416aed.1920x1080.jpg?t=1780913406">13 · Snow at the roundabout</a></h3>
+<p>Near-black chimneys cut into the bottom edge. Pale steps curve around the monument at left, spilling into a broad blue shadow at right. The leading figure carries a patch of white across the shoulder at the edge of that shadow. The trailing orange jacket stands out against the bright road. At full size, gritty marks gather along roof edges and dark tracks cross the snow. At thumbnail size, the route survives as one continuous bend.</p>
+<h3><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_1733c149b614b835785ef48c2468b1e215f5c1ef.1920x1080.jpg?t=1780913406">10 · Headlights in the lorry queue</a></h3>
+<p>The open pavement at left balances the mass of vehicles at right. Haze draws the headlights, snow and clothing toward the same middle tones. A chipped turquoise patch on the nearest hood and a dark loop of cable still hold sharp edges. Two upright figures stand near a seated person curled over his hands. Their different backs and elbows tell us who is waiting and who might move.</p>
+<h3><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_ab38615b3a1d0d4309f06772db4bd9db5c250ef7.1920x1080.jpg?t=1780913406">5 · A conversation beside a concrete pipe</a></h3>
+<p>A pale cylinder cuts diagonally across the yard. Its dark opening frames a reclining figure. A sitter pitches forward from a board, another bends over a knee, and the standing visitor completes the group. Green and red clothing separates the two seated bodies. Broad, broken strokes turn the cylinder, while fine twigs and scattered paper roughen its surroundings. The poses fit entirely to the left of the dialogue column.</p>
+<h3><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_81ea48324fbac48a00e482781be56cd57d796620.1920x1080.jpg?t=1780913406">6 · The crowd at the gate</a></h3>
+<p>The brightest strip of road runs under the encounter. Scuffed white strokes and yellow lane markings lead into a gap between the crowd and a broad, planted figure. Long shadows connect people who stand several paces apart. Look for the person leaning on the high railing at upper left and the lifted arm beside the barrier at right. Both gestures are legible against quieter shapes.</p>
+<h3><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_0813f92720c59a5d21ed2d3291b8156bb4cb0fc8.1920x1080.jpg?t=1780913406">7 · A broken stretch of paving</a></h3>
+<p>The orange figure’s back leg, torso and extended arm point toward a small flash. Farther up the road, the figure in yellow folds inward with both hands up. Tire arcs enter from above and the cracked mosaic fills the lower right, yet the space between the outstretched hand and the left wall stays pale and relatively empty. The pose gets a clear background exactly where it needs one.</p>
+<h3><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_23836438cd455287232be5ae9c4f48d5c488967b.1920x1080.jpg?t=1780913406">9 · The cafeteria counter</a></h3>
+<p>The green counter bends around the manager. One hand meets the worktop while the onlooker in orange keeps both hands behind his back. The manager’s purple sleeves reappear as a purple shirt in the portrait. There, a hard division of light across the face and a roughly painted orange ground carry the expression. The floor pattern dissolves into broken rectangles where the light fades.</p>
+<h3><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_ef8e3eca9fb67d94d8a3fb7b7934de5ccdeed4dd.1920x1080.jpg?t=1780913406">16 · A seated figure in a dark room</a></h3>
+<p>The bright window draws the eye to a narrow highlight along the curved back below it. Knees apart, hanging hands and a bowed head give the body weight. Dry, broad marks across the floorboards soften toward the bed. A black cut through the room passes just to the right of the body. The warm yellow pipe on the far side gives the second space a single readable landmark.</p>
+<h2>Checks for Eisenberg</h2>
+<p>These are proposed review passes for a fixed orthographic play camera and a freely rotating model viewer.</p>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>In the street</th>
+<th>In the model viewer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shape</td>
+<td>Reduce the frame to 430 pixels wide. Find the traveller, bus entrance and walkable gap without labels. If two shapes merge, adjust their spacing or the light behind them.</td>
+<td>Orbit the coat, hair and hands against a neutral ground. Inspect the back of the collar and the gap between fingers and thighs.</td>
+</tr>
+<tr>
+<td>Light</td>
+<td>Walk from pale snow into the bus shadow. Keep one readable plane on the head or shoulder and a contact shadow at the planted foot.</td>
+<td>Turn through a full circle. Paint wear into the cloth and leather. Let directional highlights move with the light.</td>
+</tr>
+<tr>
+<td>Detail</td>
+<td>Compare still and moving views at play scale. Group tire marks into arcs and reserve sharp accents for the curb, step and doorway.</td>
+<td>Check that brush marks follow the material as the model turns. Use geometry for the lapel edge, the shoe profile and any detail that changes the outline.</td>
+</tr>
+<tr>
+<td>Gesture</td>
+<td>Pause at foot contact, the end of a reach and the first quiet beat after sitting. Check that each pose reads from above.</td>
+<td>Inspect the same poses from the side and rear. Watch for a sliding sole, an elbow through wool or a coat tail cutting through the seat.</td>
+</tr>
+<tr>
+<td>Occlusion</td>
+<td>Approach the hotel from both sides. Check that posts and cutaway walls reveal the door before the player needs to choose a route.</td>
+<td>Inspect every exposed side of the entrance. Keep the painted view of the street separate from the UVs of an object that must rotate.</td>
+</tr>
+</tbody>
+</table>
+<p>The quickest diagnostic is to compare the same failed pose in both views. A hand that disappears only in play usually needs better staging or contrast. A wrist that separates from its cuff throughout the orbit needs a mesh or skinning correction.</p></section>
+<section id="practice"><div class="eyebrow">02 &nbsp; / &nbsp; Eisenberg in practice</div><h2>The bus is a lighting problem</h2>
+<p>In the <a href="Markt-0.3.png">previous opening</a> the pavement, roof and bus all had similar blue-grey values. The traveller's hair nearly touched the front bumper in projection. His long coat was legible in the model viewer and disappeared on the street.</p>
+<p>Compare <a href="../Gallery/Raw.png">the new street without its painted pass</a> and <a href="../Gallery/03-Markt.png">the same frame with it</a>. He stands farther into the headlights now. The pavement catches a broad wedge of dirty yellow light and the coat cuts across it. The darkest continuous shape is the foreground roof. A smaller pool of red and yellow at the hotel pulls the eye left. These choices draw on the use of light in the <a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/ss_81ea48324fbac48a00e482781be56cd57d796620.1920x1080.jpg?t=1780913406">gate scene</a> and on <a href="https://discoelysium.com/devblog/2016/06/29/fishing-village-concept-art">Rostov’s account of designing a composition around the route</a>.</p>
+<h2>What stays live</h2>
+<p>The street, square and hotel lobby each have a fixed orthographic view. The player can move across the district and zoom. Geometry continues to determine silhouettes, depth, visibility and shadows. The model viewer keeps its own turntable camera. The alternative street perspective uses the 3D material and lighting passes alone.</p>
+<p>For the three focal areas, we rendered a base image without the people and made an original painted lighting and surface layer with the built-in image generator. The shader locates each fragment in that painting using its world position, the camera basis and the scale of the corresponding study. It combines the paint with current lighting. Three controls limit its influence.</p>
+<ul>
+<li><strong>Registration.</strong> A color mask distinguishes the placed assets and changes with the GLB contents and placement. Moving or replacing a model automatically excludes its old painted detail. Its current mesh and surface finish remain visible. A missing or rejected asset still stops rendering.</li>
+<li><strong>Contrast.</strong> Strong disagreement with the base render reduces the painted contribution. This protects edges and live changes. At high zoom the renderer samples broader regions of the painting and its original base. Their colour difference adds light to the live surfaces. Fine detail comes from the meshes and materials. A narrow edge filter replaces the screen-wide brush displacement.</li>
+<li><strong>Motion.</strong> Animated people bypass the washes. A separate shadow pass projects their current poses onto the ground. Falling snow, visible breath, exhaust, footprints and electrical halos remain live.</li>
+</ul>
+<p>The rest of the district uses textured, lit geometry. The wash fades near the limits of the three compositions. The <a href="../Gallery/Passes/">render passes</a> expose the normal, height, color and object information for future art edits. The normal, height and albedo stills are inspection and painting aids. The live renderer calculates normals and depth from the meshes. This is our adaptation of an approach described in <a href="https://discoelysium.com/devblog/2016/08/18/tiling-of-the-world">ZA/UM’s technical notes</a>.</p>
+<h2 id="stride-notes">How a stride unfolds</h2>
+<p>Look at the space between the traveller’s shoes. The thigh moves ahead of the body while the lower leg trails. As the thigh slows, the shin swings through and the toe rises. The heel meets the street, then the sole rolls flat. In the jog, the trunk inclines over the supporting leg and the arms follow the shoulder turn. The head stays more level than the torso.</p>
+<p>The <a href="https://store.steampowered.com/app/632470/Disco_Elysium__The_Final_Cut/">official Disco Elysium trailers</a> show how much of the gesture is visible at a distance. In the street crossing about 18 seconds into the second Steam trailer, the runners keep the arms gathered near the torso while their legs open into long diagonals. That silhouette was the visual reference. The <a href="https://discoelysium.com/devblog/2016/07/25/using-mocap">studio’s account of motion reference</a> explains how the team used observation, selected poses and editable curves. <a href="https://www.animationmentor.com/blog/tutorial-animating-human-walk-cycle/">Jason Martinsen’s walk breakdown</a> also shows why the arm, forearm and wrist should reach their extremes at different times.</p>
+<h3>What the numbers changed</h3>
+<p>For a timing reference, I averaged the right-side angles of 42 participants in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5922232/">Fukuchi, Fukuchi and Duarte’s walking study</a>. I used the <a href="https://kneerav.github.io/biomechanics/reference/data_fukuchi_2018.html">R distribution of the joint angles</a> from the <a href="https://figshare.com/articles/dataset/A_public_data_set_of_overground_and_treadmill_walking_kinematics_and_kinetics_of_healthy_individuals/5722711">public dataset</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. I grouped the comfortable overground trials (OC) by percentage of the stride. At 75%, 85% and 95%, the mean knee bend (RKneeAngleZ) fell from about 63° through 41° to 4°. The angle of the foot (RFootAngleZ) rose from about −49° through −11° to +20°, reaching +23° at contact. These are group averages. The shoe geometry and joint axes differ from the game’s.</p>
+<p>The <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2795577/">terminal swing study</a> describes how the knee extends and slows before the foot lands. In the old game pose, the ankles followed one curve and the lower leg stayed tucked. I gave recovery, passing, forward reach and heel strike their own timing. The longer walking step and the decision to leave a little bend at contact are artistic choices for this man on a wintry road. The toe then lowers around the heel, and the ankle rolls around the toe on push-off.</p>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/31289110/">Yegian and colleagues</a> discuss why the elbow angle differs between walking and running. The arms swing freely while walking. As the traveller jogs, the shoulders carry both elbows through the turn. Recorded upper-arm motion and elbow flexion supply the timing. Shortening those arcs keeps the gloves near the ribs. The forearm angles account for the bend and width of each coat. A Blender shape key on each glove closes the fingers and opposes the thumb. Reaching opens the hand again.</p>
+<table>
+<thead>
+<tr>
+<th>Traveller on level ground</th>
+<th>Version 0.5.1</th>
+<th>Version 0.7</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Toe angle at walking heel strike</td>
+<td>9° up</td>
+<td>20° up</td>
+</tr>
+<tr>
+<td>Maximum forward swing of the right shin, walking</td>
+<td>9°</td>
+<td>19°</td>
+</tr>
+<tr>
+<td>Right elbow bend during a jog</td>
+<td>61–74°</td>
+<td>115–124°</td>
+</tr>
+<tr>
+<td>Right glove at its highest point in the jog</td>
+<td>6 cm below the elbow</td>
+<td>3 cm below the elbow</td>
+</tr>
+</tbody>
+</table>
+<p>The measurements use 1,200 poses per cycle and the actual skinned shoes and gloves. Elbow bend uses the wrist landmark. Hand height uses the surface centre of the glove. The <a href="../Gallery/Detail/Stride-0.5.1.png">original stride</a> and <a href="../Gallery/Stride.png">current stride</a> use the same model viewer. The <a href="../Gallery/Footwork.png">street study</a> uses the game camera.</p>
+<h3>Where the jogging motion comes from</h3>
+<p>In the <a href="../Gallery/Jog.png">matched views</a>, look at the line from hips to shoulders. In the upper row the shoulders are pulled behind the hips by a local arm adjustment. In the lower row the body leans forward, compresses under load, then extends as the rear foot leaves the street. The <a href="Running.md">running study</a> explains the data, independent comparison group and limitations.</p>
+<h2>Contact with the ground</h2>
+<p>The earlier breathing animation translated and rolled the whole skeleton. We tracked the heels and toes of the seven skinned models through 1,200 samples over 12 seconds. The traveller’s left foot moved 102 mm sideways. Both feet now remain still during the same test. Breathing moves the chest and shoulders. The mist starts as he exhales.</p>
+<p>In the <a href="../Gallery/Footwork.png">movement study</a>, the walking figure rolls forward over the back toe as the front heel lands. A walking cycle covers 1.54 m. A jogging cycle covers 2.20 m and puts both soles more than 1 cm above level ground for roughly 15% of the cycle. He takes about 166 steps per minute at 3.05 m/s. The first step out of a standstill is a walk. Releasing Shift shortens the stride continuously, while letting go of movement brings him to rest over a final step. The feet can reposition during abrupt turns, stops and changes in surface height. Two contact shadows under the traveller’s shoes follow the current footing.</p>
+<p>The pale rectangles in the old headlights were footprints drawn as opaque pieces of road. They now darken the snow beneath them without writing to the depth buffer. On buildings, rounded deposits replace thin floating roof fragments and hard snow caps. At street level, exposed snowbank edges now extend below the asphalt. The revised meshes and their individual briefs are in the <a href="#library">catalogue</a>.</p>
+<h2>A winter overcoat in motion</h2>
+<p>The <a href="../Gallery/Detail/Traveller-0.7.png">earlier sleeves and trousers</a> had ridges around the entire limb. A bend pulled the same ridges across both the inside and outside of the joint. Each lower coat panel followed a thigh rigidly.</p>
+<p>In the <a href="../Gallery/Detail/Tailoring-0.8.png">0.8 fitting</a>, the shoulder seam curves over the arm, a fan of folds closes at the elbow and the cuff turns back around a lining. The flannel trousers follow the calf and break across the laces. The shoe uppers, welts and toe caps have been reshaped around the original sole contact points.</p>
+<p>The traveller’s existing skeleton now controls separate <a href="../assets/README.md">Blender shape keys</a> for the arms, knees and coat. The front wool gives way to the advancing thigh while the back can lift off the recovering calf. The cloth follows these poses without a live physics simulation. The old and new poses can be compared in the <a href="#tailoring">field guide</a>.</p>
+<h3>Proportion and the fall of wool</h3>
+<p><a href="https://www.gallerieaccademia.it/opera/studio-di-proporzioni-del-corpo-noto-come-uomo-vitruviano/">Leonardo’s Vitruvian Man</a> offers a useful starting point for a figure study. <a href="https://penelope.uchicago.edu/thayer/e/roman/texts/vitruvius/3%2A.html">Vitruvius, Book III</a> places the chin-to-crown length at one eighth of the height. The traveller measures 1,899 mm from the shoe sole to the skull and about 240 mm from jaw to crown, roughly 7.9 head lengths. His swept hair adds 32 mm. This is an approximate comparison because it includes the shoes. The figure retains the same head, joints and stride.</p>
+<p>The useful detail in <a href="https://smarthistory.org/polykleitos-doryphoros-spear-bearer/">Polykleitos’ Doryphoros</a> is the relationship between the raised hip on the loaded side and the opposing slope of the shoulders. In <a href="../Gallery/Detail/Back.png">the back views</a>, follow the centre seam from the collar to the supporting leg. The cloth can turn with the chest and settle over the hips without a rigid outline around each shoulder blade.</p>
+<p>In the <a href="../Gallery/Detail/Traveller-0.9.png">0.9 fitting</a>, the sleeves overlapped the torso. The new cut uses a common edge with matching skin weights. The <a href="../Gallery/Detail/Wool.png">close views</a> show the broad turn over the shoulder, a collar shaped along that surface and the softer fall across the chest. The viewer and the street renderer use diffuse light on the wool. The texture follows the garment as it bends.</p>
+<p>The following cross sections measure how far the back of the coat projects behind the rig origin in the exported resting mesh. Easing out the ribs while bringing the seat and hem forward reduces the sharp curve at the waist.</p>
+<table>
+<thead>
+<tr>
+<th>Height above the sole</th>
+<th>0.9</th>
+<th>0.10</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1,400 mm, upper back</td>
+<td>154 mm</td>
+<td>172 mm</td>
+</tr>
+<tr>
+<td>1,200 mm, lower ribs</td>
+<td>152 mm</td>
+<td>171 mm</td>
+</tr>
+<tr>
+<td>900 mm, seat</td>
+<td>214 mm</td>
+<td>198 mm</td>
+</tr>
+<tr>
+<td>530 mm, near the hem</td>
+<td>243 mm</td>
+<td>215 mm</td>
+</tr>
+</tbody>
+</table>
+<h3>A structured shoulder and a close wrap</h3>
+<p>The <a href="https://www.uomoclassico.com/86fw/m/m_hugoboss86fw.jpg">November 1986 Boss advertisement</a> shows how a broad shoulder holds its line while the cloth bends at the elbow. The <a href="https://collections.lacma.org/object/140470">1982 Yamamoto coat at LACMA</a> offers another view of generous sleeve volume. The <a href="https://discoelysium.com/media">developer’s gameplay stills</a> and <a href="https://www.shacknews.com/article/115112/disco-elysium-review-drunk-on-ambrosia">Shacknews review</a> helped check how the arms read at a distance from an elevated camera.</p>
+<p>In <a href="../Gallery/Detail/Wool-0.10.png">0.10</a>, each sleeve was about 109 mm wide above the elbow and 125 mm below. In <a href="../Gallery/Detail/Wool-0.11.png">0.11</a> the resting mesh measured 139 mm above the elbow, 117 mm below and 108 mm near the cuff. The largest folds gather on the inside of the bend. The <a href="../Gallery/Detail/Collar-0.11.png">scarf</a> crosses under the jaw and rises at the nape, where the folded collar presses against the knit.</p>
+<h3>A sleeve in motion</h3>
+<p>The <a href="../Gallery/Tailoring.png">0.12 fitting</a> starts with the dark shape at street distance. In the <a href="https://discoelysium.com/media">studio’s game stills</a>, the shoulder line and the gaps between the limbs carry much of a gesture. In Eisenberg, the hand should hang clear of the pocket. Once the traveller is running, a sliver of dark knit should appear between the cuff and the glove.</p>
+<p>Two adjustments in the earlier figure worked against each other. At rest the arm bent backwards inside an already curved sleeve. During the jog the old sleeve correction added volume behind the point of the elbow. We changed the resting pose and worked on the wool in a bent pose, then mapped the resulting surface back through the joint transforms into the editable <strong>Flex</strong> shape. The armhole shares its position, colour and joint weights with the adjacent coat panel. At deep folds the renderer uses the angle of the deformed cloth to correct the light.</p>
+<p>In the <a href="../Gallery/Detail/Wool-0.12.png">0.12 profile views</a> the largest backward movement of the sleeve centreline at rest fell from 16 mm to 1 mm. The largest projection of the raised elbow beyond the neighbouring upper sleeve fell from 23 mm to 7 mm. The first measurement compares the middle of the front and back outlines every 50 mm from 1.45 m down to 1 m above ground. The second compares two bands 20–81 mm and 109–155 mm up the arm from the joint. These are measurements of this model in the sampled poses.</p>
+<p>In <a href="../Gallery/Detail/Running-sleeve.png">0.12.1</a>, the upper sleeves retain more of the depth of the standing cut through the jog. I measured the outside of the fabric in side view, perpendicular to the upper arm, 150–230 mm above the elbow. Across 32 phases the median span changed from 129 to 156 mm on the left and from 135 to 158 mm on the right. The edit affects only the two Flex shapes. The lower sleeves, shoulder joins, resting cut and motion curves are unchanged.</p>
+<p>The <a href="https://www.huntsmansavilerow.com/products/navy-cashmere-single-breasted-overcoat">Huntsman overcoat</a> and <a href="https://www.lothaire.fr/products/ami-paris-manteau-droit-a-simple-boutonnage-gris-anthracite">AMI’s charcoal coat</a> helped with the turn from the <a href="../Gallery/Detail/Collar.png">nape into the lapels</a>. The single folded collar follows the back of the shoulders. The scarf fills the space behind the neck.</p>
+<p>The <a href="../Gallery/Detail/Portrait.png">new head</a> carries the cold in the cheeks and the stubble, with a darker plane under each brow. Greying strands cross a broader sweep at the temples. An eyelid shape travels over the eye on its own rhythm. Smaller references include the three raised lines on the backs of <a href="https://regenttailoring.co.uk/products/dents-berkeley-heritage-three-point-silk-lined-leather-gloves-highway-tan">Dents leather gloves</a> and the shape of the toe and welt on <a href="https://www.permanentstyle.com/2020/01/masaru-okuyama-bespoke-shoes-review.html">Masaru Okuyama’s Oxfords</a>.</p>
+<p>The front panels now share movement below the last button before parting over the knees. At the back, the lining turns with the hem to clear the rising heel. Sitting calls for a separate shape on each layer. The pose was fitted to the bench in Markt, including the height of the slats and the position of the hands on the lap.</p>
+<h3>Room across the shoulder blades</h3>
+<p>The <a href="../Gallery/Detail/Upper-back.png">rear views of the two fittings</a> show what happened when we let the cloth span the shoulder blades. The old pattern dipped sharply behind each arm, and the fabric colour darkened at the same point. The back of a <a href="https://www.1stdibs.com/fashion/clothing/coats-outerwear/jacques-heim-vintage-mens-cashmere-wool-raglan-sleeve-overcoat-1980s/id-v_3622723/">1980s Jacques Heim overcoat</a> shows a broad area of uninterrupted cloth, with the folds starting out near the sleeves. <a href="https://davidnaman.com/en/products/essential-coat">David Naman’s Essential Coat</a> provides a more structured example.</p>
+<p>For 0.12.2 we added depth at the outside of the back panels, softened the colour in the hollow and gave the wool a long fold behind each arm. A little movement from the upper arm now reaches the cloth on the outside of each shoulder blade. The centre seam has a thinner overlap. The two sides of each armhole share their position and joint weights.</p>
+<p>To check the shape in a jog, we spanned the join with a line between the back panel and the sleeve, then measured the deepest point beneath that line at each of 14 heights over 32 phases. The median depth fell from 26 to 12 mm on the left and from 23 to 10 mm on the right. The shoulder slope stayed the same. The median side-view spans of the upper sleeves remained within 1 mm of the previous running fit. The inside edges of the sleeves moved to clear the body, which changes the flat width recorded in the fitting file.</p>
+<h3>The city coat</h3>
+<p>The <a href="../Gallery/Tailoring.png">revised overcoat</a> has a single row of dark horn buttons, a straighter waist and two slant pockets. The shoulders slope away from the collar. The top of the sleeve moves with the chest and gradually takes more of the upper arm’s motion toward the elbow. When he runs, the outer wool draws back 38–42 mm relative to his wrist, exposing the knit layer underneath.</p>
+<p>The old trousers ended in two separate legs. The new flannel seat joins them under a continuous back panel with a folded facing. From directly behind, the new opening at rest measures 120 mm from the higher hem. The corresponding span was 68 mm in the <a href="../Gallery/Detail/Back-0.11.png">0.11 fitting</a> and 396 mm in the <a href="../Gallery/Detail/Back-0.8.png">0.8 coat</a>. The <a href="../Gallery/Detail/Back.png">rear views</a> show how the cloth stays closed over the hips as the legs separate.</p>
+<p>The visibility check cast rays through the garment from six rear angles at rest and at 128 points in each of the walking and jogging cycles. All 1,542 projections covered the hip region. Separate tests checked the lining, the two coat panels and the trousers through changes of speed, sitting and reaching. These tests cover sampled poses. The cloth uses authored shapes and skin weights, so a new pose or a different bench may require another adjustment.</p>
+<figure><a href="../Gallery/Residents.png"><img alt="The traveller and the six resident rigs, rendered in the model viewer." loading="lazy" src="../Gallery/Residents.png"></a><figcaption>The traveller and the six resident rigs, rendered in the model viewer.</figcaption></figure><h2>People at three distances</h2>
+<p>At street scale, compare the hem lengths, shoulders and footwear in <a href="../Gallery/Residents.png">the seven silhouettes</a>. The traveller's collar, narrow flash of burgundy and dark empty gloves identify him. A shorter navy coat, a pale scarf on red wool and a boxier quilted jacket let residents read against different parts of the town. The 22 pedestrians share six designs. Their size, walking routes, pace, gait phase and timing vary.</p>
+<p>At inspection distance <a href="../Gallery/Figures.png">the heads</a> use adapted <a href="https://github.com/makehumancommunity/makehuman/blob/master/LICENSE.md">MakeHuman CC0 anatomy</a>, with independently modeled hair, layers of clothing, painted vertex tones and textile grain. The 13-joint rig is deliberately economical. Ankle placement follows distance travelled, and a two-link leg calculation sets the angles of the knee and hip. Gait, breathing, changes of balance, the seated pose and interaction gestures are combined in the runtime. The traveller has an eyelid shape. Conversation uses portraits for facial expression. Close up, some hair and coat folds remain stylized and clipping is possible in extreme poses.</p>
+<p>In <a href="../Gallery/Conversation.png">conversation</a>, an original portrait keyed to each resident design carries the expression. The six paintings share a sheet. They interpret the models and differ in small details. The speaker pauses and turns, and the dialogue fits underneath the figures. See <a href="https://www.gamesradar.com/disco-elysium-comes-to-life-once-the-talking-stops-zaum-details-its-approach-to-creating-a-truly-expressive-rpg/">Rostov on restraint in dialogue animation</a>.</p>
+<figure><a href="../Gallery/Conversation.png"><img alt="A resident at the hotel entrance, with his painted conversation portrait." loading="lazy" src="../Gallery/Conversation.png"></a><figcaption>A resident at the hotel entrance, with his painted conversation portrait.</figcaption></figure><h2>What changed in the physical world</h2>
+<p>The <a href="../Gallery/Transit.png">coach, cars and stop</a> use new geometry, trim, interior hints, separate weathered surfaces and banked snow. The four folding leaves of the coach door still move. A letterpress notice at the stop carries the crossed-out evening service. <a href="../Gallery/Buildings.png">Shopfronts</a> use several architectural families across 142 placements. The hotel has a new entry treatment and finer ironwork. The <a href="../Gallery/06-Reception.png">reception</a> was rebuilt around the lit register, with a curved counter, individual keys, a winter view, faded patterned wallpaper and a much cooler path from the windows. Compare <a href="Lobby-0.3.png">the earlier lobby</a>.</p>
+<p>Some <a href="../Gallery/Objects.png">fixtures</a>, the valley and snow dressing were derived from the previous geometry, regrouped, resurfaced and developed into editable meshes. Buildings and residents deliberately repeat. The district is still a compact playable demo. The hotel remains its only enterable building, and the 1984 setting, absence of objectives, quiet footfalls and original interaction system are preserved.</p>
+<p>All 50 sources, runtime models, art briefs and stills are in <a href="../assets/models/">the model library</a>. See the <a href="../assets/README.md">workflow</a> and <a href="../assets/ART-CREDITS.md">production credits</a>.</p><figure><a href="../Gallery/06-Reception.png"><img alt="Winter window light crosses the floor of the rebuilt hotel lobby." loading="lazy" src="../Gallery/06-Reception.png"></a><figcaption>Winter window light crosses the floor of the rebuilt hotel lobby.</figcaption></figure></section>
+<section id="library"><div class="eyebrow">03 &nbsp; / &nbsp; Asset catalogue</div>
+<h2>79 models, one district</h2>
+<p>Open a still for a closer look. Each entry links to its editable source, the live game mesh and its brief. Counts show placements in the scene file.</p>
+<div class="grid"><article data-name="hotel"><a href="../assets/models/hotel/preview.png"><img loading="lazy" src="../assets/models/hotel/preview.png" alt="hotel"></a>
+    <div><b>hotel</b> <small>× 1</small></div>
+    <p><a href="../assets/models/hotel/hotel.blend">Blender</a> &nbsp; <a href="../assets/models/hotel/hotel.glb">GLB</a> &nbsp; <a href="../assets/models/hotel/revision-06.txt">Brief</a></p></article><article data-name="telefon"><a href="../assets/models/telefon/preview.png"><img loading="lazy" src="../assets/models/telefon/preview.png" alt="telefon"></a>
+    <div><b>telefon</b> <small>× 7</small></div>
+    <p><a href="../assets/models/telefon/telefon.blend">Blender</a> &nbsp; <a href="../assets/models/telefon/telefon.glb">GLB</a> &nbsp; <a href="../assets/models/telefon/revision-04.txt">Brief</a></p></article><article data-name="traveller"><a href="../assets/models/traveller/preview.png"><img loading="lazy" src="../assets/models/traveller/preview.png" alt="traveller"></a>
+    <div><b>traveller</b> <small>× 1</small></div>
+    <p><a href="../assets/models/traveller/traveller.blend">Blender</a> &nbsp; <a href="../assets/models/traveller/traveller.glb">GLB</a> &nbsp; <a href="../assets/models/traveller/revision-14.txt">Brief</a></p></article><article data-name="coach"><a href="../assets/models/coach/preview.png"><img loading="lazy" src="../assets/models/coach/preview.png" alt="coach"></a>
+    <div><b>coach</b> <small>× 1</small></div>
+    <p><a href="../assets/models/coach/coach.blend">Blender</a> &nbsp; <a href="../assets/models/coach/coach.glb">GLB</a> &nbsp; <a href="../assets/models/coach/prompt.txt">Brief</a></p></article><article data-name="resident1"><a href="../assets/models/resident1/preview.png"><img loading="lazy" src="../assets/models/resident1/preview.png" alt="resident1"></a>
+    <div><b>resident1</b> <small>× 3</small></div>
+    <p><a href="../assets/models/resident1/resident1.blend">Blender</a> &nbsp; <a href="../assets/models/resident1/resident1.glb">GLB</a> &nbsp; <a href="../assets/models/resident1/revision-07.txt">Brief</a></p></article><article data-name="resident2"><a href="../assets/models/resident2/preview.png"><img loading="lazy" src="../assets/models/resident2/preview.png" alt="resident2"></a>
+    <div><b>resident2</b> <small>× 3</small></div>
+    <p><a href="../assets/models/resident2/resident2.blend">Blender</a> &nbsp; <a href="../assets/models/resident2/resident2.glb">GLB</a> &nbsp; <a href="../assets/models/resident2/revision-07.txt">Brief</a></p></article><article data-name="resident3"><a href="../assets/models/resident3/preview.png"><img loading="lazy" src="../assets/models/resident3/preview.png" alt="resident3"></a>
+    <div><b>resident3</b> <small>× 1</small></div>
+    <p><a href="../assets/models/resident3/resident3.blend">Blender</a> &nbsp; <a href="../assets/models/resident3/resident3.glb">GLB</a> &nbsp; <a href="../assets/models/resident3/revision-07.txt">Brief</a></p></article><article data-name="resident4"><a href="../assets/models/resident4/preview.png"><img loading="lazy" src="../assets/models/resident4/preview.png" alt="resident4"></a>
+    <div><b>resident4</b> <small>× 4</small></div>
+    <p><a href="../assets/models/resident4/resident4.blend">Blender</a> &nbsp; <a href="../assets/models/resident4/resident4.glb">GLB</a> &nbsp; <a href="../assets/models/resident4/revision-07.txt">Brief</a></p></article><article data-name="resident5"><a href="../assets/models/resident5/preview.png"><img loading="lazy" src="../assets/models/resident5/preview.png" alt="resident5"></a>
+    <div><b>resident5</b> <small>× 4</small></div>
+    <p><a href="../assets/models/resident5/resident5.blend">Blender</a> &nbsp; <a href="../assets/models/resident5/resident5.glb">GLB</a> &nbsp; <a href="../assets/models/resident5/revision-07.txt">Brief</a></p></article><article data-name="resident6"><a href="../assets/models/resident6/preview.png"><img loading="lazy" src="../assets/models/resident6/preview.png" alt="resident6"></a>
+    <div><b>resident6</b> <small>× 7</small></div>
+    <p><a href="../assets/models/resident6/resident6.blend">Blender</a> &nbsp; <a href="../assets/models/resident6/resident6.glb">GLB</a> &nbsp; <a href="../assets/models/resident6/revision-07.txt">Brief</a></p></article><article data-name="rathaus"><a href="../assets/models/rathaus/preview.png"><img loading="lazy" src="../assets/models/rathaus/preview.png" alt="rathaus"></a>
+    <div><b>rathaus</b> <small>× 1</small></div>
+    <p><a href="../assets/models/rathaus/rathaus.blend">Blender</a> &nbsp; <a href="../assets/models/rathaus/rathaus.glb">GLB</a> &nbsp; <a href="../assets/models/rathaus/revision-06.txt">Brief</a></p></article><article data-name="cafe"><a href="../assets/models/cafe/preview.png"><img loading="lazy" src="../assets/models/cafe/preview.png" alt="cafe"></a>
+    <div><b>cafe</b> <small>× 1</small></div>
+    <p><a href="../assets/models/cafe/cafe.blend">Blender</a> &nbsp; <a href="../assets/models/cafe/cafe.glb">GLB</a> &nbsp; <a href="../assets/models/cafe/revision-06.txt">Brief</a></p></article><article data-name="kino"><a href="../assets/models/kino/preview.png"><img loading="lazy" src="../assets/models/kino/preview.png" alt="kino"></a>
+    <div><b>kino</b> <small>× 1</small></div>
+    <p><a href="../assets/models/kino/kino.blend">Blender</a> &nbsp; <a href="../assets/models/kino/kino.glb">GLB</a> &nbsp; <a href="../assets/models/kino/revision-06.txt">Brief</a></p></article><article data-name="laden3"><a href="../assets/models/laden3/preview.png"><img loading="lazy" src="../assets/models/laden3/preview.png" alt="laden3"></a>
+    <div><b>laden3</b> <small>× 9</small></div>
+    <p><a href="../assets/models/laden3/laden3.blend">Blender</a> &nbsp; <a href="../assets/models/laden3/laden3.glb">GLB</a> &nbsp; <a href="../assets/models/laden3/revision-06.txt">Brief</a></p></article><article data-name="apotheke"><a href="../assets/models/apotheke/preview.png"><img loading="lazy" src="../assets/models/apotheke/preview.png" alt="apotheke"></a>
+    <div><b>apotheke</b> <small>× 1</small></div>
+    <p><a href="../assets/models/apotheke/apotheke.blend">Blender</a> &nbsp; <a href="../assets/models/apotheke/apotheke.glb">GLB</a> &nbsp; <a href="../assets/models/apotheke/revision-06.txt">Brief</a></p></article><article data-name="post"><a href="../assets/models/post/preview.png"><img loading="lazy" src="../assets/models/post/preview.png" alt="post"></a>
+    <div><b>post</b> <small>× 1</small></div>
+    <p><a href="../assets/models/post/post.blend">Blender</a> &nbsp; <a href="../assets/models/post/post.glb">GLB</a> &nbsp; <a href="../assets/models/post/revision-06.txt">Brief</a></p></article><article data-name="laden2"><a href="../assets/models/laden2/preview.png"><img loading="lazy" src="../assets/models/laden2/preview.png" alt="laden2"></a>
+    <div><b>laden2</b> <small>× 13</small></div>
+    <p><a href="../assets/models/laden2/laden2.blend">Blender</a> &nbsp; <a href="../assets/models/laden2/laden2.glb">GLB</a> &nbsp; <a href="../assets/models/laden2/revision-06.txt">Brief</a></p></article><article data-name="foto"><a href="../assets/models/foto/preview.png"><img loading="lazy" src="../assets/models/foto/preview.png" alt="foto"></a>
+    <div><b>foto</b> <small>× 1</small></div>
+    <p><a href="../assets/models/foto/foto.blend">Blender</a> &nbsp; <a href="../assets/models/foto/foto.glb">GLB</a> &nbsp; <a href="../assets/models/foto/revision-06.txt">Brief</a></p></article><article data-name="radio"><a href="../assets/models/radio/preview.png"><img loading="lazy" src="../assets/models/radio/preview.png" alt="radio"></a>
+    <div><b>radio</b> <small>× 1</small></div>
+    <p><a href="../assets/models/radio/radio.blend">Blender</a> &nbsp; <a href="../assets/models/radio/radio.glb">GLB</a> &nbsp; <a href="../assets/models/radio/revision-06.txt">Brief</a></p></article><article data-name="rezeption"><a href="../assets/models/rezeption/preview.png"><img loading="lazy" src="../assets/models/rezeption/preview.png" alt="rezeption"></a>
+    <div><b>rezeption</b> <small>× 1</small></div>
+    <p><a href="../assets/models/rezeption/rezeption.blend">Blender</a> &nbsp; <a href="../assets/models/rezeption/rezeption.glb">GLB</a> &nbsp; <a href="../assets/models/rezeption/prompt.txt">Brief</a></p></article><article data-name="sedan"><a href="../assets/models/sedan/preview.png"><img loading="lazy" src="../assets/models/sedan/preview.png" alt="sedan"></a>
+    <div><b>sedan</b> <small>× 12</small></div>
+    <p><a href="../assets/models/sedan/sedan.blend">Blender</a> &nbsp; <a href="../assets/models/sedan/sedan.glb">GLB</a> &nbsp; <a href="../assets/models/sedan/prompt.txt">Brief</a></p></article><article data-name="wagon"><a href="../assets/models/wagon/preview.png"><img loading="lazy" src="../assets/models/wagon/preview.png" alt="wagon"></a>
+    <div><b>wagon</b> <small>× 9</small></div>
+    <p><a href="../assets/models/wagon/wagon.blend">Blender</a> &nbsp; <a href="../assets/models/wagon/wagon.glb">GLB</a> &nbsp; <a href="../assets/models/wagon/prompt.txt">Brief</a></p></article><article data-name="pickup"><a href="../assets/models/pickup/preview.png"><img loading="lazy" src="../assets/models/pickup/preview.png" alt="pickup"></a>
+    <div><b>pickup</b> <small>× 9</small></div>
+    <p><a href="../assets/models/pickup/pickup.blend">Blender</a> &nbsp; <a href="../assets/models/pickup/pickup.glb">GLB</a> &nbsp; <a href="../assets/models/pickup/prompt.txt">Brief</a></p></article><article data-name="taxi"><a href="../assets/models/taxi/preview.png"><img loading="lazy" src="../assets/models/taxi/preview.png" alt="taxi"></a>
+    <div><b>taxi</b> <small>× 11</small></div>
+    <p><a href="../assets/models/taxi/taxi.blend">Blender</a> &nbsp; <a href="../assets/models/taxi/taxi.glb">GLB</a> &nbsp; <a href="../assets/models/taxi/prompt.txt">Brief</a></p></article><article data-name="halt"><a href="../assets/models/halt/preview.png"><img loading="lazy" src="../assets/models/halt/preview.png" alt="halt"></a>
+    <div><b>halt</b> <small>× 1</small></div>
+    <p><a href="../assets/models/halt/halt.blend">Blender</a> &nbsp; <a href="../assets/models/halt/halt.glb">GLB</a> &nbsp; <a href="../assets/models/halt/prompt.txt">Brief</a></p></article><article data-name="denkmal"><a href="../assets/models/denkmal/preview.png"><img loading="lazy" src="../assets/models/denkmal/preview.png" alt="denkmal"></a>
+    <div><b>denkmal</b> <small>× 1</small></div>
+    <p><a href="../assets/models/denkmal/denkmal.blend">Blender</a> &nbsp; <a href="../assets/models/denkmal/denkmal.glb">GLB</a> &nbsp; <a href="../assets/models/denkmal/revision-04.txt">Brief</a></p></article><article data-name="brief"><a href="../assets/models/brief/preview.png"><img loading="lazy" src="../assets/models/brief/preview.png" alt="brief"></a>
+    <div><b>brief</b> <small>× 8</small></div>
+    <p><a href="../assets/models/brief/brief.blend">Blender</a> &nbsp; <a href="../assets/models/brief/brief.glb">GLB</a> &nbsp; <a href="../assets/models/brief/revision-04.txt">Brief</a></p></article><article data-name="presse"><a href="../assets/models/presse/preview.png"><img loading="lazy" src="../assets/models/presse/preview.png" alt="presse"></a>
+    <div><b>presse</b> <small>× 9</small></div>
+    <p><a href="../assets/models/presse/presse.blend">Blender</a> &nbsp; <a href="../assets/models/presse/presse.glb">GLB</a> &nbsp; <a href="../assets/models/presse/revision-04.txt">Brief</a></p></article><article data-name="bank"><a href="../assets/models/bank/preview.png"><img loading="lazy" src="../assets/models/bank/preview.png" alt="bank"></a>
+    <div><b>bank</b> <small>× 15</small></div>
+    <p><a href="../assets/models/bank/bank.blend">Blender</a> &nbsp; <a href="../assets/models/bank/bank.glb">GLB</a> &nbsp; <a href="../assets/models/bank/revision-04.txt">Brief</a></p></article><article data-name="lampe"><a href="../assets/models/lampe/preview.png"><img loading="lazy" src="../assets/models/lampe/preview.png" alt="lampe"></a>
+    <div><b>lampe</b> <small>× 34</small></div>
+    <p><a href="../assets/models/lampe/lampe.blend">Blender</a> &nbsp; <a href="../assets/models/lampe/lampe.glb">GLB</a> &nbsp; <a href="../assets/models/lampe/prompt.txt">Brief</a></p></article><article data-name="rad"><a href="../assets/models/rad/preview.png"><img loading="lazy" src="../assets/models/rad/preview.png" alt="rad"></a>
+    <div><b>rad</b> <small>× 2</small></div>
+    <p><a href="../assets/models/rad/rad.blend">Blender</a> &nbsp; <a href="../assets/models/rad/rad.glb">GLB</a> &nbsp; <a href="../assets/models/rad/prompt.txt">Brief</a></p></article><article data-name="fence"><a href="../assets/models/fence/preview.png"><img loading="lazy" src="../assets/models/fence/preview.png" alt="fence"></a>
+    <div><b>fence</b> <small>× 12</small></div>
+    <p><a href="../assets/models/fence/fence.blend">Blender</a> &nbsp; <a href="../assets/models/fence/fence.glb">GLB</a> &nbsp; <a href="../assets/models/fence/revision-05.txt">Brief</a></p></article><article data-name="railing"><a href="../assets/models/railing/preview.png"><img loading="lazy" src="../assets/models/railing/preview.png" alt="railing"></a>
+    <div><b>railing</b> <small>× 2</small></div>
+    <p><a href="../assets/models/railing/railing.blend">Blender</a> &nbsp; <a href="../assets/models/railing/railing.glb">GLB</a> &nbsp; <a href="../assets/models/railing/revision-05.txt">Brief</a></p></article><article data-name="mast"><a href="../assets/models/mast/preview.png"><img loading="lazy" src="../assets/models/mast/preview.png" alt="mast"></a>
+    <div><b>mast</b> <small>× 52</small></div>
+    <p><a href="../assets/models/mast/mast.blend">Blender</a> &nbsp; <a href="../assets/models/mast/mast.glb">GLB</a> &nbsp; <a href="../assets/models/mast/prompt.txt">Brief</a></p></article><article data-name="tonnen"><a href="../assets/models/tonnen/preview.png"><img loading="lazy" src="../assets/models/tonnen/preview.png" alt="tonnen"></a>
+    <div><b>tonnen</b> <small>× 16</small></div>
+    <p><a href="../assets/models/tonnen/tonnen.blend">Blender</a> &nbsp; <a href="../assets/models/tonnen/tonnen.glb">GLB</a> &nbsp; <a href="../assets/models/tonnen/prompt.txt">Brief</a></p></article><article data-name="barricade"><a href="../assets/models/barricade/preview.png"><img loading="lazy" src="../assets/models/barricade/preview.png" alt="barricade"></a>
+    <div><b>barricade</b> <small>× 20</small></div>
+    <p><a href="../assets/models/barricade/barricade.blend">Blender</a> &nbsp; <a href="../assets/models/barricade/barricade.glb">GLB</a> &nbsp; <a href="../assets/models/barricade/revision-05.txt">Brief</a></p></article><article data-name="birke"><a href="../assets/models/birke/preview.png"><img loading="lazy" src="../assets/models/birke/preview.png" alt="birke"></a>
+    <div><b>birke</b> <small>× 20</small></div>
+    <p><a href="../assets/models/birke/birke.blend">Blender</a> &nbsp; <a href="../assets/models/birke/birke.glb">GLB</a> &nbsp; <a href="../assets/models/birke/prompt.txt">Brief</a></p></article><article data-name="tanne"><a href="../assets/models/tanne/preview.png"><img loading="lazy" src="../assets/models/tanne/preview.png" alt="tanne"></a>
+    <div><b>tanne</b> <small>× 12</small></div>
+    <p><a href="../assets/models/tanne/tanne.blend">Blender</a> &nbsp; <a href="../assets/models/tanne/tanne.glb">GLB</a> &nbsp; <a href="../assets/models/tanne/revision-05.txt">Brief</a></p></article><article data-name="haus2"><a href="../assets/models/haus2/preview.png"><img loading="lazy" src="../assets/models/haus2/preview.png" alt="haus2"></a>
+    <div><b>haus2</b> <small>× 11</small></div>
+    <p><a href="../assets/models/haus2/haus2.blend">Blender</a> &nbsp; <a href="../assets/models/haus2/haus2.glb">GLB</a> &nbsp; <a href="../assets/models/haus2/revision-06.txt">Brief</a></p></article><article data-name="haus3"><a href="../assets/models/haus3/preview.png"><img loading="lazy" src="../assets/models/haus3/preview.png" alt="haus3"></a>
+    <div><b>haus3</b> <small>× 7</small></div>
+    <p><a href="../assets/models/haus3/haus3.blend">Blender</a> &nbsp; <a href="../assets/models/haus3/haus3.glb">GLB</a> &nbsp; <a href="../assets/models/haus3/revision-06.txt">Brief</a></p></article><article data-name="haus4"><a href="../assets/models/haus4/preview.png"><img loading="lazy" src="../assets/models/haus4/preview.png" alt="haus4"></a>
+    <div><b>haus4</b> <small>× 8</small></div>
+    <p><a href="../assets/models/haus4/haus4.blend">Blender</a> &nbsp; <a href="../assets/models/haus4/haus4.glb">GLB</a> &nbsp; <a href="../assets/models/haus4/revision-06.txt">Brief</a></p></article><article data-name="haus5"><a href="../assets/models/haus5/preview.png"><img loading="lazy" src="../assets/models/haus5/preview.png" alt="haus5"></a>
+    <div><b>haus5</b> <small>× 1</small></div>
+    <p><a href="../assets/models/haus5/haus5.blend">Blender</a> &nbsp; <a href="../assets/models/haus5/haus5.glb">GLB</a> &nbsp; <a href="../assets/models/haus5/revision-06.txt">Brief</a></p></article><article data-name="laden4"><a href="../assets/models/laden4/preview.png"><img loading="lazy" src="../assets/models/laden4/preview.png" alt="laden4"></a>
+    <div><b>laden4</b> <small>× 5</small></div>
+    <p><a href="../assets/models/laden4/laden4.blend">Blender</a> &nbsp; <a href="../assets/models/laden4/laden4.glb">GLB</a> &nbsp; <a href="../assets/models/laden4/revision-06.txt">Brief</a></p></article><article data-name="fern3"><a href="../assets/models/fern3/preview.png"><img loading="lazy" src="../assets/models/fern3/preview.png" alt="fern3"></a>
+    <div><b>fern3</b> <small>× 27</small></div>
+    <p><a href="../assets/models/fern3/fern3.blend">Blender</a> &nbsp; <a href="../assets/models/fern3/fern3.glb">GLB</a> &nbsp; <a href="../assets/models/fern3/revision-06.txt">Brief</a></p></article><article data-name="fern4"><a href="../assets/models/fern4/preview.png"><img loading="lazy" src="../assets/models/fern4/preview.png" alt="fern4"></a>
+    <div><b>fern4</b> <small>× 23</small></div>
+    <p><a href="../assets/models/fern4/fern4.blend">Blender</a> &nbsp; <a href="../assets/models/fern4/fern4.glb">GLB</a> &nbsp; <a href="../assets/models/fern4/revision-06.txt">Brief</a></p></article><article data-name="fern5"><a href="../assets/models/fern5/preview.png"><img loading="lazy" src="../assets/models/fern5/preview.png" alt="fern5"></a>
+    <div><b>fern5</b> <small>× 30</small></div>
+    <p><a href="../assets/models/fern5/fern5.blend">Blender</a> &nbsp; <a href="../assets/models/fern5/fern5.glb">GLB</a> &nbsp; <a href="../assets/models/fern5/revision-06.txt">Brief</a></p></article><article data-name="strasse"><a href="../assets/models/strasse/preview.png"><img loading="lazy" src="../assets/models/strasse/preview.png" alt="strasse"></a>
+    <div><b>strasse</b> <small>× 1</small></div>
+    <p><a href="../assets/models/strasse/strasse.blend">Blender</a> &nbsp; <a href="../assets/models/strasse/strasse.glb">GLB</a> &nbsp; <a href="../assets/models/strasse/revision-05.txt">Brief</a></p></article><article data-name="kessel"><a href="../assets/models/kessel/preview.png"><img loading="lazy" src="../assets/models/kessel/preview.png" alt="kessel"></a>
+    <div><b>kessel</b> <small>× 1</small></div>
+    <p><a href="../assets/models/kessel/kessel.blend">Blender</a> &nbsp; <a href="../assets/models/kessel/kessel.glb">GLB</a> &nbsp; <a href="../assets/models/kessel/prompt.txt">Brief</a></p></article><article data-name="fahrbahn"><a href="../assets/models/fahrbahn/preview.png"><img loading="lazy" src="../assets/models/fahrbahn/preview.png" alt="fahrbahn"></a>
+    <div><b>fahrbahn</b> <small>× 1</small></div>
+    <p><a href="../assets/models/fahrbahn/fahrbahn.blend">Blender</a> &nbsp; <a href="../assets/models/fahrbahn/fahrbahn.glb">GLB</a> &nbsp; <a href="../assets/models/fahrbahn/prompt.txt">Brief</a></p></article><article data-name="gehweg"><a href="../assets/models/gehweg/preview.png"><img loading="lazy" src="../assets/models/gehweg/preview.png" alt="gehweg"></a>
+    <div><b>gehweg</b> <small>× 36</small></div>
+    <p><a href="../assets/models/gehweg/gehweg.blend">Blender</a> &nbsp; <a href="../assets/models/gehweg/gehweg.glb">GLB</a> &nbsp; <a href="../assets/models/gehweg/prompt.txt">Brief</a></p></article><article data-name="klingel"><a href="../assets/models/klingel/preview.png"><img loading="lazy" src="../assets/models/klingel/preview.png" alt="klingel"></a>
+    <div><b>klingel</b> <small>× 1</small></div>
+    <p><a href="../assets/models/klingel/klingel.blend">Blender</a> &nbsp; <a href="../assets/models/klingel/klingel.glb">GLB</a> &nbsp; <a href="../assets/models/klingel/prompt.txt">Brief</a></p></article><article data-name="abzweig"><a href="../assets/models/abzweig/preview.png"><img loading="lazy" src="../assets/models/abzweig/preview.png" alt="abzweig"></a>
+    <div><b>abzweig</b> <small>× 1</small></div>
+    <p><a href="../assets/models/abzweig/abzweig.blend">Blender</a> &nbsp; <a href="../assets/models/abzweig/abzweig.glb">GLB</a> &nbsp; <a href="../assets/models/abzweig/prompt.txt">Brief</a></p></article><article data-name="fernrohr"><a href="../assets/models/fernrohr/preview.png"><img loading="lazy" src="../assets/models/fernrohr/preview.png" alt="fernrohr"></a>
+    <div><b>fernrohr</b> <small>× 1</small></div>
+    <p><a href="../assets/models/fernrohr/fernrohr.blend">Blender</a> &nbsp; <a href="../assets/models/fernrohr/fernrohr.glb">GLB</a> &nbsp; <a href="../assets/models/fernrohr/revision-02.txt">Brief</a></p></article><article data-name="hinten"><a href="../assets/models/hinten/preview.png"><img loading="lazy" src="../assets/models/hinten/preview.png" alt="hinten"></a>
+    <div><b>hinten</b> <small>× 1</small></div>
+    <p><a href="../assets/models/hinten/hinten.blend">Blender</a> &nbsp; <a href="../assets/models/hinten/hinten.glb">GLB</a> &nbsp; <a href="../assets/models/hinten/prompt.txt">Brief</a></p></article><article data-name="grau"><a href="../assets/models/grau/preview.png"><img loading="lazy" src="../assets/models/grau/preview.png" alt="grau"></a>
+    <div><b>grau</b> <small>× 1</small></div>
+    <p><a href="../assets/models/grau/grau.blend">Blender</a> &nbsp; <a href="../assets/models/grau/grau.glb">GLB</a> &nbsp; <a href="../assets/models/grau/prompt.txt">Brief</a></p></article><article data-name="voss"><a href="../assets/models/voss/preview.png"><img loading="lazy" src="../assets/models/voss/preview.png" alt="voss"></a>
+    <div><b>voss</b> <small>× 1</small></div>
+    <p><a href="../assets/models/voss/voss.blend">Blender</a> &nbsp; <a href="../assets/models/voss/voss.glb">GLB</a> &nbsp; <a href="../assets/models/voss/prompt.txt">Brief</a></p></article><article data-name="messer"><a href="../assets/models/messer/preview.png"><img loading="lazy" src="../assets/models/messer/preview.png" alt="messer"></a>
+    <div><b>messer</b> <small>× 1</small></div>
+    <p><a href="../assets/models/messer/messer.blend">Blender</a> &nbsp; <a href="../assets/models/messer/messer.glb">GLB</a> &nbsp; <a href="../assets/models/messer/prompt.txt">Brief</a></p></article><article data-name="wartehase"><a href="../assets/models/wartehase/preview.png"><img loading="lazy" src="../assets/models/wartehase/preview.png" alt="wartehase"></a>
+    <div><b>wartehase</b> <small>× 4</small></div>
+    <p><a href="../assets/models/wartehase/wartehase.blend">Blender</a> &nbsp; <a href="../assets/models/wartehase/wartehase.glb">GLB</a> &nbsp; <a href="../assets/models/wartehase/prompt.txt">Brief</a></p></article><article data-name="loeffel"><a href="../assets/models/loeffel/preview.png"><img loading="lazy" src="../assets/models/loeffel/preview.png" alt="loeffel"></a>
+    <div><b>loeffel</b> <small>× 1</small></div>
+    <p><a href="../assets/models/loeffel/loeffel.blend">Blender</a> &nbsp; <a href="../assets/models/loeffel/loeffel.glb">GLB</a> &nbsp; <a href="../assets/models/loeffel/prompt.txt">Brief</a></p></article><article data-name="lichtsaal"><a href="../assets/models/lichtsaal/preview.png"><img loading="lazy" src="../assets/models/lichtsaal/preview.png" alt="lichtsaal"></a>
+    <div><b>lichtsaal</b> <small>× 1</small></div>
+    <p><a href="../assets/models/lichtsaal/lichtsaal.blend">Blender</a> &nbsp; <a href="../assets/models/lichtsaal/lichtsaal.glb">GLB</a> &nbsp; <a href="../assets/models/lichtsaal/prompt.txt">Brief</a></p></article><article data-name="vorfuehrung"><a href="../assets/models/vorfuehrung/preview.png"><img loading="lazy" src="../assets/models/vorfuehrung/preview.png" alt="vorfuehrung"></a>
+    <div><b>vorfuehrung</b> <small>× 1</small></div>
+    <p><a href="../assets/models/vorfuehrung/vorfuehrung.blend">Blender</a> &nbsp; <a href="../assets/models/vorfuehrung/vorfuehrung.glb">GLB</a> &nbsp; <a href="../assets/models/vorfuehrung/prompt.txt">Brief</a></p></article><article data-name="kinowerk"><a href="../assets/models/kinowerk/preview.png"><img loading="lazy" src="../assets/models/kinowerk/preview.png" alt="kinowerk"></a>
+    <div><b>kinowerk</b> <small>× 1</small></div>
+    <p><a href="../assets/models/kinowerk/kinowerk.blend">Blender</a> &nbsp; <a href="../assets/models/kinowerk/kinowerk.glb">GLB</a> &nbsp; <a href="../assets/models/kinowerk/prompt.txt">Brief</a></p></article><article data-name="nachtglas"><a href="../assets/models/nachtglas/preview.png"><img loading="lazy" src="../assets/models/nachtglas/preview.png" alt="nachtglas"></a>
+    <div><b>nachtglas</b> <small>× 1</small></div>
+    <p><a href="../assets/models/nachtglas/nachtglas.blend">Blender</a> &nbsp; <a href="../assets/models/nachtglas/nachtglas.glb">GLB</a> &nbsp; <a href="../assets/models/nachtglas/prompt.txt">Brief</a></p></article><article data-name="platzwart"><a href="../assets/models/platzwart/preview.png"><img loading="lazy" src="../assets/models/platzwart/preview.png" alt="platzwart"></a>
+    <div><b>platzwart</b> <small>× 1</small></div>
+    <p><a href="../assets/models/platzwart/platzwart.blend">Blender</a> &nbsp; <a href="../assets/models/platzwart/platzwart.glb">GLB</a> &nbsp; <a href="../assets/models/platzwart/prompt.txt">Brief</a></p></article><article data-name="winterhirsch"><a href="../assets/models/winterhirsch/preview.png"><img loading="lazy" src="../assets/models/winterhirsch/preview.png" alt="winterhirsch"></a>
+    <div><b>winterhirsch</b> <small>× 1</small></div>
+    <p><a href="../assets/models/winterhirsch/winterhirsch.blend">Blender</a> &nbsp; <a href="../assets/models/winterhirsch/winterhirsch.glb">GLB</a> &nbsp; <a href="../assets/models/winterhirsch/prompt.txt">Brief</a></p></article><article data-name="samtfluegel"><a href="../assets/models/samtfluegel/preview.png"><img loading="lazy" src="../assets/models/samtfluegel/preview.png" alt="samtfluegel"></a>
+    <div><b>samtfluegel</b> <small>× 9</small></div>
+    <p><a href="../assets/models/samtfluegel/samtfluegel.blend">Blender</a> &nbsp; <a href="../assets/models/samtfluegel/samtfluegel.glb">GLB</a> &nbsp; <a href="../assets/models/samtfluegel/prompt.txt">Brief</a></p></article><article data-name="franz"><a href="../assets/models/franz/preview.png"><img loading="lazy" src="../assets/models/franz/preview.png" alt="franz"></a>
+    <div><b>franz</b> <small>× 1</small></div>
+    <p><a href="../assets/models/franz/franz.blend">Blender</a> &nbsp; <a href="../assets/models/franz/franz.glb">GLB</a> &nbsp; <a href="../assets/models/franz/prompt.txt">Brief</a></p></article><article data-name="vermittlung"><a href="../assets/models/vermittlung/preview.png"><img loading="lazy" src="../assets/models/vermittlung/preview.png" alt="vermittlung"></a>
+    <div><b>vermittlung</b> <small>× 1</small></div>
+    <p><a href="../assets/models/vermittlung/vermittlung.blend">Blender</a> &nbsp; <a href="../assets/models/vermittlung/vermittlung.glb">GLB</a> &nbsp; <a href="../assets/models/vermittlung/prompt.txt">Brief</a></p></article><article data-name="telefonistin"><a href="../assets/models/telefonistin/preview.png"><img loading="lazy" src="../assets/models/telefonistin/preview.png" alt="telefonistin"></a>
+    <div><b>telefonistin</b> <small>× 1</small></div>
+    <p><a href="../assets/models/telefonistin/telefonistin.blend">Blender</a> &nbsp; <a href="../assets/models/telefonistin/telefonistin.glb">GLB</a> &nbsp; <a href="../assets/models/telefonistin/prompt.txt">Brief</a></p></article><article data-name="aderbaum"><a href="../assets/models/aderbaum/preview.png"><img loading="lazy" src="../assets/models/aderbaum/preview.png" alt="aderbaum"></a>
+    <div><b>aderbaum</b> <small>× 1</small></div>
+    <p><a href="../assets/models/aderbaum/aderbaum.blend">Blender</a> &nbsp; <a href="../assets/models/aderbaum/aderbaum.glb">GLB</a> &nbsp; <a href="../assets/models/aderbaum/prompt.txt">Brief</a></p></article><article data-name="sortierraum"><a href="../assets/models/sortierraum/preview.png"><img loading="lazy" src="../assets/models/sortierraum/preview.png" alt="sortierraum"></a>
+    <div><b>sortierraum</b> <small>× 1</small></div>
+    <p><a href="../assets/models/sortierraum/sortierraum.blend">Blender</a> &nbsp; <a href="../assets/models/sortierraum/sortierraum.glb">GLB</a> &nbsp; <a href="../assets/models/sortierraum/prompt.txt">Brief</a></p></article><article data-name="helfer1"><a href="../assets/models/helfer1/preview.png"><img loading="lazy" src="../assets/models/helfer1/preview.png" alt="helfer1"></a>
+    <div><b>helfer1</b> <small>× 1</small></div>
+    <p><a href="../assets/models/helfer1/helfer1.blend">Blender</a> &nbsp; <a href="../assets/models/helfer1/helfer1.glb">GLB</a> &nbsp; <a href="../assets/models/helfer1/prompt.txt">Brief</a></p></article><article data-name="postwagen"><a href="../assets/models/postwagen/preview.png"><img loading="lazy" src="../assets/models/postwagen/preview.png" alt="postwagen"></a>
+    <div><b>postwagen</b> <small>× 1</small></div>
+    <p><a href="../assets/models/postwagen/postwagen.blend">Blender</a> &nbsp; <a href="../assets/models/postwagen/postwagen.glb">GLB</a> &nbsp; <a href="../assets/models/postwagen/prompt.txt">Brief</a></p></article><article data-name="wohnung12"><a href="../assets/models/wohnung12/preview.png"><img loading="lazy" src="../assets/models/wohnung12/preview.png" alt="wohnung12"></a>
+    <div><b>wohnung12</b> <small>× 1</small></div>
+    <p><a href="../assets/models/wohnung12/wohnung12.blend">Blender</a> &nbsp; <a href="../assets/models/wohnung12/wohnung12.glb">GLB</a> &nbsp; <a href="../assets/models/wohnung12/prompt.txt">Brief</a></p></article><article data-name="helfer2"><a href="../assets/models/helfer2/preview.png"><img loading="lazy" src="../assets/models/helfer2/preview.png" alt="helfer2"></a>
+    <div><b>helfer2</b> <small>× 1</small></div>
+    <p><a href="../assets/models/helfer2/helfer2.blend">Blender</a> &nbsp; <a href="../assets/models/helfer2/helfer2.glb">GLB</a> &nbsp; <a href="../assets/models/helfer2/prompt.txt">Brief</a></p></article><article data-name="stimmen"><a href="../assets/models/stimmen/preview.png"><img loading="lazy" src="../assets/models/stimmen/preview.png" alt="stimmen"></a>
+    <div><b>stimmen</b> <small>× 1</small></div>
+    <p><a href="../assets/models/stimmen/stimmen.blend">Blender</a> &nbsp; <a href="../assets/models/stimmen/stimmen.glb">GLB</a> &nbsp; <a href="../assets/models/stimmen/prompt.txt">Brief</a></p></article><article data-name="untermieter"><a href="../assets/models/untermieter/preview.png"><img loading="lazy" src="../assets/models/untermieter/preview.png" alt="untermieter"></a>
+    <div><b>untermieter</b> <small>× 1</small></div>
+    <p><a href="../assets/models/untermieter/untermieter.blend">Blender</a> &nbsp; <a href="../assets/models/untermieter/untermieter.glb">GLB</a> &nbsp; <a href="../assets/models/untermieter/prompt.txt">Brief</a></p></article><article data-name="relais"><a href="../assets/models/relais/preview.png"><img loading="lazy" src="../assets/models/relais/preview.png" alt="relais"></a>
+    <div><b>relais</b> <small>× 1</small></div>
+    <p><a href="../assets/models/relais/relais.blend">Blender</a> &nbsp; <a href="../assets/models/relais/relais.glb">GLB</a> &nbsp; <a href="../assets/models/relais/prompt.txt">Brief</a></p></article><article data-name="schneemaul"><a href="../assets/models/schneemaul/preview.png"><img loading="lazy" src="../assets/models/schneemaul/preview.png" alt="schneemaul"></a>
+    <div><b>schneemaul</b> <small>× 1</small></div>
+    <p><a href="../assets/models/schneemaul/schneemaul.blend">Blender</a> &nbsp; <a href="../assets/models/schneemaul/schneemaul.glb">GLB</a> &nbsp; <a href="../assets/models/schneemaul/prompt.txt">Brief</a></p></article></div></section></main><footer><a href="#">Back to the beginning</a> &nbsp; / &nbsp; <a href="../assets/ART-CREDITS.md">Credits and paint prompts</a></footer></html>

@@ -1,0 +1,7 @@
+Eisenberg | December 1984 | Cafe
+
+An old coffee room below two storeys of flats. Transfer the dark turquoise of tarnished copper into the woodwork. Cake stands, lace café curtains, a menu board and the dark silhouette of two chairs gather around the last few warm lamps. The canvas canopy has sagged under its snow.
+
+A modeling brief for an original 3D exterior. Wind scours the roof and collects on the sheltered ledges. Keep subdued planes of grey, muted iron and oxidized paint around the occasional lamp. The cold afternoon sun barely reaches the gaps between buildings.
+
+The 3-storey masonry envelope is 12 m square. Model in metres with a ground-centred origin and street elevation facing negative Y in Blender. Keep walls, windows and roof groups individually editable.

@@ -1,0 +1,793 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing and Story Desk · The Name on the Bell · Eisenberg</title>
+<style>:root{--paper:#f6f1e5;--ink:#192d31;--muted:#526466;--red:#944323;--link:#236157;--amber:#f7c580;--line:#d3cbb9;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--serif:Georgia,"Iowan Old Style",serif;--rail:clamp(245px,23vw,320px)}
+*{box-sizing:border-box}
+html{scroll-padding-block:26px}
+body{margin:0;font:19px/1.64 var(--serif);background:var(--paper);color:var(--ink)}
+a{color:var(--link);text-decoration-thickness:.055em;text-underline-offset:.17em}
+:focus-visible{outline:3px solid #ca8141;outline-offset:3px}
+a:hover{color:var(--red)}
+b,strong{font-weight:650}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;text-wrap:balance;letter-spacing:-.025em}
+h1{font-size:clamp(42px,5vw,73px);max-width:830px;margin:.21em 0 .42em}
+h2{font-size:clamp(29px,3.2vw,40px);border-top:1px solid var(--line);padding-top:.73em;margin:1.75em 0 .58em}
+h3{font-size:27px;margin:1.5em 0 .65em}
+aside{background:linear-gradient(156deg,#182e34 0%,#132428 85%);position:fixed;inset:0 auto 0 0;width:var(--rail);font:15px/1.47 var(--sans);overflow-y:auto;scrollbar-color:#546f70 transparent;padding:clamp(20px,2.1vw,34px)}
+aside a{text-decoration:none;color:#dde6de;display:block}
+aside a:hover,aside [aria-current]{color:var(--amber)}
+aside .book{text-wrap:balance;font:28px/1.11 var(--serif);padding-bottom:20px;border-bottom:1px solid #496065;color:#fff3da;margin:.46em 0 1.1em}
+.tag,figcaption,footer,.back,.headnav,.count,aside h2{font:650 12px/1.5 var(--sans);letter-spacing:.13em;text-transform:uppercase;color:var(--red)}
+aside .tag,aside h2{color:var(--amber);margin:0 0 10px;padding:0;border:0}
+aside nav a{display:flex;gap:12px;padding:6px 0}
+aside small{font-variant-numeric:tabular-nums;color:#98b0ae;flex:0 0 auto}
+aside hr{border:0;border-top:1px solid #496065;margin:23px 0}
+.parts a{font-size:13px;padding:5px 0;color:#bccdcc}
+.parts a[aria-current]{color:var(--amber)}
+main{margin-left:var(--rail);padding:36px clamp(26px,5vw,84px) 72px}
+article{max-width:1000px;margin:0 auto}
+.headnav{display:flex;gap:12px;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px;margin-bottom:35px}
+.headnav a{text-transform:none;letter-spacing:0;font-size:14px;font-weight:500}
+article>p,article>ol,article>ul,article>pre,article>blockquote{max-width:79ch;margin:0 0 1em}
+article>p:first-of-type{font-size:1.12em;line-height:1.5;max-width:72ch}
+article p{overflow-wrap:anywhere}
+ul,ol{padding-left:1.26em}li{padding-left:.21em;overflow-wrap:anywhere}li+li{margin-top:.62em}
+li::marker{color:var(--red)}
+.scroll{max-width:100%;overflow-x:auto;margin:1.2em 0 1.8em}
+table{font:16px/1.52 var(--sans);width:100%;border-collapse:collapse;background:#f9f5eb}
+td,th{padding:.8em .81em;vertical-align:top;border-bottom:1px solid var(--line);text-align:left}
+td:first-child{min-width:123px;font-weight:550}td:last-child{min-width:184px}
+th{font-size:.89em;color:#f5e9cc;background:#23393d}tr:nth-child(even){background:#eee8d9}
+th a{color:#fff}
+code{font: .89em/1.5 ui-monospace,"SF Mono",Menlo,monospace;background:#e8dfcc;padding:.17em .33em;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;background:#172c31;color:#f9e8c7;padding:1em 1.17em;border-left:3px solid #b98449;margin:1.5em 0}
+pre code{font-size:15px;white-space:pre-wrap;background:none;color:inherit;padding:0}
+figure{margin:1.5em 0 2.2em}
+img{display:block;width:100%;height:auto}
+figcaption{font-size:14px;font-weight:450;letter-spacing:0;color:var(--muted);text-transform:none;margin:.78em 0 0}
+figure button{font:500 14px/1.4 var(--sans);border:0;border-bottom:3px solid transparent;color:#dfe6de;background:none;padding:12px 16px;cursor:pointer}
+.gallery{background:#172b30}
+.gallery .tabs{display:flex;gap:0 4px;flex-wrap:wrap}
+.gallery [aria-pressed=true]{color:var(--amber);border-color:var(--amber)}
+.gallery button:hover{background:#344b4e}
+.gallery figcaption{padding:1em 1.3em;color:#d6e0dd;margin:0}
+.sheet{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0}
+.sheet a{background:#17272e;color:#f4e4c2;font:500 14px/1.4 var(--sans);padding-bottom:12px;text-decoration:none}
+.sheet img{aspect-ratio:10/7;object-fit:cover;margin-bottom:9px}
+.sheet span{margin:0 13px}
+.sheet a:hover span{text-decoration:underline;color:#fff}
+footer{display:flex;gap:1em;align-items:center;justify-content:space-between;border-block:1px solid var(--line);padding:18px 0;margin:50px 0 5px}
+footer a{text-transform:none;letter-spacing:0;font-size:15px;font-weight:500}
+#progress{position:fixed;top:0;left:var(--rail);height:3px;z-index:2;background:#b86938;transform-origin:left;width:calc(100% - var(--rail));transform:scaleX(0)}
+.navtoggle{display:none}
+aside summary{cursor:pointer;color:var(--amber);font-size:13px}
+aside details nav{padding-top:9px}
+@media(max-width:820px){
+:root{--rail:0px}
+body{font-size:17px}
+aside{position:static;width:100%;padding:20px 22px}aside .book{font-size:26px;padding:0;margin:5px 0 0;border:0}
+.navtoggle{display:block;border:1px solid #829997;background:none;color:#faf0d7;border-radius:2px;padding:9px;float:right;font:14px var(--sans)}
+aside .tag{font-size:11px;letter-spacing:.09em}
+main{margin:0;padding:18px 20px 38px}
+.headnav{font-size:10px;margin-bottom:22px;padding-bottom:12px}
+.headnav a{font-size:12px}
+.side{padding-top:24px}.js .side:not(.expanded){display:none}
+td,th{font-size:14px;padding:.65em}
+.sheet{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gallery button{font-size:13px;padding:9px}
+footer{flex-wrap:wrap}
+}
+@media print{aside,#progress,.tabs,.headnav,footer{display:none}main{margin:0;padding:0}body{font-size:11pt;color:#000;background:#fff}table{font-size:9pt}.scroll{overflow:visible}figure,pre,tr{break-inside:avoid}h1,h2,h3{break-after:avoid}a{color:inherit}pre code{color:#000}.gallery figcaption{color:#000}}
+.values label{display:inline-flex;gap:10px;align-items:center;font-size:15px;cursor:pointer}.values input{width:17px;height:17px;accent-color:#385d56}.values:has(input:checked) img{filter:grayscale(1)}.values .gallery{margin-top:10px}
+</style></head>
+<body id="top"><aside>
+<button class="navtoggle" type="button" aria-expanded="false" aria-controls="side">Contents</button>
+<a class="tag" href="../docs/Playing.html">Eisenberg &nbsp; / &nbsp; 1984</a>
+<a class="book" href="../docs/Playing.html">The Name on the Bell</a>
+<div id="side" class="side"><nav aria-label="Casebook"><a href="../docs/Playing.html"><small>01</small>Playing</a><a href="../research/Choice-and-consequence.html"><small>02</small>Choice and consequence</a><a href="../research/Dialogue.html"><small>03</small>Dialogue in context</a><a href="../docs/Continuity.html"><small>04</small>What the town knows</a><a aria-current="page" href="../docs/Authoring.html"><small>05</small>Writing and Story Desk</a><a href="../docs/Objects.html"><small>06</small>Objects and models</a><a href="../docs/Testing.html"><small>07</small>Testing and release</a><a href="../research/Readability-and-dread.html"><small>08</small>Reading the fight</a><a href="../docs/Night.html"><small>09</small>Before six</a></nav><hr>
+<h2>On this page</h2><nav aria-label="On this page" class="parts"><a href="#where-to-start">Where to start</a><a href="#a-ten-minute-tour-of-story-desk">A ten-minute tour of Story Desk</a><a href="#rehearse-a-public-incident">Rehearse a public incident</a><a href="#make-a-writing-change">Make a writing change</a><a href="#where-things-live">Where things live</a><a href="#first-small-scene">First small scene</a><a href="#words-and-conditions">Words and conditions</a><a href="#entrances-speech-and-instruments">Entrances, speech and instruments</a><a href="#a-check-that-can-go-wrong">A check that can go wrong</a><a href="#who-saw-it-and-what-remains">Who saw it, and what remains</a><a href="#order-of-operations">Order of operations</a><a href="#timing-the-street">Timing the street</a><a href="#physical-controls">Physical controls</a><a href="#writing-a-scare">Writing a scare</a><a href="#editing-a-floor">Editing a floor</a><a href="#notebook-and-observations">Notebook and observations</a><a href="#what-the-traveller-remembers">What the traveller remembers</a><a href="#missing-time">Missing time</a><a href="#which-parts-live-outside-the-writing">Which parts live outside the writing</a><a href="#reading-both-sides-of-a-choice">Reading both sides of a choice</a><a href="#before-calling-a-branch-complete">Before calling a branch complete</a></nav>
+<hr><details open><summary>Author tools · spoilers</summary><nav aria-label="Workshop">
+<a href="../docs/Replays.html">Compare cases ↗</a><a href="../docs/Dialogue.html">Read exchanges ↗</a><a href="../docs/Story-atlas.html">Story atlas ↗</a><a href="../docs/Story-atlas.html#time">Street clock ↗</a>
+<a href="../docs/Story-atlas.html#gaps">Inside a blackout ↗</a><a href="../research/index.html#library">Model catalogue ↗</a></nav></details></div></aside>
+<main><div id="progress"></div><article><div class="headnav"><span>Workshop &nbsp; / &nbsp; 05</span>
+<a href="Authoring.md">Markdown source ↗</a></div>
+<h1 id="writing-a-case-in-eisenberg">Writing a case in Eisenberg</h1>
+<p><strong>Spoilers throughout.</strong> Start with <a href="Continuity.html">the continuity notes</a> for the people and the situation. Use this guide to change what the game does. You can play a scene, inspect a character's state, force outcomes, compare decisions and follow a lead back to its source without opening the C++ project.</p>
+<h2 id="where-to-start">Where to start</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>I want to…</th>
+<th>Open</th>
+<th>What changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Put a different witness at a scene</td>
+<td><a href="../Story%20Desk.command">Story Desk</a></td>
+<td>Use <strong>Visit</strong> to enter, then <strong>W</strong> to choose who sees and who only hears.</td>
+</tr>
+<tr>
+<td>Compare the consequences of two decisions</td>
+<td><a href="Replays.html">Case reader</a></td>
+<td>Step both runs together or separately. <strong>Reveal audit</strong> adds field differences, audience reactions and decisions made in a blackout.</td>
+</tr>
+<tr>
+<td>Compare a reply with the words that led to it</td>
+<td><a href="Dialogue.html">Dialogue in context</a></td>
+<td>Each row is taken from a replay. Compare all routes to one answer or inspect a failed roll.</td>
+</tr>
+<tr>
+<td>Trace a lead or learn why a reply exists</td>
+<td><a href="Story-atlas.html">Story atlas</a></td>
+<td>A searchable reading copy. Links work from local disk.</td>
+</tr>
+<tr>
+<td>Play a conversation, change a value, test a failure or step through a blackout</td>
+<td><a href="../Story%20Desk.command">Story Desk.command</a></td>
+<td>A private working run. Edits to the world here stay in the tool.</td>
+</tr>
+<tr>
+<td>Change the actual writing and walk through it</td>
+<td><a href="../assets/story/">Story folder</a> and <a href="../Play%20from%20Project.command">Play from Project.command</a></td>
+<td>Plain-text story files. Save the text and press <strong>F8</strong> in the project game or the desk.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The app bundle is a self-contained copy of the last build. Work in the project for live editing. Avoid editing files inside an app. Changing a signed bundle directly invalidates its signature.</p>
+<figure><a href="../Gallery/Story/Writer.png"><img loading="lazy" src="../Gallery/Story/Writer.png" alt="Story Desk with the scene list, playable page and private world state"></a><figcaption>Story Desk with the scene list, playable page and private world state</figcaption></figure>
+<h2 id="a-ten-minute-tour-of-story-desk">A ten-minute tour of Story Desk</h2>
+<ol>
+<li><strong>Open a scene.</strong> Double-click the command file on this Mac. Search for <code>marta</code>, a line of text, a field name or a source filename in the left column. Click a result. This is an inspector jump. It deliberately bypasses walking, prerequisites and timing. Use <strong>Visit</strong> for a physical entrance with its prerequisites, discoveries and greeting. <strong>Endings</strong> shows the closing pages.</li>
+<li><strong>Play.</strong> Click an option in the centre. An action such as <code>dial314</code> stands in for operating a device. The desk presents the outcome of a fight as an input. In the actual game a player's movement, observation and timing produce those inputs.</li>
+<li><strong>Read the state.</strong> Set the right column to <strong>Changed</strong>. Search for <code>promise</code> and click it. Select a value. Search for <code>town</code>, type a number in range and press Return. Try the same conversation again. <strong>Undo</strong> or <strong>Z</strong> restores the preceding snapshot, including the random sequence. Each column scrolls independently.</li>
+<li><strong>Inspect conditions.</strong> <strong>Rules</strong> includes unavailable options. Read their conditions, common effects, modifiers, success, failure, time and shock. <strong>Reach</strong> reconstructs an actual rules example just before the selected option. <strong>Miss</strong> does the same with a seed that naturally fails the roll. Click the highlighted line under <strong>Play</strong>. Undo twice to restore the original work.</li>
+<li><strong>Force a difference.</strong> The controls along the bottom of Play and Rules affect the next applicable roll. <strong>Pass</strong> uses 1, <strong>Fail</strong> uses 100. <strong>Awake</strong> prevents the next gap, <strong>Gap</strong> forces one at the next shock. <strong>Roll</strong> restores normal handling. Trial overrides are for exploration. A manual skill roll replaces a random draw, so later dice can differ.</li>
+<li><strong>Advance time.</strong> Click <strong>Clock</strong> and try <strong>+1</strong>, <strong>+5</strong> or <strong>+15</strong>. The panel lists events in application order. The colour indicates whether the condition is true <em>now</em>. If an event has already changed its own condition, the row can be inactive. Audit the changed state to see the result.</li>
+<li><strong>See a blackout.</strong> Click <strong>Phone gap</strong>. Look at the entries marked <strong>GAP</strong> in <strong>Audit</strong>. Click <strong>First branch</strong> to examine the first hidden step, or use <strong>Branch</strong> next to any later hidden selection. The desk restores the state immediately before that selection and gives control to you. Choose differently. Undo to compare. The original gap remains available in the desk's history.</li>
+<li><strong>Keep a record.</strong> <strong>Copy log</strong> copies the run, state, rolls and private steps to the clipboard. <strong>Import bookmark</strong> reads a copy of the player's latest saved state. A bookmark has no event history to recover. Editing an import never writes to the player's save.</li>
+</ol>
+<p><strong>Examples</strong> replays a named case from scratch and replaces the current desk history. <strong>Reset</strong> starts over with the current seed. Clicking the seed starts a run with a different positive 32-bit seed. Values in the world editor are intentional overrides. Editing a field directly does not replay the events that would normally lead there. Use Reach or Examples for a causal account.</p>
+<figure><a href="../Gallery/Story/Rules.png"><img loading="lazy" src="../Gallery/Story/Rules.png" alt="Rules for a call, including the conditions and the natural examples"></a><figcaption>Rules for a call, including the conditions and the natural examples</figcaption></figure>
+<h2 id="rehearse-a-public-incident">Rehearse a public incident</h2>
+<figure><a href="../Gallery/Story/DeskWitnesses.png"><img loading="lazy" src="../Gallery/Story/DeskWitnesses.png" alt="Selecting bystanders in Story Desk"></a><figcaption>Selecting bystanders in Story Desk</figcaption></figure>
+<ol>
+<li>Select the seed at the top, enter <strong>1</strong> and start. Use <strong>Visit</strong> to open <code>phone</code>. Press <strong>W</strong>. Select <strong>Markt / Driver + Falk</strong>. Set Falk to <strong>Hears</strong>. Select <strong>Set witnesses</strong>.</li>
+<li>Dial 314 in <strong>Play</strong> and choose to listen. <strong>Audit</strong> shows the source of the reaction, the immediate loss and the next greeting for each witness. Enter <code>pending</code> or <code>saw_</code> in the state filter.</li>
+<li>In the left column use <strong>Visit</strong> to approach <code>driver</code>. He saw the accident. Ask what he saw, ask him to warn reception, then visit <code>bell</code>. Advance the clock twice by one minute, revisiting the desk after each minute. The second time, the clerk should have the driver's message. Use <strong>Visit</strong> on <code>porter</code> to see the difference between a shout round a corner and a view of the glass.</li>
+<li>Repeat at seed <strong>18</strong> and then seed <strong>33</strong>. Try clearing the audience. See which facts follow the contact and which depend on the presence of another person. In <strong>All</strong> you can jump straight to the text without replaying a visit. A jump deliberately skips the visit rules.</li>
+<li>For multiple objects, choose a telephone or box index in W. Visit the same object and then change the index to visit another one. For unnamed people the passerby number selects the same individual when you next visit <code>locals</code>. Stage the audience anew at each visit.</li>
+</ol>
+<p>These controls stage hypothetical positions and put observers within the radius. The town calculates its own audience from the actor positions before the action consumes time. It checks the room, sightline and distance. An absent actor cannot arrive merely because the clock advanced. Characters can move while an image or conversation is on screen only as part of the staged reaction or their scheduled route. The traveller stays put.</p>
+<p><a href="Replays.html">Compare two calls</a> · <a href="Story-atlas.html#witnesses">Inspect witness rules</a> · <a href="Story-atlas.html#discoveries">Inspect discoveries</a></p>
+<h2 id="make-a-writing-change">Make a writing change</h2>
+<p>Click <strong>Open</strong> and the source reference above a scene. On Mac this opens the corresponding plain text file. On other builds the path can be copied. Search for the identifier on the <code>scene</code> line. Keep the identifier and change the words after the vertical bar. Save as plain text and press <strong>F8</strong>.</p>
+<p>The loader checks a complete replacement before adopting it. A typo should leave the previous valid story running and report the filename and line. Fix it and press <strong>F8</strong> again. Compatible edits to text, links, conditions and effects can keep the current run. A schema change such as adding a new field normally requires a fresh launch of the project game. The desk resets when snapshots are incompatible. The editable game has a separate <strong>F5</strong> for graphics.</p>
+<p>The atlas is generated. A text edit there will disappear on the next rebuild. After editing a story, run the following from the project directory.</p>
+<pre><code class="language-sh">make validate-story
+make atlas
+make test-story
+make test-play test-desk
+</code></pre>
+<p>The <a href="Testing.html">test guide</a> explains what each check establishes, how to author a replay, and how to publish a verified app. Keep source and generated examples together.</p>
+<h2 id="where-things-live">Where things live</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../assets/story/00_town.story">00_town</a></td>
+<td>Title, thresholds, field dictionary, clocks, schedules, notebook lines, wake descriptions and place declarations</td>
+</tr>
+<tr>
+<td><a href="../assets/story/05_conversation.story">05_conversation</a></td>
+<td>What was established in conversation, which introductions have happened and what can support an identification</td>
+</tr>
+<tr>
+<td><a href="../assets/story/08_response.story">08_response</a></td>
+<td>New fields, remembered observations, postal receipts, injury timers and the specific object involved in a contact</td>
+</tr>
+<tr>
+<td><a href="../assets/story/10_paper.story">10_paper</a></td>
+<td>Papers, objects, hotel, notices, district post and unnamed passersby</td>
+</tr>
+<tr>
+<td><a href="../assets/story/12_street_windows.story">12_street_windows</a></td>
+<td>Cafe, pharmacy, radio demonstration, photo order and original versus duplicate evidence</td>
+</tr>
+<tr>
+<td><a href="../assets/story/20_people.story">20_people</a></td>
+<td>Driver, clerk, Marta, Emil, the competition and the history of the telescope</td>
+</tr>
+<tr>
+<td><a href="../assets/story/30_watch.story">30_watch</a></td>
+<td>Falk, observation, challenge, combat outcomes and Gerda</td>
+</tr>
+<tr>
+<td><a href="../assets/story/40_lines.story">40_lines</a></td>
+<td>Local calls, the operator, cabinet, test pad and private door</td>
+</tr>
+<tr>
+<td><a href="../assets/story/50_distance.story">50_distance</a></td>
+<td>Telescope, encounters across the telephone circuit, observations, evidence and comparisons</td>
+</tr>
+<tr>
+<td><a href="../assets/story/60_meet.story">60_meet</a></td>
+<td>Liese, custody of evidence, the tenant and the people at the windows</td>
+</tr>
+<tr>
+<td><a href="../assets/story/70_night.story">70_night</a></td>
+<td>Apparitions, the deadline, containment rules and the auditorium</td>
+</tr>
+<tr>
+<td><a href="../assets/story/71_reels.story">71_reels</a></td>
+<td>Projector, isolator, spare print and shared outcome paragraphs</td>
+</tr>
+<tr>
+<td><a href="../assets/story/72_exchange.story">72_exchange</a></td>
+<td>Sorting room, loading hatch, courier, van, telephone exchange and operative circuits</td>
+</tr>
+<tr>
+<td><a href="../assets/story/73_upstairs.story">73_upstairs</a></td>
+<td>Franz, the service key, landing, rug, record case and darkroom</td>
+</tr>
+<tr>
+<td><a href="../assets/story/74_pass.story">74_pass</a></td>
+<td>Upper relay, moving snow and the living aisle</td>
+</tr>
+<tr>
+<td><a href="../assets/story/80_incidents.story">80_incidents</a></td>
+<td>Immediate contact, cost, radius, recovery and personal impression</td>
+</tr>
+<tr>
+<td><a href="../assets/story/81_witnesses.story">81_witnesses</a></td>
+<td>Local speech, physical response, subsequent greetings and bystander accounts</td>
+</tr>
+<tr>
+<td><a href="../assets/story/82_after_call.story">82_after_call</a></td>
+<td>Revisiting an instrument, handling the filament, requesting help and asking permission</td>
+</tr>
+<tr>
+<td><a href="../assets/story/83_observations.story">83_observations</a></td>
+<td>Facts gained from reading a page and short reflections</td>
+</tr>
+<tr>
+<td><a href="../assets/story/84_the_appointment.story">84_the_appointment</a></td>
+<td>Meetings, the ear injury, the brass rule and an appointment made in missing time</td>
+</tr>
+<tr>
+<td><a href="../assets/story/85_street.story">85_street</a></td>
+<td>Public weather, warning, shelter and the cost of losing one's voice</td>
+</tr>
+<tr>
+<td><a href="../assets/story/86_notes.story">86_notes</a></td>
+<td>Entries visible on <strong>J</strong>, <strong>F</strong></td>
+</tr>
+<tr>
+<td><a href="../assets/story/87_confidence.story">87_confidence</a></td>
+<td>Disclosing a confidence, taking responsibility and trying to keep a name out of print</td>
+</tr>
+<tr>
+<td><a href="../assets/story/90_evening.story">90_evening</a></td>
+<td>Portable actions, the stag and the main departures</td>
+</tr>
+<tr>
+<td><a href="../assets/story/95_aftermath.story">95_aftermath</a></td>
+<td>Five other departures caused by earlier decisions</td>
+</tr>
+<tr>
+<td><a href="../assets/story/96_six.story">96_six</a></td>
+<td>What each location becomes after a failed deadline</td>
+</tr>
+<tr>
+<td><a href="../assets/story/rehearsals.txt">rehearsals.txt</a></td>
+<td>Standalone test entries with starting seeds, expected scenes and instructions</td>
+</tr>
+<tr>
+<td><a href="../assets/story/cases.txt">cases.txt</a></td>
+<td>Hand-written, seeded examples with assertions</td>
+</tr>
+<tr>
+<td><a href="Routes.txt">Routes.txt</a></td>
+<td>Generated examples for individual outcomes. Rebuild with <code>make atlas</code>.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The reader loads all files ending in <code>.story</code> in sorted order. Field declarations are collected first. A scene or option must begin in the file that contains its body. A line starting with <code>#</code> is a private comment. Use lower-case letters, digits and underscores in identifiers, at most 48 characters. Text after a vertical bar uses printable ASCII for the game's two font atlases. Use straight quotes. Do not put an extra vertical bar in ordinary dialogue.</p>
+<h2 id="first-small-scene">First small scene</h2>
+<p>The following is a worked example, outside the shipped case. Put the field with the other fields. Insert the choice in the existing <code>driver</code> scene, below its text and before the next <code>scene</code>. Give the response its own scene heading in the same file. The driver is still at the same physical interaction point.</p>
+<pre><code class="language-text">field lent_pencil no no,yes | Lent the driver a pencil
+
+choice pencil sums | &quot;Use my pencil. I'll wait.&quot;
+  if lent_pencil=no driver!=closed
+  time 2
+  set lent_pencil=yes
+  set_if change=returned | driver=open
+
+scene sums driver | Driver
+text | He adds the column twice and gives the pencil back.
+when change=returned | &quot;Right down to the last mark. There's a first.&quot;
+</code></pre>
+<p>A possible follow-up line in the first part of the existing driver scene is <code>when lent_pencil=yes | He has worked a graphite stain into his thumb.</code> No abstract reward is needed. Test at least the states where the coin has been returned, is still in the street and has been spent. Check whether the owner of the pencil can plausibly lend it. Here the traveller already makes marks on his ticket.</p>
+<h2 id="words-and-conditions">Words and conditions</h2>
+<p>A field has an identifier, starting value, allowed range or comma-separated alternatives, then a label for humans. Numbers clamp to the declared range when increased or decreased. A direct assignment must already fit. A skill uses a numeric range inside 0–100.</p>
+<pre><code class="language-text">field frost 36 0..100 | Cold
+field wire bridged bridged,private,public | Effective connection
+skill hands 55 0..100 | Dexterity
+</code></pre>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Expression</th>
+<th>Read it as</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>if log=yes note=none reporter!=refused</code></td>
+<td>All three conditions must hold.</td>
+</tr>
+<tr>
+<td><code>if target=door or target=post</code></td>
+<td>Either group suffices.</td>
+</tr>
+<tr>
+<td><code>if town&gt;=2 fight=none or witness=waiting fight=none</code></td>
+<td>Repeat shared requirements in every group. There are no parentheses.</td>
+</tr>
+<tr>
+<td><code>set coins-=1 frost+=3 paper=yes</code></td>
+<td>Subtract one, add three, set the named value.</td>
+</tr>
+<tr>
+<td><code>set_if promise=private \| promise=broken town-=2</code></td>
+<td>Apply these changes only if the promise was private on entry to the decision.</td>
+</tr>
+<tr>
+<td><code>when wire=private \| The line is perfectly clear.</code></td>
+<td>Append a sentence if the condition holds.</td>
+</tr>
+<tr>
+<td><code>always</code></td>
+<td>Explicitly unconditional in a condition slot.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Use <code>=</code>, <code>!=</code>, <code>&lt;</code>, <code>&gt;</code>, <code>&lt;=</code> and <code>&gt;=</code> without surrounding spaces. Ordered comparisons require numbers. Keep all conditions on one <code>if</code> line. Write the effects of a single outcome together and avoid assigning one field in two overlapping clauses. The validator catches repeated changes within one list and collisions between common and pass or miss effects. For physical inputs the reader also checks the declared domains for impossible and overlapping availability conditions, including states reached by editing the world directly. It cannot prove that arbitrary conditional effects never overlap.</p>
+<h2 id="entrances-speech-and-instruments">Entrances, speech and instruments</h2>
+<pre><code class="language-text">place phone 0 | Telephone | The receiver swings against the glass.
+scene phone phone | Public telephone
+text | Local calls free. Dial all three digits.
+use dial0 trunk outside | Dial zero during the interruption
+  if line=lost
+
+scene outside phone | Operator
+text | &quot;I can still get you anywhere in Eisenberg.&quot;
+go number_request | &quot;Could you look up a local number for me?&quot;
+</code></pre>
+<p>This excerpt illustrates the layout. The existing file contains the rest of the destinations.</p>
+<ul>
+<li><strong>place</strong> associates an interaction with a portrait, neutral name and a detail on waking. Portrait 0 has no face. Slots 1–6 come from the painted resident sheet. Slots 7–9 are the three visitor renders. Slots 10–13 show Franz, the operator, the district courier and the woman at No. 12 respectively. A place needs a non-ending entry scene with the same identifier. An optional <code>gate</code> restricts when that entrance is available.</li>
+<li><strong>scene</strong> declares a page and its physical owner. <strong>text</strong> always appears. <strong>when</strong> appears conditionally. Put all prose above the options and include at least one unconditional line. A page can simply close.</li>
+<li><strong>go</strong> opens a topic at the same place. It accepts an availability condition. It has no cost, rolls or side effects. Its destination doubles as its option ID.</li>
+<li><strong>choice</strong> declares an option ID, destination and text. An ID must be unique within the current scene. Use it for things the traveller says or does in the exchange.</li>
+<li><strong>use</strong> adds a control name before the option ID. The desk exposes these as test inputs. Only operating the corresponding object can issue the input in the game. Keep alternatives on a shared control mutually exclusive.</li>
+<li><strong>here</strong> can own a page that works in more than one conversation, such as the voices reached from a booth or a test handset. <strong>return</strong> as a destination means the current place's entry page. The compiler follows every path including misses and shared pages. A branch that crosses a physical boundary is rejected.</li>
+<li><strong>ending</strong> is a terminal page. It accepts conditional prose and no options. Point a physical commitment at it. The game asks for confirmation and the blackout resolver excludes that option.</li>
+</ul>
+<p>There is no mandatory first conversation. Every place has to make sense as the first place visited. Moving the traveller belongs to the street controls, the hotel's entrance and the explicit bookmark and restart functions. Use a schedule to bring a person outside. Never route a telephone conversation straight to a street scene.</p>
+<h2 id="a-check-that-can-go-wrong">A check that can go wrong</h2>
+<p>This is the working carbon-copy action from the cabinet.</p>
+<pre><code class="language-text">use trace copy_log service_slip | Remove the lower carbon
+  if log=no evidence=none
+  check hands
+  bonus 20 operator=trust
+  bonus -18 frost&gt;=65
+  time 3
+  set log=yes device=found number=yes
+  pass stain=ink hands+=4
+  fail contact alarm=yes alert+=2 stain=cut
+</code></pre>
+<p>With ordinary hands the chance is 55%. Cold can take it to 37%. A helpful operator can make it 75% or 57%. A roll of exactly 55 succeeds against 55. Passing improves the skill. Both results take three minutes and yield the document. A miss sounds the alarm and puts the visitor's associates on their guard. Picking up the carbon again is unavailable. The <code>evidence</code> condition matters after mailing, when the player no longer carries the paper.</p>
+<p>A check needs a fail destination even if that destination is the same page. Effects on <code>pass</code> and <code>fail</code> are applied separately. All matching modifiers stack. The chance shown to the player is the final target clamped to 1–99. Observation, Dexterity, Persuasion and Insight are visible skills. The <code>listen</code> skill labelled Insight differs from <code>insight</code>, the private rule for grasping an anomaly. The latter is never rolled as an ordinary skill.</p>
+<h2 id="who-saw-it-and-what-remains">Who saw it, and what remains</h2>
+<p>Think of the incident, the person's observation and the later conversation as three separate things. These lines illustrate the syntax. Edit the existing records in place if you want to try them.</p>
+<pre><code class="language-text">field impression none none,noise,listener,knife | Last clear impression
+field saw_driver none @impression | Driver's last direct observation
+field pending_driver no no,yes | Driver has not had an answer yet
+impact listener 13 3 | The receiver opens against your ear. | Your hand is pressed to the cut. | I felt the earpiece move.
+respond listener driver approach | Get clear of the glass!
+respond listener porter recoil | Don't pick it up!
+respond noise any turn | What's going on over there?
+greet driver driver_glass pending_driver=yes saw_driver=listener
+witness noise heard_noise
+revisit phone phone_return booth_id booth_fault=yes
+recover gap_source=listener covered_by=driver | There is a blue D on the cloth.
+reflect impression=listener mark_seen=yes | Three little pits on the inside of the pane.
+learn seen_marks always | mark_seen
+memo mark_seen=yes | Glass | Three marks at the same height, inside the pane.
+</code></pre>
+<ul>
+<li><code>@impression</code> in a <strong>field declaration</strong> borrows the allowed values from the earlier list. It does not copy the live value. The actual list in the book covers every impact. The loader checks the shared vocabulary.</li>
+<li><code>impact</code> names the contact, the maximum witness distance in world metres and a fixed loss for actions without their own shock roll. The three text cells give the last conscious instant, the first sensation on waking and a private observation. Use <code>incident knife</code> inside a choice to stage an event without a painting. A rising illustration supplies its own incident ID.</li>
+<li><code>respond</code> chooses a role and movement. <code>approach</code> sends the closest eligible helper towards the player. <code>recoil</code> backs away on clear ground. <code>turn</code> faces the event. The fallback role is <code>any</code>. Only the noise reaction is available through an obstruction. Stationary staff can turn or recoil at their workstations. Street speech is brief and dependent on the camera.</li>
+<li><code>greet</code> takes priority in file order when a person is addressed. Match the role's pending flag and observation. The first reply acknowledges the interruption. Escaping keeps it available. <code>witness</code> gives other witnesses to that incident a shared page with the place <code>here</code>. <code>revisit</code> also tests the object's index. The rules reject a reply that would move the traveller.</li>
+<li>A named role remembers its latest local incident. Unnamed walkers have separate slots. Use additional durable fields for commitments, reports, lasting injuries, earlier testimony and the disposition of evidence. A newer incident can supersede a pending greeting. It cannot erase an independent fact such as the driver's offer or a posted statement.</li>
+<li><code>recover</code> adds the first matching piece of present evidence after a gap. <code>reflect</code> can replace the notebook's short impression. <code>memo</code> contributes a heading and a few lines to field notes. Keep each entry short enough to fit on one side of the spread.</li>
+<li><code>learn</code> sets one or more yes/no facts when the character reads the named page. Every condition on that page sees the same starting state. A hidden choice, a mere inspector jump or a physical shortcut past a page cannot teach its text. Use <code>remember</code> inside a particular option for information gained only via that approach.</li>
+<li><code>weather</code> takes a sky phase, the role or <code>any</code>, and a short comment. It is a public observation. It grants no knowledge of a private scene.</li>
+</ul>
+<p>Keep the social consequence close to its source. The driver's promise sets a two-minute timer, the timer carries the report to the desk, and the desk can notify the exchange. The office hears that there was an injury. Its greetings must never quote the private recording on that basis alone.</p>
+<h2 id="order-of-operations">Order of operations</h2>
+<ol>
+<li>Check availability without drawing a die. For a skill, compute its target and resolve it. Decide which <code>set_if</code> conditions hold against the original state.</li>
+<li>In the town, sample the audience at the interaction point. Charge the action's minutes. At each minute boundary, advance the case clock, reduce each positive timer by one and evaluate events from top to bottom. An event can affect an event farther down the file on the same pass.</li>
+<li>Apply the unconditional effects, the selected conditional effects, and the appropriate success or failure effects. Run the events once more at zero elapsed time so that actions can have immediate responses. Limit the current reserve to its recovery ceiling.</li>
+<li>Resolve any incident and register what nearby people could see or hear. If this action includes a shock, resolve it. The destination is selected from the actual roll. A gap begins at this resulting scene, even on a failed check.</li>
+<li>Apply any explicit <code>remember</code> facts if the resulting scene is seen consciously. With no gap, render the new scene from the resulting state. After a gap, discard the visible check result and the private page. Use the impact's waking line and first matching recovery detail, falling back to the physical place and a trace for older cases. New memories require a conscious reading. No intermediate text is copied into the player's notebook.</li>
+</ol>
+<p>An event is a rule checked repeatedly. Include a guard that turns itself off when appropriate. For instance, <code>event trunk minute&gt;=108 line=lost | line=live</code> fires once. An unconditional increment will run on every event pass, including zero-cost decisions. Do not use this for a one-time reaction.</p>
+<p>A timed action can include <code>hold pickup intercept</code> to keep the reel in the traveller's hands for the duration of the action. Only the named rules pause. The clock and the final deadline run as usual. On completion the events run again against the new state. The reader rejects unknown events, holds on untimed or final actions and any attempt to defer a rule that writes the clock, outside line or fate.</p>
+<h2 id="timing-the-street">Timing the street</h2>
+<figure><a href="../Gallery/Story/Clock.png"><img loading="lazy" src="../Gallery/Story/Clock.png" alt="The Clock tab with schedule conditions and state changes"></a><figcaption>The Clock tab with schedule conditions and state changes</figcaption></figure>
+<p>The clock starts at 16:12. Five real seconds of unpaused street time add one case minute. Thirty metres of movement also add one case minute. Fractions are carried forward in the bookmark. Time advances while standing in the game world. Reading, the map, help and the active knife contest pause street time. Actions can still have explicit minute costs. Street waiting outdoors adds two points of cold per minute. Waiting inside removes two. A scripted cost such as waiting by a fire applies its own written warmth changes.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Offset</th>
+<th>Time</th>
+<th>Decision to test</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0–6</td>
+<td>16:12–16:18</td>
+<td>Falk leaves earlier if alerted or shadowed. His outward leg takes seven minutes. He pauses at the door for three and walks back for eight.</td>
+</tr>
+<tr>
+<td>12</td>
+<td>16:24</td>
+<td>The cinema opens. The public test disturbs the falling snow. Knocking can admit you to a preview earlier.</td>
+</tr>
+<tr>
+<td>40</td>
+<td>16:52</td>
+<td>The shadow reaches the ridge. The stag can enter Markt while the second splice holds. At attention 3 or higher, the tenant can leave early.</td>
+</tr>
+<tr>
+<td>63</td>
+<td>17:15</td>
+<td>The usual walk starts from the flat or private door. It takes nine minutes. An earlier summons can bring him to his own door.</td>
+</tr>
+<tr>
+<td>68</td>
+<td>17:20</td>
+<td>The post office collects the spare if it is still on the bench. A filed hold sends it into the safe.</td>
+</tr>
+<tr>
+<td>80</td>
+<td>17:32</td>
+<td>An alerted tenant can disappear from his stop by the post office.</td>
+</tr>
+<tr>
+<td>88</td>
+<td>17:40</td>
+<td>Last collection. Mailing requires an earlier start.</td>
+</tr>
+<tr>
+<td>100</td>
+<td>17:52</td>
+<td>The unchallenged tenant leaves the post office on a quiet day.</td>
+</tr>
+<tr>
+<td>108</td>
+<td>18:00</td>
+<td>The district trunk comes back. A burnt board still blocks the local end. The fate of the valley is settled before the final action takes effect.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The <a href="Story-atlas.html#deadline">deadline inspector</a> lets you change seven conditions. Every combination is resolved by the native rules before the page is generated. Try <strong>Lost voices</strong> and then <strong>Voices back</strong>. A cost can be repaired while the case is still running. The 18:00 cutoff takes priority even if a local shock also occurs on that minute.</p>
+<p>Try the <a href="Story-atlas.html#time">interactive clock</a>. Each sample was produced by the native resolver at build time. Use the desk for different combinations. Minute 108 is the end of this episode's displayed clock. The current version has no second evening.</p>
+<p><code>timer trip</code> declares a positive countdown that the clock reduces automatically. A timer must be numeric with a zero floor. <code>lot key</code> is available to start an enumerated field at a seeded random value. The current case uses fixed starting facts. Adding a lot consumes a draw and changes later seeded outcomes. Recheck the examples before adopting one.</p>
+<h2 id="physical-controls">Physical controls</h2>
+<p>The left column here gives the internal input names used by <strong>use</strong>. The right column is how they are actually produced. Add another conditional use of an existing input by editing the script. A wholly new gesture, animated apparatus or physical place needs its own game-side input and a corresponding test.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Input</th>
+<th>Comes from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>f</code>, <code>wait</code>, <code>post</code>, <code>finish</code></td>
+<td>F at an object, W on a bench, P at the postbox or N at an exit. A final action goes through confirmation.</td>
+</tr>
+<tr>
+<td><code>collect</code>, <code>knife</code>, <code>build</code>, <code>drink</code></td>
+<td>C near the loose coin or dropped knife, B held for 1.2 seconds with supplies and clearance, T with a full flask outdoors</td>
+</tr>
+<tr>
+<td><code>tail</code>, <code>see</code>, <code>close</code>, <code>study</code></td>
+<td>Q for about 1.5 seconds within sight at a distance of 2.8–13 metres, or getting too close while watching an active trail</td>
+</tr>
+<tr>
+<td><code>listen</code></td>
+<td>Hold L for two seconds in an exchange offering time together</td>
+</tr>
+<tr>
+<td><code>copy314</code>, <code>copy315</code> and similar</td>
+<td>Select a directory row by name or digits and press F.</td>
+</tr>
+<tr>
+<td><code>dial0</code>, <code>dial119</code>, <code>dial314</code> and similar</td>
+<td>Telephone numbers entered at a booth, including all twelve directory entries.</td>
+</tr>
+<tr>
+<td><code>copy</code>, <code>signal</code>, <code>miss</code></td>
+<td>F at the bell panel, entering 2 1 2 or another three presses</td>
+</tr>
+<tr>
+<td><code>bridge</code>, <code>isolate</code>, <code>publish</code>, <code>trace</code>, <code>monitor</code></td>
+<td>Selected sockets, C for the carbon, hold T for the test key</td>
+</tr>
+<tr>
+<td><code>cinema</code>, <code>clock</code>, <code>pass</code>, <code>shutter</code></td>
+<td>Adjust the scales and press E at the telescope. Space closes the shutter. At the moving edge, hold the sharp image for 3.25 seconds.</td>
+</tr>
+<tr>
+<td><code>release</code>, <code>replace</code></td>
+<td>R with the telescope key or the removed eyepiece</td>
+</tr>
+<tr>
+<td><code>freeze</code>, <code>toss</code>, <code>charge</code></td>
+<td>Wait for the stag, throw spoons with G or keep moving until it strikes</td>
+</tr>
+<tr>
+<td><code>align</code> on the side pane</td>
+<td>A / D move the pencil, E or a click marks a pit. All three required.</td>
+</tr>
+<tr>
+<td><code>reverse</code> on the radio shop window</td>
+<td>A or Left steps back. D, Right or F moves forwards.</td>
+</tr>
+<tr>
+<td><code>light</code>, <code>shade</code>, <code>tear</code>, <code>fold</code>, <code>abandon</code></td>
+<td>Move a check with A, D or drag. Hold Space or right mouse to shade one. X tears a corner, E keeps a check and Q leaves both.</td>
+</tr>
+<tr>
+<td><code>flutter</code>, <code>trigger</code></td>
+<td>Run into the swarm or approach the moving cornice</td>
+</tr>
+<tr>
+<td><code>seam</code>, <code>bite</code></td>
+<td>Cut on a safe white join or on the wrong frame. A / D winds, S holds the brake, B latches it and X cuts.</td>
+</tr>
+<tr>
+<td><code>unpatch</code>, <code>short</code></td>
+<td>Correct or incorrect end of the live cord. Select with 1–6, trace with L and pull with E.</td>
+</tr>
+<tr>
+<td><code>turn</code>, <code>skip</code></td>
+<td>Return the wax original to the aligned socket or miss a guide. Arrows, click and E.</td>
+</tr>
+<tr>
+<td><code>step</code>, <code>stumble</code></td>
+<td>Stand still in the next pressure ring or sprint across it.</td>
+</tr>
+<tr>
+<td><code>expose</code>, <code>spoil</code></td>
+<td>Lift the paper inside or outside the guide. Use F, E, or the on-screen button. T sets the timer.</td>
+</tr>
+<tr>
+<td><code>g</code>, <code>p</code></td>
+<td>Additional object actions. Available with the object open.</td>
+</tr>
+<tr>
+<td><code>pair18</code>, <code>pair24</code>, <code>pair36</code>, <code>pair57</code></td>
+<td>Two known notebook cards, sorted by number before choosing the matching rule</td>
+</tr>
+<tr>
+<td><code>win</code>, <code>lose</code>, <code>flee</code>, <code>ally</code></td>
+<td>The timing contest returns one of four outcomes to the scene called <code>blade</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The bus doors, lobby wireless and bench pose have existing physical controls. The two switch states also live in <code>doors</code> and <code>radio</code>. The desk models those switches in tests with <code>@bus!</code> and <code>@radio!</code>. A jump to a field action is for inspection. For example, choosing <code>collect</code> in the desk cannot verify the actual distance to the coin. Run the walking test.</p>
+<h3 id="adding-a-telephone-subscriber">Adding a telephone subscriber</h3>
+<p>Edit the directory in <a href="../assets/story/10_paper.story">10_paper.story</a>. A row is the three-digit number, name, location and installation date. Keep the public order alphabetical. The directory lays out twelve rows to a spread. Page Up and Page Down visit further spreads if you add more.</p>
+<pre><code class="language-text">listing 315 | Brand, E. | Markt 12, I | 02 Dec
+</code></pre>
+<p>Add a matching <code>use copy315</code> to the <code>hall</code> scene, and <code>use dial315</code> to <code>phone</code> in <a href="../assets/story/40_lines.story">40_lines.story</a>. The number in the control must match the listing. The reader rejects a listed number without both interactions. The copy action writes the latest number into <code>entry</code>. For a new number add it to the alternatives on <code>field entry</code>, supply a matching pocket line, and include the new response. Make a test for calling before the player knows anybody. The telephone allows a guessed number. The hall gives no particular name priority on opening.</p>
+<figure><a href="../Gallery/Story/Directory.png"><img loading="lazy" src="../Gallery/Story/Directory.png" alt="The telephone sheet before a row has been selected"></a><figcaption>The telephone sheet before a row has been selected</figcaption></figure>
+<h2 id="writing-a-scare">Writing a scare</h2>
+<p>Open <a href="Story-atlas.html#night">Apparitions and their triggers</a> or use <strong>Clock</strong> in Story Desk to see current conditions. This declaration is in the shipped case.</p>
+<pre><code class="language-text">haunt guest snap visitor!=absent | A guest in linen
+</code></pre>
+<p>The first word after <code>haunt</code> selects an existing painting and sound. The loader rejects unregistered names. The next word is <code>snap</code> for one hard cut, <code>loom</code> for a softer arrival or <code>doom</code> for the end of the valley. The remaining words are an ordinary condition. The text after the bar is the neutral title seen in author tools. Change the condition or style in a text editor and press <strong>F8</strong>. There is one declaration per picture.</p>
+<p>A picture fires when the predicate changes from false to true. The resolver compares the state at the beginning of the action and the state after its costs, event rules and any blackout. There is no reaction to an intervening private step. On coincident changes the last rising condition wins, with priority for a <code>doom</code> declaration. Displaying the painting itself spends no minutes and draws no random numbers. A painting stays until acknowledged. F3 softens the presentation. The incident can have a cost even without an explicit percentile shock.</p>
+<p>To have a lasting consequence, give the triggering action a persistent effect. For the hotel glass, <code>visitor=waiting</code> both satisfies the trigger and changes the mirror model. Leaving a sheet over it or rescuing the projectionist ends the physical display, but the condition stays true. This prevents the same scare from firing on every visit. An ordinary <code>shock</code> on an action controls potential memory loss separately. Use <code>remember</code> for hearing something that can be missed. Compare <a href="Story-atlas.html#case-Missed_warning">Missed warning</a> with <a href="Story-atlas.html#case-Back_to_listen">Back to listen</a>.</p>
+<p>To add a shared consequence to all end pages, use <code>coda</code>, a condition, one vertical bar and a sentence. All matching lines follow the local ending in file order. <a href="Story-atlas.html#ending-lines">The ending inspector</a> lists them all. Inspect the finished page at the minimum window size and check for contradictions between its local and shared lines.</p>
+<h3 id="what-a-place-looks-like-after-six">What a place looks like after six</h3>
+<p>Use <code>ruin</code> followed by an existing place ID, a vertical bar and the final observation. These records follow the corresponding scene definitions in file order. The <a href="../assets/story/96_six.story">aftermath file</a> contains one for every entry point. A lost valley replaces ordinary entry text and closes the everyday interactions. Use <code>ruin_if place condition | Text</code> after the default observation for a more specific result, such as a telescope with its eyepiece removed. The first matching exception wins. The ending control remains available. Triggering that state during a conversation returns the player to the observation at their own location. There is no automatic trip back to the bus.</p>
+<p>In Story Desk, try <a href="Story-atlas.html#case-At_the_stroke">the last hour</a>, undo the final step, then jump to the <a href="Story-atlas.html#s-phone">telephone</a> or <a href="Story-atlas.html#s-screen">screen</a>. Compare the same place after a successful containment. The observation, source and closed options are visible in Rules.</p>
+<h2 id="editing-a-floor">Editing a floor</h2>
+<p>The model placements in <a href="../assets/scenes/town.txt">town.txt</a> and the interaction data in <a href="../assets/scenes/rooms.txt">rooms.txt</a> load together. Use <strong>F5</strong> after changes. Coordinates are metres in each floor's own space. X and Z are the walking plane. Y is height. Rooms use the street's screen axes. The floor plan in <strong>K</strong> comes from these same values.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Record</th>
+<th>Coordinates in order</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>room</code></td>
+<td>role, width, depth, entry X, entry Z</td>
+<td>Begin an independent floor. Four boundary walls are implicit.</td>
+</tr>
+<tr>
+<td><code>back</code></td>
+<td>X, Z</td>
+<td>Where to stand on return from a connected floor or an outside service entrance</td>
+</tr>
+<tr>
+<td><code>wall</code></td>
+<td>X, Z, full width, full depth</td>
+<td>Collision for a fixture or internal partition</td>
+</tr>
+<tr>
+<td><code>lock</code></td>
+<td>X, Z, full width, full depth</td>
+<td>The closed panel in the flat. The bathroom state removes its obstruction.</td>
+</tr>
+<tr>
+<td><code>site</code></td>
+<td>place identifier, X, Y, Z</td>
+<td>A local use or inspection point. <code>exit</code>, <code>exchange_door</code> and <code>service_return</code> are thresholds.</td>
+</tr>
+<tr>
+<td><code>light</code></td>
+<td>X, Y, Z, throw</td>
+<td>Position and reach of the practical light</td>
+</tr>
+<tr>
+<td><code>trace</code></td>
+<td>X, Z</td>
+<td>Ordered stops on the floor animal. Align all three with the authored heel and toe shapes.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Check every door from both sides. A story gate can hide a point until the object exists. The data reader validates extents, spawn clearance and exit presence. Geometry, input priorities and visibility still need a walk. The <a href="../tests/night_walk.h">native night walk</a> exercises the new fixtures, animated contacts, doors and mid-action saves.</p>
+<h2 id="notebook-and-observations">Notebook and observations</h2>
+<p><code>letter</code>, <code>pocket</code> and <code>sense</code> collect matching lines in file order. The first matching <code>lead</code> supplies the hint at the foot of the left page. Put the most specific one first. Write <code>lead always</code> last. The first matching <code>trace</code> supplies a present-tense detail on waking. An observation must have an ordinary source available to the player.</p>
+<pre><code class="language-text">card 3 link_wire log=yes | Test sheet | Forty local lines feed a single subscriber, 314.
+card 6 link_wire namecheck=yes | Subscriber | The directory gives 314 to K. Seidel.
+</code></pre>
+<p>A card has a number from 1 to 8, a yes/no field indicating a successful link, a discovery condition, a short heading and a sentence. In the <code>notes</code> scene, the corresponding option has its own gate so an invalid or previously used pair cannot change state.</p>
+<pre><code class="language-text">use pair36 pair thread_wire | The test slip and the directory share an extension
+  if log=yes namecheck=yes link_wire=no
+  set link_wire=yes notice+=5
+</code></pre>
+<p>Test the two acquisition orders. Before discovery there must be no card title, tooltip or selectable rectangle. After one document changes hands, consider carefully whether the character should still have access to that observation. The current evidence rule requires possession of the test sheet to compare it, but retains a connection already made.</p>
+<p><a href="Story-atlas.html#clues">All notebook and wake conditions</a> · <a href="../Gallery/Story/Compare.png">See the actual board</a></p>
+<h2 id="what-the-traveller-remembers">What the traveller remembers</h2>
+<p>Use <code>set</code> for things that happen in the world. Write <code>remember heard_secret</code> for a fact the traveller can only retain by hearing the next page. The short form marks a yes/no fact true after an ordinary transition. Use <code>remember alias=heard</code> for a fact with a named value. Only a declared list value is accepted. Numeric costs and physical evidence belong in the ordinary effects. On a blackout or during a private step it leaves the field alone. A gap can never erase something learnt earlier by this rule. Do not put the same field in the ordinary effects of that action. The reader checks for conflicts. The atlas labels this distinct effect <strong>If awake</strong>.</p>
+<p>The booth and the test handset use this for the recorded voice. The line can have been open, and the exchange can have kept a fault report, without giving the traveller a memory of what played on the tape. Whether he can bring that recording up at the window is a different question from whether it exists.</p>
+<h2 id="missing-time">Missing time</h2>
+<figure><a href="../Gallery/Story/Audit.png"><img loading="lazy" src="../Gallery/Story/Audit.png" alt="Audit view with a branch button beside each private step"></a><figcaption>Audit view with a branch button beside each private step</figcaption></figure>
+<p>The player sees the <strong>Sanity</strong> bar, the immediate loss, the new reserve and recovery limit. The wake panel also shows the interval on the watch. The concealed decisions and rolls remain exclusive to author tools. The underlying arithmetic is inspectable. It borrows ideas from <a href="https://cthulhuwiki.chaosium.com/rules/sanity.html">the published Call of Cthulhu sanity rules</a>. The geography, memory, consequences and thresholds below belong to this case.</p>
+<ul>
+<li><strong>Current reserve</strong> starts at 58. Roll a percentile against <code>nerve</code>. A result at or below the current reserve uses the first loss in <code>shock 1 2d6</code>. A higher result uses the second. Loss is bounded by the remaining reserve. Dice use ordinary sums. A fixed zero is allowed as a steady loss.</li>
+<li><strong>Acute loss</strong> of at least 5 prompts a separate percentile against the private understanding field, initially 65. Understanding the shock can trigger a gap.</li>
+<li><strong>Cumulative loss</strong> reaches its threshold at 12. That is 20% of the starting 58, rounded up. A positive shock taking the reserve to zero also triggers a gap. Restoring reserve does not erase the accumulated loss. A scripted injury that subtracts reserve directly is distinct from a <code>shock</code>.</li>
+<li><strong>A gap</strong> increments the episode count, clears accumulated loss, lowers the recovery ceiling by 4 down to its declared floor, and costs another 4–8 minutes plus the ordinary costs of the hidden actions. Further shocks during the episode can still take reserve, but cannot recursively start another episode.</li>
+<li><strong>A route</strong> begins at the actual outcome of the triggering selection. Choose uniformly among currently legal options, then resolve that selection and reevaluate the world. A pure topic can lead to a different encounter. It costs no action. The resolver checks that a topic can still reach an action, and prevents cycles of empty links. A seeded draw requests 2–4 actual decisions. An exhausted branch stops early. A commitment to an ending is never eligible.</li>
+<li><strong>Recovery</strong> returns to the physical encounter, without applying movement. The wake panel uses the current clock, the place's wake detail and a trace. E reopens the local interaction. Esc returns to the street. The same game rules resolve actions in the desk, normal play and missing time. Only the desk or the test runner asks for snapshots of intermediate events.</li>
+</ul>
+<p><a href="Story-atlas.html#gaps">Compare gap samples</a> · <a href="Story-atlas.html#case-Gap">The complete seed 18 replay</a> · <a href="Story-atlas.html#rules">All shock sites</a></p>
+<p>If you add a shock, give the destination more than one sensible way forward. Include physical traces that could exist there. A witness can be willing to help, a subscriber can have been notified, or a person can be waiting in a different part of town. Choosing a private answer only matters if at least one of its consequences can be discovered. Test a natural gap, an ordinary result, the last few minutes before closing and a repeat visit.</p>
+<h2 id="which-parts-live-outside-the-writing">Which parts live outside the writing</h2>
+<p>Most changes are text. Some state feeds animation, time and the physical world. Treat identifiers used by these systems as bindings. Change them together with the readers and tests. The atlas lists authored reads and writes. These are the additional places to consult when changing an interface.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>System</th>
+<th>Source</th>
+<th>Contract</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reader and resolver</td>
+<td><a href="../src/story_read.cpp">story_read.cpp</a>, <a href="../src/story_bindings.cpp">story_bindings.cpp</a>, <a href="../src/story.cpp">story.cpp</a></td>
+<td>Parsing, domains, graph locality, ordering, random draws, hidden traversal</td>
+</tr>
+<tr>
+<td>Reactions and memory</td>
+<td><a href="../src/witnesses.cpp">witnesses.cpp</a>, <a href="../src/story.cpp">story.cpp</a></td>
+<td>Audience selection, sight, gesture, travel to help or relay a message, memory of actors and fixtures</td>
+</tr>
+<tr>
+<td>Street and people</td>
+<td><a href="../src/streets.cpp">streets.cpp</a>, <a href="../src/campaign.cpp">campaign.cpp</a></td>
+<td>Movement, visibility, role binding, target, errand and trip timers, fixed endpoints, occupant presence, held positions</td>
+</tr>
+<tr>
+<td>Instruments and notebook</td>
+<td><a href="../src/instruments.cpp">instruments.cpp</a>, <a href="../src/dialogue.cpp">dialogue.cpp</a></td>
+<td>App-specific graphics, labels and control names, cards, wrapping, first matching hint, input masking</td>
+</tr>
+<tr>
+<td>Mesh state</td>
+<td><a href="../src/assets.cpp">assets.cpp</a>, <a href="../src/model.cpp">model.cpp</a>, <a href="../src/game.cpp">game.cpp</a></td>
+<td>Lamp, plugs, telescope parts, doors, coin, hares, knife, standing and sitting</td>
+</tr>
+<tr>
+<td>Timing contest</td>
+<td><a href="../src/fight.cpp">fight.cpp</a>, <a href="../src/fight_controls.cpp">fight_controls.cpp</a>, <a href="../src/fight_view.cpp">fight_view.cpp</a></td>
+<td>Stance, physical inputs, timing, poses, cues and four result controls</td>
+</tr>
+<tr>
+<td>Persistence</td>
+<td><a href="../src/bookmark.cpp">bookmark.cpp</a></td>
+<td>Single explicit snapshot, domain checks and file replacement</td>
+</tr>
+<tr>
+<td>Author tools</td>
+<td><a href="../tools/desk_model.h">desk_model.h</a>, <a href="../tools/story_desk.cpp">story_desk.cpp</a>, <a href="../tools/story_atlas.cpp">story_atlas.cpp</a></td>
+<td>History, variations, direct editing, source links, precomputed examples and clock comparisons</td>
+</tr>
+</tbody>
+</table></div>
+<p>The street computes the location of a placed hare, fallen knife or stopped character from the current pose. Their centimetre fields record state for rendering and saving. They cannot change the player's position. The desk's input buttons apply the story effects without manufacturing physical coordinates.</p>
+<h2 id="reading-both-sides-of-a-choice">Reading both sides of a choice</h2>
+<p>Open <a href="Dialogue.html">Dialogue in context</a>. This view is generated by <a href="../tools/readthrough.cpp">readthrough.cpp</a> from the same compiler and outcomes as the game. Each row gives the line a character just heard, the selected reply or input, and the resulting text. Open the detail below it for the gate, source lines and an example. The displayed seed and prefix take you through the triggering action. In a gap the individual private turns belong to that action. Select <strong>Branch</strong> in Story Desk to revisit one of those directly.</p>
+<ul>
+<li><a href="Dialogue.html#from=porter">Fresh contact</a> collects the ways a traveller can speak to Falk in different states. The examples include later meetings. Inspect the conditions to see why each topic appears.</li>
+<li><a href="Dialogue.html#from=route">Lodging</a> shows the complete set of responses to the price. Asking for a cheaper bed should continue to be about money.</li>
+<li><a href="Dialogue.html#to=meeting_room">Shared reply</a> shows why the woman in grey needs to correct a misunderstanding on only one approach.</li>
+<li>The <strong>Same response</strong> button groups the observed variants reached from other questions. <strong>Missed checks</strong> and <strong>Missing time</strong> expose particularly easy joins to overlook. Click the source or response link for its full atlas entry.</li>
+</ul>
+<p>Run <code>make atlas</code> to rebuild both reading views. The generator checks for a verified example of every choice and failure. It includes distinct combinations of words encountered in the named and generated replays. More combinations can be reachable in a live case. Add a small example if a particular pair of lines is missing. For the editing method and worked cases see <a href="../research/Dialogue.html">Why would I say that?</a>.</p>
+<h2 id="before-calling-a-branch-complete">Before calling a branch complete</h2>
+<p>Ask who could know the fact, how they learnt it, and why they might share it. Read every conversational join from both sides. Try the scene first, late, after failure and after walking away. Check that a public consequence has a witness or another route out of the room. Find at least one later change a player can perceive without a debug display. Verify the actual prop or actor in the street. Add a small reproducible case to the test file.</p>
+<p><a href="Testing.html">Testing and publishing</a> · <a href="../research/Choice-and-consequence.html">Design research</a> · <a href="Objects.html">Object sources and placement</a></p>
+<footer><a href="#top">↑ &nbsp; Back to top</a><a href="../docs/Objects.html">Objects and models &nbsp; →</a></footer></article></main>
+<script>
+document.documentElement.classList.add('js')
+const toggle=document.querySelector('.navtoggle'),nav=document.querySelector('.side')
+toggle.onclick=()=>{
+ const expanded=nav.classList.toggle('expanded')
+ toggle.setAttribute('aria-expanded',expanded)
+ toggle.textContent=expanded?'Close':'Contents'
+}
+const marks=[...document.querySelectorAll('.parts a')].map(a=>[a,document.getElementById(a.hash.slice(1))])
+const progress=document.getElementById('progress')
+function position(){
+ let current
+ for(const [a,h] of marks)if(h&&h.getBoundingClientRect().top<innerHeight*.3)current=a
+ for(const [a] of marks){if(a===current)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')}
+ const length=Math.max(document.documentElement.scrollHeight-innerHeight,1)
+ progress.style.transform='scaleX('+Math.min(1,Math.max(0,scrollY/length))+')'
+}
+window.addEventListener('scroll',position,{passive:true})
+window.addEventListener('resize',position)
+position()
+document.querySelectorAll('.gallery').forEach(figure=>{
+ const pic=figure.querySelector('img'),link=figure.querySelector('a'),text=figure.querySelector('figcaption')
+ const buttons=figure.querySelectorAll('button')
+ buttons.forEach(btn=>btn.onclick=()=>{
+   buttons.forEach(b=>b.setAttribute('aria-pressed',b===btn))
+   pic.src=link.href=btn.dataset.url
+   text.textContent=pic.alt=btn.dataset.text
+ })
+})
+</script></body></html>

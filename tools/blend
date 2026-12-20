@@ -1,0 +1,21 @@
+#!/usr/bin/env python3
+"""Run a local Blender Python authoring script, without starting the GUI."""
+import ctypes
+import os
+from pathlib import Path
+import sys
+
+root = Path(__file__).resolve().parents[1]
+worker = root/'build/atelier/bin/python'
+if len(sys.argv)<2:
+    sys.exit('Usage: tools/blend <local-script.py> [args...]')
+if not worker.is_file():
+    sys.exit('Missing headless Python environment. Run tools/asset setup.')
+if sys.platform=='darwin':
+    # Blender 4.5 can crash on launch when a restricted session returns no
+    # graphics device. Detect that condition before importing any bpy code.
+    metal=ctypes.CDLL('/System/Library/Frameworks/Metal.framework/Metal')
+    metal.MTLCreateSystemDefaultDevice.restype=ctypes.c_void_p
+    if not metal.MTLCreateSystemDefaultDevice():
+        sys.exit('Metal unavailable in this session. Export stopped before starting the Blender worker.')
+os.execv(str(worker),[str(worker),'-u',*sys.argv[1:]])

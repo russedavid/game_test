@@ -1,0 +1,2 @@
+A row of battered grey and green rubbish bins, handle tubes and uneven lid straps.
+Rebuild the existing geometry of the 1984 district as editable Blender meshes. Use painted corner values, cold blue shadows and worn edges. Scale in metres, front toward -Y.

@@ -1,0 +1,361 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playing · The Name on the Bell · Eisenberg</title>
+<style>:root{--paper:#f6f1e5;--ink:#192d31;--muted:#526466;--red:#944323;--link:#236157;--amber:#f7c580;--line:#d3cbb9;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--serif:Georgia,"Iowan Old Style",serif;--rail:clamp(245px,23vw,320px)}
+*{box-sizing:border-box}
+html{scroll-padding-block:26px}
+body{margin:0;font:19px/1.64 var(--serif);background:var(--paper);color:var(--ink)}
+a{color:var(--link);text-decoration-thickness:.055em;text-underline-offset:.17em}
+:focus-visible{outline:3px solid #ca8141;outline-offset:3px}
+a:hover{color:var(--red)}
+b,strong{font-weight:650}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;text-wrap:balance;letter-spacing:-.025em}
+h1{font-size:clamp(42px,5vw,73px);max-width:830px;margin:.21em 0 .42em}
+h2{font-size:clamp(29px,3.2vw,40px);border-top:1px solid var(--line);padding-top:.73em;margin:1.75em 0 .58em}
+h3{font-size:27px;margin:1.5em 0 .65em}
+aside{background:linear-gradient(156deg,#182e34 0%,#132428 85%);position:fixed;inset:0 auto 0 0;width:var(--rail);font:15px/1.47 var(--sans);overflow-y:auto;scrollbar-color:#546f70 transparent;padding:clamp(20px,2.1vw,34px)}
+aside a{text-decoration:none;color:#dde6de;display:block}
+aside a:hover,aside [aria-current]{color:var(--amber)}
+aside .book{text-wrap:balance;font:28px/1.11 var(--serif);padding-bottom:20px;border-bottom:1px solid #496065;color:#fff3da;margin:.46em 0 1.1em}
+.tag,figcaption,footer,.back,.headnav,.count,aside h2{font:650 12px/1.5 var(--sans);letter-spacing:.13em;text-transform:uppercase;color:var(--red)}
+aside .tag,aside h2{color:var(--amber);margin:0 0 10px;padding:0;border:0}
+aside nav a{display:flex;gap:12px;padding:6px 0}
+aside small{font-variant-numeric:tabular-nums;color:#98b0ae;flex:0 0 auto}
+aside hr{border:0;border-top:1px solid #496065;margin:23px 0}
+.parts a{font-size:13px;padding:5px 0;color:#bccdcc}
+.parts a[aria-current]{color:var(--amber)}
+main{margin-left:var(--rail);padding:36px clamp(26px,5vw,84px) 72px}
+article{max-width:1000px;margin:0 auto}
+.headnav{display:flex;gap:12px;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px;margin-bottom:35px}
+.headnav a{text-transform:none;letter-spacing:0;font-size:14px;font-weight:500}
+article>p,article>ol,article>ul,article>pre,article>blockquote{max-width:79ch;margin:0 0 1em}
+article>p:first-of-type{font-size:1.12em;line-height:1.5;max-width:72ch}
+article p{overflow-wrap:anywhere}
+ul,ol{padding-left:1.26em}li{padding-left:.21em;overflow-wrap:anywhere}li+li{margin-top:.62em}
+li::marker{color:var(--red)}
+.scroll{max-width:100%;overflow-x:auto;margin:1.2em 0 1.8em}
+table{font:16px/1.52 var(--sans);width:100%;border-collapse:collapse;background:#f9f5eb}
+td,th{padding:.8em .81em;vertical-align:top;border-bottom:1px solid var(--line);text-align:left}
+td:first-child{min-width:123px;font-weight:550}td:last-child{min-width:184px}
+th{font-size:.89em;color:#f5e9cc;background:#23393d}tr:nth-child(even){background:#eee8d9}
+th a{color:#fff}
+code{font: .89em/1.5 ui-monospace,"SF Mono",Menlo,monospace;background:#e8dfcc;padding:.17em .33em;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;background:#172c31;color:#f9e8c7;padding:1em 1.17em;border-left:3px solid #b98449;margin:1.5em 0}
+pre code{font-size:15px;white-space:pre-wrap;background:none;color:inherit;padding:0}
+figure{margin:1.5em 0 2.2em}
+img{display:block;width:100%;height:auto}
+figcaption{font-size:14px;font-weight:450;letter-spacing:0;color:var(--muted);text-transform:none;margin:.78em 0 0}
+figure button{font:500 14px/1.4 var(--sans);border:0;border-bottom:3px solid transparent;color:#dfe6de;background:none;padding:12px 16px;cursor:pointer}
+.gallery{background:#172b30}
+.gallery .tabs{display:flex;gap:0 4px;flex-wrap:wrap}
+.gallery [aria-pressed=true]{color:var(--amber);border-color:var(--amber)}
+.gallery button:hover{background:#344b4e}
+.gallery figcaption{padding:1em 1.3em;color:#d6e0dd;margin:0}
+.sheet{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0}
+.sheet a{background:#17272e;color:#f4e4c2;font:500 14px/1.4 var(--sans);padding-bottom:12px;text-decoration:none}
+.sheet img{aspect-ratio:10/7;object-fit:cover;margin-bottom:9px}
+.sheet span{margin:0 13px}
+.sheet a:hover span{text-decoration:underline;color:#fff}
+footer{display:flex;gap:1em;align-items:center;justify-content:space-between;border-block:1px solid var(--line);padding:18px 0;margin:50px 0 5px}
+footer a{text-transform:none;letter-spacing:0;font-size:15px;font-weight:500}
+#progress{position:fixed;top:0;left:var(--rail);height:3px;z-index:2;background:#b86938;transform-origin:left;width:calc(100% - var(--rail));transform:scaleX(0)}
+.navtoggle{display:none}
+aside summary{cursor:pointer;color:var(--amber);font-size:13px}
+aside details nav{padding-top:9px}
+@media(max-width:820px){
+:root{--rail:0px}
+body{font-size:17px}
+aside{position:static;width:100%;padding:20px 22px}aside .book{font-size:26px;padding:0;margin:5px 0 0;border:0}
+.navtoggle{display:block;border:1px solid #829997;background:none;color:#faf0d7;border-radius:2px;padding:9px;float:right;font:14px var(--sans)}
+aside .tag{font-size:11px;letter-spacing:.09em}
+main{margin:0;padding:18px 20px 38px}
+.headnav{font-size:10px;margin-bottom:22px;padding-bottom:12px}
+.headnav a{font-size:12px}
+.side{padding-top:24px}.js .side:not(.expanded){display:none}
+td,th{font-size:14px;padding:.65em}
+.sheet{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gallery button{font-size:13px;padding:9px}
+footer{flex-wrap:wrap}
+}
+@media print{aside,#progress,.tabs,.headnav,footer{display:none}main{margin:0;padding:0}body{font-size:11pt;color:#000;background:#fff}table{font-size:9pt}.scroll{overflow:visible}figure,pre,tr{break-inside:avoid}h1,h2,h3{break-after:avoid}a{color:inherit}pre code{color:#000}.gallery figcaption{color:#000}}
+.values label{display:inline-flex;gap:10px;align-items:center;font-size:15px;cursor:pointer}.values input{width:17px;height:17px;accent-color:#385d56}.values:has(input:checked) img{filter:grayscale(1)}.values .gallery{margin-top:10px}
+</style></head>
+<body id="top"><aside>
+<button class="navtoggle" type="button" aria-expanded="false" aria-controls="side">Contents</button>
+<a class="tag" href="../docs/Playing.html">Eisenberg &nbsp; / &nbsp; 1984</a>
+<a class="book" href="../docs/Playing.html">The Name on the Bell</a>
+<div id="side" class="side"><nav aria-label="Casebook"><a aria-current="page" href="../docs/Playing.html"><small>01</small>Playing</a><a href="../research/Choice-and-consequence.html"><small>02</small>Choice and consequence</a><a href="../research/Dialogue.html"><small>03</small>Dialogue in context</a><a href="../docs/Continuity.html"><small>04</small>What the town knows</a><a href="../docs/Authoring.html"><small>05</small>Writing and Story Desk</a><a href="../docs/Objects.html"><small>06</small>Objects and models</a><a href="../docs/Testing.html"><small>07</small>Testing and release</a><a href="../research/Readability-and-dread.html"><small>08</small>Reading the fight</a><a href="../docs/Night.html"><small>09</small>Before six</a></nav><hr>
+<h2>On this page</h2><nav aria-label="On this page" class="parts"><a href="#the-first-few-minutes">The first few minutes</a><a href="#finding-your-way">Finding your way</a><a href="#what-you-know">What you know</a><a href="#if-something-happens">If something happens</a><a href="#things-to-try">Things to try</a><a href="#if-a-knife-comes-out">If a knife comes out</a><a href="#time-finishing-and-saving">Time, finishing and saving</a></nav>
+<hr><details ><summary>Author tools · spoilers</summary><nav aria-label="Workshop">
+<a href="../docs/Replays.html">Compare cases ↗</a><a href="../docs/Dialogue.html">Read exchanges ↗</a><a href="../docs/Story-atlas.html">Story atlas ↗</a><a href="../docs/Story-atlas.html#time">Street clock ↗</a>
+<a href="../docs/Story-atlas.html#gaps">Inside a blackout ↗</a><a href="../research/index.html#library">Model catalogue ↗</a></nav></details></div></aside>
+<main><div id="progress"></div><article><div class="headnav"><span>Player guide &nbsp; / &nbsp; 01</span>
+<a href="Playing.md">Markdown source ↗</a></div>
+<h1 id="a-stranger-at-markt">A stranger at Markt</h1>
+<p><strong>The Name on the Bell</strong> takes place in Eisenberg on 18 December 1984. You have come to find Voss. You have his name, a bus ticket and six marks. The people you meet have no particular reason to help you yet.</p>
+<figure><a href="../Gallery/Story/Start.png"><img loading="lazy" src="../Gallery/Story/Start.png" alt="Markt at 16.12 with the hotel on the left and the yellow booth beside the stop"></a><figcaption>Markt at 16.12 with the hotel on the left and the yellow booth beside the stop</figcaption></figure>
+<p><strong>Sudden images and sounds.</strong> Press <strong>F3</strong> for a slower fade and quiet encounters. Use <strong>fn</strong> with the function keys if your Mac treats them as media controls. <strong>M</strong> mutes everything. The illustration waits. Hold <strong>Tab</strong> for a clear view without any text. Release it and use <strong>E</strong>, <strong>Space</strong> or a click to continue. The quieter presentation preserves the choices and their effects.</p>
+<h2 id="the-first-few-minutes">The first few minutes</h2>
+<p>Open <strong>Eisenberg.app</strong> in your home Applications folder. For the editable development copy, use <a href="../Play%20from%20Project.command">Play from Project.command</a>. Both start outdoors, with movement available immediately.</p>
+<ul>
+<li><strong>Look around.</strong> Walk with <strong>W A S D</strong> or the arrows. Hold <strong>Left Shift</strong> to jog. The street follows the screen axes. Try two movement keys together to walk parallel to a wall. Turn the wheel or press <strong>− / +</strong> to zoom. <strong>0</strong> resets the view.</li>
+<li><strong>Talk to someone.</strong> The man at the hotel entrance counts change in a tobacco tin. The man in the blue cap waits on the pavement. Walk close and use <strong>E</strong>. Ask a practical question or take your time watching. What you can ask later depends on what you actually learn. Nobody moves you to the place they describe.</li>
+<li><strong>Do something quietly.</strong> Hold <strong>Q</strong> facing someone from a few paces away. Keep the person in sight until the ring fills. Get closer if you lose them. Back away if the message says you're too close. A person who starts moving can be followed on foot.</li>
+<li><strong>Read the paper.</strong> The street copy is free to read. Buying one costs a mark. You can take it to somebody. Press <strong>E</strong> to fold it away.</li>
+</ul>
+<p>The display at the bottom always refers to the nearest usable thing. If you're beside a person and an object, step towards the one you mean. <strong>Esc</strong> closes a conversation or instrument. Reading pauses the street clock. Take your time.</p>
+<figure><a href="../Gallery/Story/Newspaper.png"><img loading="lazy" src="../Gallery/Story/Newspaper.png" alt="The daily paper, opened at the stand"></a><figcaption>The daily paper, opened at the stand</figcaption></figure>
+<h2 id="finding-your-way">Finding your way</h2>
+<p><strong>K</strong> opens a map aligned with the game view. The red ring and short line show your location and heading. The marks are landmarks and services. You still walk to them. Inside a room <strong>K</strong> starts with its floor plan, drawn from the same walls and doors you walk around. <strong>Space</strong> on the map cycles between the district, the entire valley and the local floor where available. The street view of a room marks its outside entrance. <strong>Tab</strong> outdoors gives a panorama. The wheel or <strong>+ / −</strong> works in a room too. Use <strong>0</strong> to see the whole room again.</p>
+<figure><a href="../Gallery/Story/Map.png"><img loading="lazy" src="../Gallery/Story/Map.png" alt="Street map with the bus, hotel, cinema entrance, town hall, post office and telescope"></a><figcaption>Street map with the bus, hotel, cinema entrance, town hall, post office and telescope</figcaption></figure>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Map</th>
+<th>On the street</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 · Markt</td>
+<td>The bus, timetable and public telephone. Keep an eye on the snow by the steps.</td>
+</tr>
+<tr>
+<td>2 · Hotel</td>
+<td>Use <strong>E</strong> at the front threshold to enter. The clerk, tariff, register, hearth and wireless have separate uses. Leave by the same threshold.</td>
+</tr>
+<tr>
+<td>3 · No. 12</td>
+<td>The private stairs and the bell panel are beside the public cinema entrance. Try the bells.</td>
+</tr>
+<tr>
+<td>4 · Rathaus</td>
+<td>Read the directory by the town hall doors. Select an entry before copying it.</td>
+</tr>
+<tr>
+<td>5 · Post office</td>
+<td>Look for a reporter and an open telephone cabinet. Yellow postboxes take the district mail.</td>
+</tr>
+<tr>
+<td>6 · Square</td>
+<td>There is a public telescope, a monument, a tin of spoons and a man with strong opinions about ears.</td>
+</tr>
+<tr>
+<td>7 · Kino</td>
+<td>Box office and public doors. If chained, read the posted time or knock.</td>
+</tr>
+<tr>
+<td>8 · Post</td>
+<td>The main door opens on a sorting room. The service entrance by the cabinet takes you to the exchange. Both connect inside.</td>
+</tr>
+<tr>
+<td>9 · Upper pass</td>
+<td>Follow the long road past the bus. The relay stands just inside the barrier.</td>
+</tr>
+<tr>
+<td>10 · Cafe</td>
+<td>A serving window facing the square. Coffee costs one mark and takes two minutes.</td>
+</tr>
+<tr>
+<td>11 · Pharmacy</td>
+<td>Ring at the night window under the green cross. Ask for help with an injury or examine something small.</td>
+</tr>
+<tr>
+<td>12 · Photographer</td>
+<td>Order copies and keep the claim ticket. The six minutes pass while you do other things.</td>
+</tr>
+<tr>
+<td>13 · Radio shop</td>
+<td>Use <strong>A / D</strong> or click either side of the left knob. <strong>F</strong> advances the selector. An extra action can appear on a particular setting.</td>
+</tr>
+<tr>
+<td>V · District van</td>
+<td>Once loaded, the van leaves the post and travels towards the pass. Switch the map to valley scale for the whole route.</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="gallery"><div class="tabs"><button type="button" aria-pressed="true" data-url="../Gallery/Story/Map.png" data-text="The four businesses on the local map have separate counters.">Street</button><button type="button" aria-pressed="false" data-url="../Gallery/Story/TestRadio.png" data-text="The selector outside the radio shop can be turned from the pavement.">Window</button><button type="button" aria-pressed="false" data-url="../Gallery/Story/Cafe.png" data-text="Coffee at the serving window takes two minutes.">A mark</button></div><a href="../Gallery/Story/Map.png"><img loading="lazy" src="../Gallery/Story/Map.png" alt="The four businesses on the local map have separate counters."></a><figcaption aria-live="polite">The four businesses on the local map have separate counters.</figcaption></figure><h2 id="what-you-know">What you know</h2>
+<p><strong>J</strong> opens your pocket book. The left page has your purpose, one current lead, your local standing and four skills. The right page lists the contents of your pockets and how you're feeling. Turn full pages with <strong>Left / Right</strong>. Press <strong>F</strong> inside the book to turn to <strong>Field notes</strong> and again to return to your pockets. Use <strong>Left / Right</strong> to turn the pages of a longer investigation. These are observations, short reminders and questions you can still pursue.</p>
+<p>A detail might be available from more than one source. An introduction can give you a name without establishing that someone is the person you came to find. A note or a photograph can be useful to more than one person. Consider making a copy before handing anything over.</p>
+<p><strong>I</strong> opens the comparison page when you're free to walk. Select a known observation by clicking it or pressing the number on it. Select another. A successful connection can change what you can say to somebody. Empty spaces reveal nothing. Select the same slip twice to clear a selection. <strong>I</strong> or <strong>Esc</strong> closes the page.</p>
+<figure><a href="../Gallery/Story/Notebook.png"><img loading="lazy" src="../Gallery/Story/Notebook.png" alt="The pocket book at the start of the case"></a><figcaption>The pocket book at the start of the case</figcaption></figure>
+<p>Use number keys <strong>1–9</strong>, a click, or the arrows and <strong>E</strong> to choose a reply. Percentages apply to a particular attempt. The roll must be at or below the number shown. The result appears on the response. Circumstances can change the odds. If a conversation goes badly, there may be an opportunity to repair it. Or you can put a different question to someone else.</p>
+<p>Some choices are a matter of time. When <strong>Hold L</strong> appears, you can stay beside someone without answering them. Walking on is possible too.</p>
+<h2 id="if-something-happens">If something happens</h2>
+<p><strong>Watch the people as well as the text.</strong> A person in sight may approach, recoil or call out. Someone round a corner may only have heard the noise. Talk to each person while you can. The people at the two ends of town need a way to pass the news. A visible injury can give you something to ask about even when the other person knows nothing of its cause.</p>
+<p><strong>Sanity</strong> starts at 58. A sudden loss shows the amount and the change in the bar. You can regain some of it through rest and contact. After a blackout the recovery limit is lower. A page with a pair of times tells you how many minutes you can't account for. The clock really has moved and appointments can be missed.</p>
+<p>Use <strong>E</strong> to look at your immediate surroundings or <strong>Esc</strong> to step away. Take another look at the same object, check the notebook and talk to someone who stopped. You can wake with things you don't remember picking up, or find somebody waiting for you. The game keeps the consequences private until you discover them.</p>
+<h2 id="things-to-try">Things to try</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Controls</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Directory</td>
+<td><strong>E</strong> opens the sheet. Click a name, use the arrows or type an extension. <strong>F</strong> copies it onto your ticket. <strong>Backspace</strong> clears the selection.</td>
+</tr>
+<tr>
+<td>Phone</td>
+<td><strong>E</strong> lifts the receiver at an ordinary booth. At a damaged booth you can check it from outside first. Click the dial or type the digits. <strong>Backspace</strong> clears them. <strong>0</strong> asks for an outside line. Three-digit numbers stay within Eisenberg.</td>
+</tr>
+<tr>
+<td>Doorbells</td>
+<td>Click or type the three floor numbers. <strong>F</strong> copies a name. <strong>Backspace</strong> clears an unfinished sequence.</td>
+</tr>
+<tr>
+<td>Junction box</td>
+<td><strong>A / D</strong> or click to select a socket. <strong>Enter</strong> moves both plugs. Check the lamp as well as the wire. <strong>C</strong> takes the bottom carbon when available. Hold <strong>T</strong> to use the test handset when offered.</td>
+</tr>
+<tr>
+<td>Telescope</td>
+<td><strong>F</strong> opens the shutter for a mark. <strong>A / D</strong> set the bearing. <strong>W / S</strong> change focus. Drag either scale or use the wheel to focus. When the image clears, hold still if prompted, then <strong>E</strong> examines it. <strong>Space</strong> operates the shutter.</td>
+</tr>
+<tr>
+<td>Snow hares</td>
+<td>At the monument or spoon tin take four pairs of ears with <strong>F</strong>. Hold <strong>B</strong> on open ground outside. Each hare uses two spoons. Release before making another.</td>
+</tr>
+<tr>
+<td>Small objects</td>
+<td><strong>C</strong> collects an object when you're close enough. Some objects have a second use when you meet somebody.</td>
+</tr>
+<tr>
+<td>Tea</td>
+<td>Ask the clerk about tea. <strong>T</strong> drinks it outdoors. You might want to save it for someone.</td>
+</tr>
+<tr>
+<td>Warmth and rest</td>
+<td><strong>F</strong> by the fire, or <strong>F</strong> at a bench to sit and <strong>W</strong> to wait ten minutes. Stand with <strong>F</strong> or <strong>Esc</strong>. A bench is still outdoors.</td>
+</tr>
+<tr>
+<td>Post</td>
+<td>Read a postbox with <strong>E</strong>. <strong>F</strong> sends a prepared letter. <strong>P</strong> sends the list itself if you are carrying it. Check exactly what you are putting in the box first.</td>
+</tr>
+<tr>
+<td>Measuring a mark</td>
+<td>Move the pencil with <strong>A / D</strong>. Use <strong>E</strong> below each mark, or click at the ends of the scratches. You can leave an unfinished measurement.</td>
+</tr>
+<tr>
+<td>Paper tickets</td>
+<td><strong>A / D</strong> or drag the left ticket. <strong>Space</strong> or the right mouse button shields one from the light. Try <strong>X</strong>, <strong>E</strong> or <strong>Q</strong> when offered.</td>
+</tr>
+<tr>
+<td>Further actions</td>
+<td>Inspect a fixture with <strong>E</strong> first. The page shows alternatives such as <strong>G</strong> or <strong>P</strong>. They depend on what you have with you.</td>
+</tr>
+<tr>
+<td>Other</td>
+<td><strong>F</strong> operates the bus doors and the radio. <strong>H</strong> shows the controls. <strong>V</strong> changes the view. <strong>M</strong> toggles audio. <strong>F11</strong> toggles fullscreen.</td>
+</tr>
+</tbody>
+</table></div>
+<figure><a href="../Gallery/Story/Phone.png"><img loading="lazy" src="../Gallery/Story/Phone.png" alt="A local dial with a few public numbers"></a><figcaption>A local dial with a few public numbers</figcaption></figure>
+<h2 id="if-a-knife-comes-out">If a knife comes out</h2>
+<p>For a rehearsal, double-click <a href="../Fight%20Practice.command">Fight Practice.command</a> in the project folder. It runs independently of the case. Select a backdrop with <strong>1</strong>, <strong>2</strong> or <strong>3</strong> on the ready screen. Use <strong>Enter</strong> to try again after an exchange ends, or <strong>Esc</strong> to quit practice.</p>
+<p>In the case you can back away. If you stand your ground, the view switches to an original 8-bit illustration over your right shoulder. Your position in the street stays the same. Press <strong>T</strong> on the ready screen to slow the exchanges. <strong>Tab</strong> switches the hints on and off. <strong>H</strong> pauses for a reminder of the controls. <strong>Enter</strong> or <strong>Space</strong> starts.</p>
+<figure class="gallery"><div class="tabs"><button type="button" aria-pressed="true" data-url="../Gallery/Story/Knife.png" data-text="T changes timing. Tab toggles cues. Enter starts the encounter.">Ready</button><button type="button" aria-pressed="false" data-url="../Gallery/Story/Windup.png" data-text="The vertical mark on the bar signals when to move.">Slip</button><button type="button" aria-pressed="false" data-url="../Gallery/Story/Aim.png" data-text="His guard is low. Hold Up to aim high.">Counter</button><button type="button" aria-pressed="false" data-url="../Gallery/Story/Sweep.png" data-text="Double-tap Down for a high sweep.">Sweep</button><button type="button" aria-pressed="false" data-url="../Gallery/Story/Guard.png" data-text="Hold Down to guard a shove.">Guard</button><button type="button" aria-pressed="false" data-url="../Gallery/Story/DuelControls.png" data-text="Press H in the fight to see this reminder.">Controls</button></div><a href="../Gallery/Story/Knife.png"><img loading="lazy" src="../Gallery/Story/Knife.png" alt="T changes timing. Tab toggles cues. Enter starts the encounter."></a><figcaption aria-live="polite">T changes timing. Tab toggles cues. Enter starts the encounter.</figcaption></figure>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Keyboard</th>
+<th>Controller during a fight</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Slip</td>
+<td>Tap <strong>A / D</strong> or <strong>Left / Right</strong></td>
+<td>D-pad or left stick sideways</td>
+</tr>
+<tr>
+<td>Guard a shove</td>
+<td>Hold <strong>S</strong> or <strong>Down</strong></td>
+<td>Hold Down</td>
+</tr>
+<tr>
+<td>Duck a high sweep</td>
+<td>Tap <strong>S</strong> or <strong>Down</strong> twice with a release in between</td>
+<td>Tap Down twice</td>
+</tr>
+<tr>
+<td>Left or right body blow</td>
+<td><strong>Z / X</strong>. <strong>J / K</strong> and left or right mouse clicks also work</td>
+<td>Bottom or right face button, labelled South or East</td>
+</tr>
+<tr>
+<td>Aim for the face</td>
+<td>Hold <strong>W</strong> or <strong>Up</strong> while punching</td>
+<td>Hold Up with the punch</td>
+</tr>
+<tr>
+<td>Start or use an earned uppercut</td>
+<td><strong>Enter</strong> or <strong>Space</strong></td>
+<td>Start</td>
+</tr>
+<tr>
+<td>Slow timing before starting</td>
+<td><strong>T</strong></td>
+<td>Left face button</td>
+</tr>
+<tr>
+<td>Toggle hints</td>
+<td><strong>Tab</strong></td>
+<td>Left bumper</td>
+</tr>
+<tr>
+<td>Call for a witness if available</td>
+<td><strong>C</strong></td>
+<td>Top face button</td>
+</tr>
+<tr>
+<td>Break away</td>
+<td><strong>Esc</strong></td>
+<td>Back / Select</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Move again immediately.</strong> Another tap renews the slip, even on the same side. Change direction if you read a feint. You can duck after a slip or come straight out of a duck. Low breath limits punching. Your feet still work.</p>
+<p><strong>Watch the hands.</strong> A shove can be guarded. The blade requires a slip or a duck. Watch for a change of direction before the attack. With hints enabled the timing bar changes to gold as the moment approaches. Move on the late cue.</p>
+<p><strong>Counter after a miss.</strong> If he covers his head, punch low. If his glove drops to his body, hold Up and aim high. Matching the open side does more damage. A clean dodge followed by the right hand and height earns a diamond. Spend it on an uppercut during an opening. Catch your breath between attacks. Three hits leave you hurt. Emptying the orange bar disarms him.</p>
+<p>The fight ends back in the street. Check the ground and your sleeve. If somebody has offered help, give them time to catch up before approaching the man. A call for help needs a witness who can see the knife.</p>
+<h2 id="time-finishing-and-saving">Time, finishing and saving</h2>
+<p>The game begins at <strong>16:12</strong>. The town is temporarily cut off by a slide near the pass. You can still make local calls. Time passes on foot, even if you stand still, and particular actions have their own costs. Other people keep appointments. Letters are collected at <strong>17:40</strong>. The pass reopens at <strong>18:00</strong>. The outside line is due back then. Watch the clock as well as your notebook. An action whose cost takes you to six finishes after the change.</p>
+<p>To finish the evening, use <strong>N</strong> at the bus, a public phone, the projector or the hotel register if you have a room key. This can end the search early. After the outcome is settled you can also finish right where you are. Check the confirmation and press <strong>Enter</strong> or cancel with <strong>Esc</strong>. At the phone, <strong>0</strong> checks the line and <strong>N</strong> commits to your final call. Reaching six leaves the choice of where to finish with you. At the end, press <strong>E</strong> to turn the page and the <strong>Left</strong> arrow to go back.</p>
+<p>Open <strong>J</strong> and use <strong>S</strong> to save, <strong>L</strong> to load or <strong>R</strong> to restart. Confirm with <strong>Enter</strong>. There is one manual bookmark. Starting over leaves it intact until you save again. The game starts a fresh case on launch. Load the bookmark from <strong>J</strong> to continue a saved one. When carrying prints, use <strong>P</strong> in the notebook to see them. You can leave a machine and return to the work you have already finished. You cannot save mid-fight. <strong>Esc</strong> on the street offers save and quit, quit without saving, or return.</p>
+<p>If you open an older bookmark during a rewritten conversation, you may resume beside the same person with the conversation closed. Your earlier clock, physical location and evidence are preserved. Loading does not overwrite your bookmark.</p>
+<p><a href="../README.md">Project and builds</a> · <a href="../src/ui.cpp">The game's controls in source</a></p>
+<footer><a href="#top">↑ &nbsp; Back to top</a><a href="../docs/Continuity.html">Writer’s notes with spoilers &nbsp; →</a></footer></article></main>
+<script>
+document.documentElement.classList.add('js')
+const toggle=document.querySelector('.navtoggle'),nav=document.querySelector('.side')
+toggle.onclick=()=>{
+ const expanded=nav.classList.toggle('expanded')
+ toggle.setAttribute('aria-expanded',expanded)
+ toggle.textContent=expanded?'Close':'Contents'
+}
+const marks=[...document.querySelectorAll('.parts a')].map(a=>[a,document.getElementById(a.hash.slice(1))])
+const progress=document.getElementById('progress')
+function position(){
+ let current
+ for(const [a,h] of marks)if(h&&h.getBoundingClientRect().top<innerHeight*.3)current=a
+ for(const [a] of marks){if(a===current)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')}
+ const length=Math.max(document.documentElement.scrollHeight-innerHeight,1)
+ progress.style.transform='scaleX('+Math.min(1,Math.max(0,scrollY/length))+')'
+}
+window.addEventListener('scroll',position,{passive:true})
+window.addEventListener('resize',position)
+position()
+document.querySelectorAll('.gallery').forEach(figure=>{
+ const pic=figure.querySelector('img'),link=figure.querySelector('a'),text=figure.querySelector('figcaption')
+ const buttons=figure.querySelectorAll('button')
+ buttons.forEach(btn=>btn.onclick=()=>{
+   buttons.forEach(b=>b.setAttribute('aria-pressed',b===btn))
+   pic.src=link.href=btn.dataset.url
+   text.textContent=pic.alt=btn.dataset.text
+ })
+})
+</script></body></html>

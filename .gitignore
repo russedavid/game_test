@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.blend[0-9]*
+/build/
+/Eisenberg.app/
+/vendor/raylib/src/*.a
+/vendor/raylib/src/*.o

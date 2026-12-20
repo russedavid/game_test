@@ -1,0 +1,7 @@
+Eisenberg | December 1984 | Haus3
+
+A merchant family’s flats. Worn limewash, iron balconies and shutters painted dull oxblood. One unfixed shutter hangs crooked over the wall.
+
+A modeling brief for an original 3D exterior. Wind scours the roof and collects on the sheltered ledges. Keep subdued planes of grey, muted iron and oxidized paint around the occasional lamp. The cold afternoon sun barely reaches the gaps between buildings.
+
+The 3-storey masonry envelope is 12 m square. Model in metres with a ground-centred origin and street elevation facing negative Y in Blender. Keep walls, windows and roof groups individually editable.

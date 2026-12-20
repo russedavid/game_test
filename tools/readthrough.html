@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dialogue in context · Eisenberg</title>
+<style>
+:root{color-scheme:light;--ink:#192d31;--paper:#f7f1e4;--gold:#f7c681;--red:#943e23;--muted:#576763;--line:#d6cbb5;--sans:-apple-system,BlinkMacSystemFont,Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.48 var(--sans)}
+header{background:var(--ink);color:var(--paper);padding:30px 4vw 24px}
+h1{font:normal clamp(37px,5vw,61px)/1.1 Georgia,serif;letter-spacing:-.03em;margin:14px 0}
+nav,header p{font:15px/1.5 var(--sans);color:#d0ded9}header p{max-width:840px;margin:10px 0 0}
+nav{display:flex;gap:20px;flex-wrap:wrap;color:var(--gold)}
+h2{font:normal 24px/1.18 Georgia,serif;margin:.35em 0}
+header>div,main,form>div{max-width:1240px;margin:auto}
+form{position:sticky;top:0;background:#e9dfc8;z-index:1;padding:15px 4vw;box-shadow:0 1px var(--line)}
+form>div,.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+input,select,button{font:15px var(--sans);border:1px solid #c0b598;background:#fffaf0;color:var(--ink);padding:10px 12px;border-radius:3px;max-width:100%}
+input{flex:1 1 216px;min-width:0}select{max-width:245px}button{cursor:pointer;background:var(--ink);color:var(--paper);border-color:transparent}button:hover{background:#315854}
+a{color:#236157;text-underline-offset:.18em}nav a{color:var(--gold)}
+main{padding:22px 4vw 60px;box-sizing:content-box}.row{justify-content:space-between}
+article{margin:22px 0 32px;border-top:1px solid #91836b}
+.route{display:flex;align-items:baseline;gap:5px 13px;flex-wrap:wrap;font-size:14px;padding:14px 0}
+.label,nav strong{font:650 12px/1.42 var(--sans);text-transform:uppercase;letter-spacing:.1em;color:var(--red)}
+nav strong{color:var(--gold)}
+.steps{display:grid;grid-template-columns:1fr .86fr 1fr;background:#fffaf1;padding:0;box-shadow:0 1px 0 var(--line)}
+.steps div{padding:20px 22px;min-width:0}.steps div:nth-child(2){background:#e4e8dc}
+.steps p{font:19px/1.46 Georgia,serif;white-space:pre-line;margin:10px 0;overflow-wrap:anywhere}
+small,summary{color:var(--muted);font-size:14px;overflow-wrap:anywhere}summary{padding:12px 0;cursor:pointer}details p{margin:4px 0 10px;font:14px/1.65 ui-monospace,monospace;overflow-wrap:anywhere}
+:focus-visible{outline:3px solid #b63819;outline-offset:2px}
+@media(max-width:860px){form{position:static}.steps{display:block}.steps div{padding:14px 17px}.steps p{font-size:17px}form>div>*{flex:1}select{max-width:100%}form>div{gap:7px}nav{gap:10px}nav strong{width:100%}}
+@media print{form,button{display:none}article{break-inside:avoid}}
+</style></head>
+<body>
+<header><div><nav><strong>Eisenberg &nbsp; / &nbsp; Writer's copy</strong><a href="Story-atlas.html">Atlas</a><a href="Replays.html">Compare cases</a><a href="Authoring.html">Authoring</a><a href="../research/Dialogue.html">Dialogue study</a></nav>
+<h1>Dialogue in context</h1>
+<p>Read the exchange from left to right. What does the traveller have reason to ask? What does the listener think he wants? Select <b>Same response</b> to check every approach to a shared scene. Spoilers include private steps during missing time.</p></div></header>
+<form><div>
+<input id="find" type="search" aria-label="Find a phrase" placeholder="Find a line, scene or field">
+<select id="who" aria-label="Person or place"><option value="">All encounters</option></select>
+<select id="kind" aria-label="Type"><option value="dialogue">Speech and choices</option><option value="all">All inputs</option><option value="joins">Shared responses</option><option value="miss">Missed checks</option><option value="private">Missing time</option></select>
+<button type="reset">Reset</button></div></form>
+<main><div class="row"><output id="count" aria-live="polite"></output><button id="undo" hidden>Back to results</button></div>
+<div id="cards"></div><button id="more">Show more</button></main>
+<script type="application/json" id="runs">[
+@@LINES@@
+]</script>
+<script>
+const get=id=>document.getElementById(id),find=get('find'),who=get('who'),kind=get('kind'),cards=get('cards')
+const rows=JSON.parse(get('runs').textContent).map(x=>{
+ const [place,who,from,to,id,key,subject,heard,choice,title,reply,gate,test,control,source,dest,seed,steps,hidden,example,clock]=x
+ return {place,who,from,to,id,key,subject,heard,choice,title,reply,gate,test,control,source,dest,seed,steps,hidden,example,clock,search:x.join(' ').toLowerCase()}
+})
+const speakers=new Map(),joins=new Map()
+for(const r of rows){
+ speakers.set(r.place,r.who)
+ if(!joins.has(r.to))joins.set(r.to,new Set())
+ joins.get(r.to).add(r.key)
+}
+for(const [key,name] of [...speakers].sort((a,b)=>a[1].localeCompare(b[1])))who.add(new Option(name,key))
+function tag(parent,name,s,cls){
+ const el=document.createElement(name);parent.append(el)
+ if(s)el.textContent=s
+ if(cls)el.className=cls
+ return el
+}
+function add(r){
+ const a=tag(cards,'article'),top=tag(a,'div','','route')
+ tag(top,'a',r.key).href='Story-atlas.html#s-'+r.from
+ tag(top,'small',r.clock+'  /  '+r.who)
+ if(r.test)tag(top,'span',r.test,'label')
+ if(r.hidden)tag(top,'span',r.hidden,'label')
+ const steps=tag(a,'div','','steps')
+ function voice(label,text,ref){
+   const col=tag(steps,'div')
+   tag(col,'span',label,'label');tag(col,'p',text);tag(col,'small',ref)
+   return col
+ }
+ voice(r.subject,r.heard,r.from)
+ voice(r.control?'Action':'Traveller',r.choice,r.source)
+ const answer=voice(r.title,r.reply,r.dest)
+ if(joins.get(r.to).size>1){
+   const b=tag(answer,'div')
+   b.style.padding='10px 0 0'
+   tag(b,'button','Same response · '+joins.get(r.to).size).onclick=()=>{
+     location.hash='to='+r.to
+   }
+ }
+ const detail=tag(a,'details')
+ tag(detail,'summary','Show conditions and example')
+ tag(detail,'p','Available when '+r.gate)
+ tag(detail,'p','Seed '+r.seed+'     '+r.steps)
+ tag(detail,'a','Response rules').href='Story-atlas.html#s-'+r.to
+ if(r.example){tag(detail,'span','   ·   ');tag(detail,'a',r.example).href='Story-atlas.html#case-'+r.example}
+}
+let matches=[],cursor=0
+function next(){
+ for(const r of matches.slice(cursor,cursor+16))add(r)
+ cursor=Math.min(matches.length,cursor+16)
+ get('more').hidden=cursor>=matches.length
+}
+function run(){
+ const link=new URLSearchParams(location.hash.slice(1)),to=link.get('to'),source=link.get('from')
+ const term=find.value.trim().toLowerCase()
+ get('undo').hidden=!to&&!source
+ matches=rows.filter(r=>{
+   if(to)return r.to===to
+   if(source)return r.from===source
+   if(term&&!r.search.includes(term)||who.value&&who.value!==r.place)return false
+   switch(kind.value){
+    case 'dialogue':return !r.control||r.control==='listen'
+    case 'joins':return joins.get(r.to).size>1
+    case 'miss':return r.test.includes('missed')
+    case 'private':return !!r.hidden
+    default:return true
+   }
+ })
+ get('count').textContent=matches.length+' observed exchanges'+(to?' ending at '+to:source?' from '+source:'')
+ cards.replaceChildren();cursor=0;next()
+}
+function fresh(){
+ if(location.hash)history.replaceState(null,'',location.pathname)
+ run()
+}
+get('undo').onclick=()=>{fresh();window.scrollTo(0,0)}
+get('more').onclick=next
+find.oninput=fresh;who.onchange=fresh;kind.onchange=fresh
+document.querySelector('form').onsubmit=e=>e.preventDefault()
+document.querySelector('form').onreset=()=>requestAnimationFrame(fresh)
+window.addEventListener('hashchange',()=>{run();window.scrollTo(0,0)})
+run()
+</script></body></html>

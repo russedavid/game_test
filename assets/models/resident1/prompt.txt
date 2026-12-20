@@ -1,0 +1,12 @@
+Eisenberg, winter 1984
+
+A broad older man in a navy pea coat with a short flared hem, brass buttons, an ochre neck muffler and a flat cap. A clipped grey moustache and lined cheeks frame a squint against the wind. Keep both elbows slightly flexed.
+
+Keep realistic proportions, restrained gestures and painterly shadows. Preserve the 13-joint bind pose, metre scale and Blender −Y front. Keep the layers editable.
+
+Anatomy credits
+
+Adapted head and hand geometry from the MakeHuman hm08 base mesh and the caucasian-male-young.target and caucasian-male-old.target morph targets. These bundled assets were released under CC0 1.0 by the MakeHuman team, including Data Collection AB, Joel Palmius and Jonas Hauquier. Original target work by Manuel Bastioni.
+https://github.com/makehumancommunity/makehuman/blob/master/LICENSE.md
+https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/3dobjs/base.obj
+https://github.com/makehumancommunity/makehuman/tree/master/makehuman/data/targets/macrodetails

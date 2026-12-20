@@ -1,0 +1,2 @@
+Windward drifts, fallen leaves, slushy prints, metal drain covers, weathered signage and a low web of telephone wires across the town. Separate by surface for painting.
+Rebuild the existing geometry of the 1984 district as editable Blender meshes. Use painted corner values, cold blue shadows and worn edges. Scale in metres, front toward -Y.

@@ -1,0 +1,7 @@
+Eisenberg | December 1984 | Radio
+
+An alpine radio and television dealer. Broad brushed-steel storefront, two televisions on opposing shelves, a blank cathode flicker and an oversized aerial picked out against the snow.
+
+A modeling brief for an original 3D exterior. Wind scours the roof and collects on the sheltered ledges. Keep subdued planes of grey, muted iron and oxidized paint around the occasional lamp. The cold afternoon sun barely reaches the gaps between buildings.
+
+The 2-storey masonry envelope is 12 m square. Model in metres with a ground-centred origin and street elevation facing negative Y in Blender. Keep walls, windows and roof groups individually editable.

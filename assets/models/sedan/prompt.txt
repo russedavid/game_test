@@ -1,0 +1,5 @@
+Eisenberg, December 1984
+
+Model a compact German four-door saloon with a tapered bonnet and boot, twin circular headlamps and a faintly battered body. Add stamped hubs, window demisters, a town permit, scored glass and a mitten streak through the bonnet frost. Keep the center of the body at ground level and the bumpers near ±2.3 metres along the road.
+
+Match the road traffic in img1.jpg and img2.jpg. Paint in broad cool strokes with warmer chipped edges and small details that reward a close view. Keep a readable silhouette at the game camera. Use metres and face Blender −Y. Pack the illustrated maps and organise components as named, editable objects. Use EIS_Paint on all body-colour panels for the street palette.

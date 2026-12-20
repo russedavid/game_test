@@ -1,0 +1,8 @@
+Hotel Eisenberg | Exterior
+December 1984, Markt, Eisenberg
+
+An old, independent grand hotel on the main street of a snowbound alpine town. The coach has pulled in. The hotel has four storeys of soot-dark red brick and worn limestone, with a projecting stone oriel and carved sandstone hoods over deeply set windows. Some rooms have lights behind gathered curtains. Cold rooms reflect the sky. The warmest light comes from the doors at street level.
+
+Give the entrance a pitched roof of oxidised sheet copper, cast-iron scroll brackets, globe lights, brass handles, dark wood and three salt-worn steps. Hang the red HOTEL tubes vertically. Layer old paper notices against the rusticated piers. Let snow bank against the roof seams and gather on the ledges and railings. Keep the building believable from the street, from above and from the rear courtyard, with an iron fire escape, dormers, coal stacks and a television aerial.
+
+This is the modeling brief for a mesh built specifically for Eisenberg. Its visual references are the user's img1.jpg and img2.jpg and the earlier Painted/art/markt.png scene. The Blender file includes a separate preview studio and two packed source images from assets/illustration, brick.png and posters.png. The game uses the embedded GLB materials. The origin is the center of the 12 by 12 metre footprint, with the main entry facing Blender negative Y.
